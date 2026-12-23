@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b73c25b858108041a4b2d80512cd6a5, type: 3}
+  m_Name: equipBodyList
+  m_EditorClassIdentifier: 
+  itemType: 2
+  image:
+  - {fileID: 21300000, guid: a40211c1114185246b042e0324b43991, type: 3}
+  - {fileID: 21300000, guid: 6121c3c86a5a4114b8777d2714a91a79, type: 3}
+  - {fileID: 1468218681, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -1150057379, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -1415775768, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -498233620, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -240747561, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -1371261827, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -710887096, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -477117707, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -576375035, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: -1418408200, guid: 81d257f408a14cf4ba55adce8705c952, type: 3}
+  - {fileID: 21300000, guid: f46b12686c460be42852344cff852a6e, type: 3}
+  - {fileID: 21300000, guid: 00a3c0479cd5b634495dd465d72898c3, type: 3}
+  - {fileID: 21300000, guid: 1ad0477b91962e349b83ebee831a1315, type: 3}
+  - {fileID: 21300000, guid: 6f16602c4af044641aed39966c1307d6, type: 3}
+  - {fileID: 21300000, guid: 4efe33987b5988847b994def1d34c065, type: 3}
+  - {fileID: 21300000, guid: 97bf50e7bcfd2a347af1278875f00395, type: 3}
+  - {fileID: 21300000, guid: da300a8da78e3424cb4db6940530babd, type: 3}
+  - {fileID: 21300000, guid: 0202f217b0650914b84c4620f035fe34, type: 3}
+  - {fileID: 21300000, guid: e711585595bc9c64e9aba5ea22872a29, type: 3}
+  - {fileID: 21300000, guid: 801b1ac5d88422d43938ea00836c38e6, type: 3}
+  - {fileID: 21300000, guid: 0059a94993766cb45be9076158f9b521, type: 3}
+  - {fileID: 21300000, guid: 158a42284f709a24a901a116cf2a4e6a, type: 3}
+  - {fileID: 21300000, guid: 1e990c0bcdcfe2f4bb094d7b3b50324d, type: 3}
+  - {fileID: 21300000, guid: 816a0f0e47065d54083dd06c79058ce6, type: 3}
+  - {fileID: 21300000, guid: a98288169dd579d46b406c3427834b47, type: 3}
+  - {fileID: 21300000, guid: c096b95ff85eab4449b0d369ce6f32d5, type: 3}
+  - {fileID: 21300000, guid: 2c4637461e5d1dd47b4fec72f7da9645, type: 3}
+  - {fileID: 21300000, guid: fdfc940e9bb3fe040baa39884b0da7b7, type: 3}
+  - {fileID: 21300000, guid: bd80bf14840f4534e80970c0a8f01be8, type: 3}
+  - {fileID: 21300000, guid: d3dcf05036b921548a462a3db085b099, type: 3}
+  - {fileID: 21300000, guid: 9e8b2460cf717b1458f48dd38fb7a1a6, type: 3}
+  - {fileID: 21300000, guid: c2de94bc8187d744bb5664d2eb11e9dd, type: 3}
+  - {fileID: 21300000, guid: f2841d679258a4f41af9019f971901dd, type: 3}
+  - {fileID: 21300000, guid: 7959daf7105d4024cb69644778cf6746, type: 3}
+  - {fileID: 21300000, guid: d082c6c5eb1ccbf4e84f9d93b28d2013, type: 3}
+  - {fileID: 21300000, guid: cca1d3db0bf6be44eb6f906ece0f915f, type: 3}
+  - {fileID: 21300000, guid: 311de6104a1242845a83942a14c4d3ed, type: 3}
+  - {fileID: 21300000, guid: 059b53a958203a942aa3f5c18650b3a5, type: 3}
+  - {fileID: 21300000, guid: 059b53a958203a942aa3f5c18650b3a5, type: 3}
+  - {fileID: 21300000, guid: d84287fffe0821040b81b3ed17d47809, type: 3}
+  - {fileID: 21300000, guid: 55bb40471ddb5254b9e2fae5ebb8af4e, type: 3}
+  - {fileID: 21300000, guid: 97c5e5f0daf813d41967213c5ea3426f, type: 3}
+  - {fileID: 21300000, guid: c53589eb04e9fcf4abecfebd90eb6b83, type: 3}
+  - {fileID: 21300000, guid: b14062e12e9bae640a55c954cde27cfb, type: 3}
+  - {fileID: 21300000, guid: d3eaf4fa12d5f0248b484b68c8d98b68, type: 3}
+  - {fileID: 21300000, guid: 2279ea95d7c3c274aa1a9883fa937116, type: 3}
+  - {fileID: 21300000, guid: 132d213f56df1254daecdc49285cf0b2, type: 3}
+  - {fileID: 21300000, guid: a90bcda77f0568040905b091f27b2ceb, type: 3}
+  - {fileID: 21300000, guid: 4c4d2bbadf8a73f44b5f0783b760c8d3, type: 3}
+  - {fileID: 21300000, guid: 20d27aa42b12e214aa94d2bf1f9c38c8, type: 3}
+  - {fileID: 21300000, guid: aa8ad0f3f768d424b8d7823777c46a82, type: 3}
+  - {fileID: 21300000, guid: 3d7e4922765a62a4e8433ef029519f9e, type: 3}
+  - {fileID: 21300000, guid: f1bded8549fe4c149b00c286fbaf9a00, type: 3}
+  - {fileID: 21300000, guid: 2449491187791c343961503346e025df, type: 3}
+  - {fileID: 21300000, guid: d098d085a9e719740af547d7845f28de, type: 3}
+  - {fileID: 21300000, guid: 29f7ae64c8dad744bb8d156020d28fe0, type: 3}
+  - {fileID: 21300000, guid: 2799dfd7fadf45e4e8c932b959856e99, type: 3}
+  - {fileID: 21300000, guid: 3da2b3bae339ccb49980baf8914555e1, type: 3}
+  - {fileID: 21300000, guid: 56286b1994881b548a4cdf9a3d1e2a57, type: 3}
+  - {fileID: 21300000, guid: 0bbbeec126c6f314db22d1706f2d9a71, type: 3}
+  - {fileID: 21300000, guid: 12494a572c0370841a13164d5e902a49, type: 3}
+  - {fileID: 21300000, guid: a65c66ddc09bcf545b65a21a960d649c, type: 3}
+  - {fileID: 21300000, guid: bc7a69ee543ea364fa7aa563dae686fc, type: 3}
+  - {fileID: 21300000, guid: 9fa6c9a3183f13c42bcf0013ca1f82f7, type: 3}
+  - {fileID: 21300000, guid: 67fa70be5007ec547ab76dfb26bf8972, type: 3}
+  - {fileID: 21300000, guid: aa0d00793b929d440a03f6cdea660933, type: 3}
+  - {fileID: 21300000, guid: 619916a8e58e91348b63ba2a012a24c4, type: 3}
+  - {fileID: 21300000, guid: 412cdba60b15655499ec9c6f2e321385, type: 3}
+  - {fileID: 21300000, guid: d1e6af27f6242d044a33d6eed68634f9, type: 3}
+  - {fileID: 21300000, guid: 89ee4368a9e146c4aa9f1a7d18d9b904, type: 3}
+  - {fileID: 21300000, guid: 5eb4909cad2481c4e8e0387f98f023ba, type: 3}
+  - {fileID: 21300000, guid: 675c2fa2152b61a4aa580772b75a2df9, type: 3}
+  - {fileID: 21300000, guid: 4eadfc222885f444ea0e13b08d0906a7, type: 3}
+  - {fileID: 21300000, guid: 8d4ec3c9eb272af478a1425cfddfae6a, type: 3}
+  - {fileID: 21300000, guid: 7d488692088983848ae769fb319ff70b, type: 3}
+  playerAbility:
+  - KeyName: movespeed
+    min: -1
+    max: 1
+  - KeyName: attackspeed
+    min: -1
+    max: 0.5
+  - KeyName: attackDamage
+    min: -1
+    max: 1
+  - KeyName: castSpeed
+    min: 0
+    max: 1
+  - KeyName: weaveSpeed
+    min: 0
+    max: 1
+  - KeyName: weaveCD
+    min: 0
+    max: 1
+  - KeyName: weave_reduce
+    min: -1
+    max: 0.5
+  - KeyName: flashCD
+    min: 0
+    max: 1
+  - KeyName: flashSpeed
+    min: -1
+    max: 1
+  - KeyName: lightPowerCD
+    min: -1
+    max: 1
+  - KeyName: lightPowerDuration
+    min: -1
+    max: 1
+  - KeyName: lightPower_MaxIntensity
+    min: -1
+    max: 1
+  - KeyName: lightPower_MaxRadius
+    min: 0
+    max: 1
+  - KeyName: flashAttackCD
+    min: 0
+    max: 0
+  - KeyName: flashAttackSpeed
+    min: -1
+    max: 1
+  - KeyName: flyAttackCD
+    min: 0
+    max: 1
+  - KeyName: flyAttackSpeed
+    min: -1
+    max: 1
+  - KeyName: SneakCD
+    min: 0
+    max: 0
+  - KeyName: SneakDuration
+    min: -1
+    max: 1
+  - KeyName: Sneak_PrepareTime
+    min: -1
+    max: 1
+  - KeyName: basicHP
+    min: 0
+    max: 10
+  - KeyName: criticalChance
+    min: -1
+    max: 1
+  - KeyName: criticalDamage
+    min: -1
+    max: 1
+  - KeyName: attackDamage_float
+    min: 0
+    max: 1
+  - KeyName: isLucky
+    min: 0
+    max: 1

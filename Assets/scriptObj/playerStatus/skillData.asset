@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adee342067e0df5419769d72d06a61c6, type: 3}
+  m_Name: skillData
+  m_EditorClassIdentifier: 
+  AllSkillData:
+  - skillName: swordWeave
+    sprite: {fileID: 21300000, guid: 76875dc3f1bebd74c85e07753dd1117d, type: 3}
+    descript: "\u767C\u5C04\u528D\u6C23\u653B\u64CA\u6575\u4EBA\r\n\u6309\u4F4F\u71B1\u9375+\u653B\u64CA\u9375
+      \u4F7F\u7528\u6280\u80FD"
+    price: 1000
+  - skillName: flash
+    sprite: {fileID: 21300000, guid: 4b2be5a8e87935a44a1b938c9f852285, type: 3}
+    descript: "\u9AD8\u901F\u885D\u523A"
+    price: 100
+  - skillName: lightPower
+    sprite: {fileID: 21300000, guid: 5e07f7988c7557449821351936166429, type: 3}
+    descript: "\u65BD\u653E \u6301\u7E8C\u4E00\u6BB5\u6642\u9593\u7684\u5149"
+    price: 100
+  - skillName: flashAttack
+    sprite: {fileID: 21300000, guid: 6b9a873da8ef224408438b3f33a3ff50, type: 3}
+    descript: "\u8EAB\u5F71\u6EB6\u5165\u5F71\u4E2D,\u653B\u64CA\u623F\u9593\u5167\u96A8\u6A5F\u4E00\u500B\u6575\u4EBA"
+    price: 100
+  - skillName: sneak
+    sprite: {fileID: 21300000, guid: 0e7966e8857d9da42bd7ac9668f85ce2, type: 3}
+    descript: "\u8EAB\u5F71\u6EB6\u5165\u5F71\u4E2D\u4E00\u6BB5\u6642\u9593"
+    price: 10
+  - skillName: flyAttack
+    sprite: {fileID: 21300000, guid: 5a72aec3dd78a4c4f901671bd345c97b, type: 3}
+    descript: "\u8EAB\u5F71\u6EB6\u5165\u5F71\u4E2D,\u653B\u64CA\u623F\u9593\u5167\u6BCF\u4E00\u500B\u6575\u4EBA"
+    price: 10000
+  - skillName: recover
+    sprite: {fileID: 21300000, guid: 2e2f10ea2c6abd849ae20732efb54d42, type: 3}
+    descript: 
+    price: 10
+  - skillName: heal
+    sprite: {fileID: 21300000, guid: 90a86beedcc56ee4197204fe7008deb7, type: 3}
+    descript: 
+    price: 10000
+  - skillName: hard
+    sprite: {fileID: 21300000, guid: c892d710e93c5274b948227bcd5e8add, type: 3}
+    descript: 
+    price: 10000
+  - skillName: damageUp
+    sprite: {fileID: 21300000, guid: ddb443ae45c1efc43a04967bacabf601, type: 3}
+    descript: 
+    price: 10000
+  - skillName: attackSpeedUp
+    sprite: {fileID: 21300000, guid: 4db4bf80e4ee65e4892d9cf1b6189381, type: 3}
+    descript: 
+    price: 10000
+  - skillName: moveSpeedUp
+    sprite: {fileID: 21300000, guid: da14cef70a98a34488899198989636dc, type: 3}
+    descript: 
+    price: 10000
+  - skillName: Kishin
+    sprite: {fileID: 21300000, guid: 8381657842bb46d44b40b4d5705baeb4, type: 3}
+    descript: 
+    price: 10000

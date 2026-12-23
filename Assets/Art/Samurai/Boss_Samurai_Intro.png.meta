@@ -1,0 +1,734 @@
+fileFormatVersion: 2
+guid: 2ac49710d50c7e142a9756bb8547d3b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3401292324085872168
+    second: Boss_Samurai_Intro_0
+  - first:
+      213: 2421459555487749359
+    second: Boss_Samurai_Intro_1
+  - first:
+      213: 480960786321220412
+    second: Boss_Samurai_Intro_2
+  - first:
+      213: 248126565999616881
+    second: Boss_Samurai_Intro_3
+  - first:
+      213: 3106524655464052835
+    second: Boss_Samurai_Intro_4
+  - first:
+      213: 3046973191274384634
+    second: Boss_Samurai_Intro_5
+  - first:
+      213: -1857711157978064270
+    second: Boss_Samurai_Intro_6
+  - first:
+      213: 2638702817610830308
+    second: Boss_Samurai_Intro_7
+  - first:
+      213: 8041668882391074396
+    second: Boss_Samurai_Intro_8
+  - first:
+      213: -3705548935037119319
+    second: Boss_Samurai_Intro_9
+  - first:
+      213: 4402775853179983632
+    second: Boss_Samurai_Intro_10
+  - first:
+      213: -6845883054233861553
+    second: Boss_Samurai_Intro_11
+  - first:
+      213: 4090375808729194167
+    second: Boss_Samurai_Intro_12
+  - first:
+      213: 2751437668319620415
+    second: Boss_Samurai_Intro_13
+  - first:
+      213: 1093614439717596662
+    second: Boss_Samurai_Intro_14
+  - first:
+      213: 4971988307985411784
+    second: Boss_Samurai_Intro_15
+  - first:
+      213: 3780286988177356954
+    second: Boss_Samurai_Intro_16
+  - first:
+      213: -1654296833715934347
+    second: Boss_Samurai_Intro_17
+  - first:
+      213: 3121455369872378604
+    second: Boss_Samurai_Intro_18
+  - first:
+      213: 3600457778709960022
+    second: Boss_Samurai_Intro_19
+  - first:
+      213: 1687913767804899183
+    second: Boss_Samurai_Intro_20
+  - first:
+      213: -4285005386971243575
+    second: Boss_Samurai_Intro_21
+  - first:
+      213: 4048892455157253279
+    second: Boss_Samurai_Intro_22
+  - first:
+      213: -4981180747612366440
+    second: Boss_Samurai_Intro_23
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_0
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 59
+        width: 56
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826b6621951d33f20800000000000000
+      internalID: 3401292324085872168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 56
+        width: 62
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe492d2e2a0ca9120800000000000000
+      internalID: 2421459555487749359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_2
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 56
+        width: 86
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c33a1937947bca600800000000000000
+      internalID: 480960786321220412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_3
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 56
+        width: 116
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173aeb11cc5817300800000000000000
+      internalID: 248126565999616881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_4
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 56
+        width: 149
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3687dee07b79c1b20800000000000000
+      internalID: 3106524655464052835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_5
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 56
+        width: 167
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc4c0259f5094a20800000000000000
+      internalID: 3046973191274384634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_6
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 56
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27a107d5b851836e0800000000000000
+      internalID: -1857711157978064270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_7
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 56
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e1148f6b3e8e9420800000000000000
+      internalID: 2638702817610830308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_8
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 56
+        width: 167
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c568b30fd3fb99f60800000000000000
+      internalID: 8041668882391074396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_9
+      rect:
+        serializedVersion: 2
+        x: 2390
+        y: 56
+        width: 167
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4194d50ee339cc0800000000000000
+      internalID: -3705548935037119319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_10
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 56
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 017d572cf4dc91d30800000000000000
+      internalID: 4402775853179983632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_11
+      rect:
+        serializedVersion: 2
+        x: 2903
+        y: 56
+        width: 167
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42468a12a98ef0a0800000000000000
+      internalID: -6845883054233861553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_12
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 56
+        width: 167
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be9725502fe3c830800000000000000
+      internalID: 4090375808729194167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_13
+      rect:
+        serializedVersion: 2
+        x: 3413
+        y: 56
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3de1d94bf11f2620800000000000000
+      internalID: 2751437668319620415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_14
+      rect:
+        serializedVersion: 2
+        x: 3671
+        y: 56
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fdea98e98c4d2f00800000000000000
+      internalID: 1093614439717596662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_15
+      rect:
+        serializedVersion: 2
+        x: 3926
+        y: 56
+        width: 169
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ceaddcf50d000540800000000000000
+      internalID: 4971988307985411784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_16
+      rect:
+        serializedVersion: 2
+        x: 4184
+        y: 59
+        width: 167
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98b757acf6467430800000000000000
+      internalID: 3780286988177356954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_17
+      rect:
+        serializedVersion: 2
+        x: 4445
+        y: 62
+        width: 158
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57bee496bc1ca09e0800000000000000
+      internalID: -1654296833715934347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_18
+      rect:
+        serializedVersion: 2
+        x: 4700
+        y: 65
+        width: 146
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea8a77ee13a15b20800000000000000
+      internalID: 3121455369872378604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_19
+      rect:
+        serializedVersion: 2
+        x: 4955
+        y: 59
+        width: 113
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6559cc0164567f130800000000000000
+      internalID: 3600457778709960022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_20
+      rect:
+        serializedVersion: 2
+        x: 5216
+        y: 53
+        width: 77
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f808df0acac6710800000000000000
+      internalID: 1687913767804899183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_21
+      rect:
+        serializedVersion: 2
+        x: 5477
+        y: 51
+        width: 56
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb91f0bd4a9884c0800000000000000
+      internalID: -4285005386971243575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_22
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 50
+        width: 56
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94486b6c3e803830800000000000000
+      internalID: 4048892455157253279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Intro_23
+      rect:
+        serializedVersion: 2
+        x: 5990
+        y: 50
+        width: 56
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899dc80608a4fdab0800000000000000
+      internalID: -4981180747612366440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boss_Samurai_Intro_4: 3106524655464052835
+      Boss_Samurai_Intro_11: -6845883054233861553
+      Boss_Samurai_Intro_7: 2638702817610830308
+      Boss_Samurai_Intro_0: 3401292324085872168
+      Boss_Samurai_Intro_20: 1687913767804899183
+      Boss_Samurai_Intro_13: 2751437668319620415
+      Boss_Samurai_Intro_10: 4402775853179983632
+      Boss_Samurai_Intro_16: 3780286988177356954
+      Boss_Samurai_Intro_8: 8041668882391074396
+      Boss_Samurai_Intro_9: -3705548935037119319
+      Boss_Samurai_Intro_15: 4971988307985411784
+      Boss_Samurai_Intro_12: 4090375808729194167
+      Boss_Samurai_Intro_5: 3046973191274384634
+      Boss_Samurai_Intro_6: -1857711157978064270
+      Boss_Samurai_Intro_23: -4981180747612366440
+      Boss_Samurai_Intro_22: 4048892455157253279
+      Boss_Samurai_Intro_18: 3121455369872378604
+      Boss_Samurai_Intro_21: -4285005386971243575
+      Boss_Samurai_Intro_14: 1093614439717596662
+      Boss_Samurai_Intro_17: -1654296833715934347
+      Boss_Samurai_Intro_19: 3600457778709960022
+      Boss_Samurai_Intro_3: 248126565999616881
+      Boss_Samurai_Intro_1: 2421459555487749359
+      Boss_Samurai_Intro_2: 480960786321220412
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

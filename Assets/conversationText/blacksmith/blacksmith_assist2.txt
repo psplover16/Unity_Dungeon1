@@ -1,0 +1,10 @@
+blacksmith
+上次看你去找村長去地下城,呵呵,你沒死喔?
+player
+..........
+blacksmith
+開玩笑的啦!!幽默,這是幽默啦!!
+blacksmith
+今天我正好有空,我能幫你忙,但大師出馬可不便宜喔
+selectOption
+選項群組一

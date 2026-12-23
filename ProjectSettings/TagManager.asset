@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - playerWeapon
+  - enemy
+  - patrolPoint
+  - wall
+  - PlayerNoDamage
+  - portal
+  - VFX
+  - skillBox
+  - playEquipBox
+  - treasureBox_itemPos
+  - inventoryBag_itemPos
+  - sensei_Trader
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Room
+  - smallMap_Player
+  - enemy
+  - Player
+  - wall
+  - PlayerSneak
+  - portal
+  - cineMachine_mapRange
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 1846971551
+    locked: 0
+  - name: Door
+    uniqueID: 3195531271
+    locked: 0
+  - name: enemy
+    uniqueID: 1334869021
+    locked: 0
+  - name: Player
+    uniqueID: 3764581651
+    locked: 0
+  - name: VFX
+    uniqueID: 3135804539
+    locked: 0
+  - name: enemy_front
+    uniqueID: 3664780533
+    locked: 0

@@ -1,0 +1,1109 @@
+fileFormatVersion: 2
+guid: 2b25c1a4ceedf434eaeb0eb697c58cf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5536904336375540136
+    second: swordWeave_0
+  - first:
+      213: 78328531846370085
+    second: swordWeave_1
+  - first:
+      213: -3483455432675321017
+    second: swordWeave_2
+  - first:
+      213: 4054982861728348080
+    second: swordWeave_3
+  - first:
+      213: 7013417055688523735
+    second: swordWeave_4
+  - first:
+      213: 8818216258195642675
+    second: swordWeave_5
+  - first:
+      213: -5181139280875782274
+    second: swordWeave_6
+  - first:
+      213: 3071754681727318820
+    second: swordWeave_7
+  - first:
+      213: 789451301948200419
+    second: swordWeave_8
+  - first:
+      213: -8973893471384264457
+    second: swordWeave_9
+  - first:
+      213: -6852819837456682193
+    second: swordWeave_10
+  - first:
+      213: 2346395755181416888
+    second: swordWeave_11
+  - first:
+      213: -6596151809724696579
+    second: swordWeave_12
+  - first:
+      213: 4001655438883677294
+    second: swordWeave_13
+  - first:
+      213: 3096929882468079671
+    second: swordWeave_14
+  - first:
+      213: -3600370807886113060
+    second: swordWeave_15
+  - first:
+      213: 6791853482338925056
+    second: swordWeave_16
+  - first:
+      213: -161843843197761078
+    second: swordWeave_17
+  - first:
+      213: 3099135803585635156
+    second: swordWeave_18
+  - first:
+      213: -4654907239665324295
+    second: swordWeave_19
+  - first:
+      213: -561485677187986884
+    second: swordWeave_20
+  - first:
+      213: -4463177685640138718
+    second: swordWeave_21
+  - first:
+      213: -7895377494628781120
+    second: swordWeave_22
+  - first:
+      213: -8252689521702330304
+    second: swordWeave_23
+  - first:
+      213: -7098009296660799958
+    second: swordWeave_24
+  - first:
+      213: -7715369045488251746
+    second: swordWeave_25
+  - first:
+      213: 5559752194415852438
+    second: swordWeave_26
+  - first:
+      213: 525123831319160501
+    second: swordWeave_27
+  - first:
+      213: 9133544704640821151
+    second: swordWeave_28
+  - first:
+      213: 1994040033234462185
+    second: swordWeave_29
+  - first:
+      213: 8715762035302310346
+    second: swordWeave_30
+  - first:
+      213: 1697876533488822491
+    second: swordWeave_31
+  - first:
+      213: 3036552362475539145
+    second: swordWeave_32
+  - first:
+      213: -1568594225049539873
+    second: swordWeave_33
+  - first:
+      213: 4738888055870954793
+    second: swordWeave_34
+  - first:
+      213: -7446565372411641928
+    second: swordWeave_35
+  - first:
+      213: -5194936866691708167
+    second: swordWeave_36
+  - first:
+      213: -1146070559679198171
+    second: swordWeave_37
+  - first:
+      213: -6553109260067603525
+    second: swordWeave_38
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: swordWeave_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 718
+        width: 171
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9ebfc782907dc40800000000000000
+      internalID: 5536904336375540136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_1
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 718
+        width: 172
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5231b7c7267461100800000000000000
+      internalID: 78328531846370085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 720
+        width: 169
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b9b787db748afc0800000000000000
+      internalID: -3483455432675321017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_3
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 733
+        width: 99
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b77d93bd61364830800000000000000
+      internalID: 4054982861728348080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 736
+        width: 124
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dffaf947a9a45160800000000000000
+      internalID: 7013417055688523735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 559
+        width: 119
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 339535647f8906a70800000000000000
+      internalID: 8818216258195642675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_6
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 595
+        width: 84
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f739f5645e818b0800000000000000
+      internalID: -5181139280875782274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_7
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 580
+        width: 148
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42bff71bb9011aa20800000000000000
+      internalID: 3071754681727318820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_8
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 577
+        width: 140
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e59714c6c1b4fa00800000000000000
+      internalID: 789451301948200419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_9
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 570
+        width: 123
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f0a1f9fe63567380800000000000000
+      internalID: -8973893471384264457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 390
+        width: 110
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23f4a66aa4e5e0a0800000000000000
+      internalID: -6852819837456682193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_11
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 406
+        width: 117
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1a212f182109020800000000000000
+      internalID: 2346395755181416888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_12
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 403
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df73fc080e2c574a0800000000000000
+      internalID: -6596151809724696579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_13
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 406
+        width: 119
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64eb248b6cb88730800000000000000
+      internalID: 4001655438883677294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_14
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 403
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7385dc2e1518afa20800000000000000
+      internalID: 3096929882468079671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_15
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 396
+        width: 120
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6134863d9e80ec0800000000000000
+      internalID: -3600370807886113060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_16
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 388
+        width: 119
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00abf45e1c2814e50800000000000000
+      internalID: 6791853482338925056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_17
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 400
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac90d11d1e301cdf0800000000000000
+      internalID: -161843843197761078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_18
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 400
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453aa6be797520b20800000000000000
+      internalID: 3099135803585635156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 203
+        width: 120
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9feaa5d3782766fb0800000000000000
+      internalID: -4654907239665324295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_20
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 192
+        width: 125
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a8db060c33538f0800000000000000
+      internalID: -561485677187986884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_21
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 195
+        width: 123
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22038f5ba8b9f02c0800000000000000
+      internalID: -4463177685640138718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 200
+        width: 125
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3b909000cfd6290800000000000000
+      internalID: -7895377494628781120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_23
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 197
+        width: 131
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0402859ca9e887d80800000000000000
+      internalID: -8252689521702330304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_24
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 17
+        width: 140
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2edc1cc62ece7d90800000000000000
+      internalID: -7098009296660799958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_25
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 15
+        width: 138
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9cc0ac1bb08de490800000000000000
+      internalID: -7715369045488251746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_26
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 59
+        width: 137
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69bfa5bf925382d40800000000000000
+      internalID: 5559752194415852438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_27
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 68
+        width: 113
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6eed4a75d994700800000000000000
+      internalID: 525123831319160501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_28
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 90
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97244c648ed0ce70800000000000000
+      internalID: 9133544704640821151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_29
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 48
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e529d868d04cab10800000000000000
+      internalID: 1994040033234462185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_30
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 63
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1a70d946b94f870800000000000000
+      internalID: 8715762035302310346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_31
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 80
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8a21326b1109710800000000000000
+      internalID: 1697876533488822491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_32
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 50
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca4a3b0940042a20800000000000000
+      internalID: 3036552362475539145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_33
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 52
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fda6133fcdb3b3ae0800000000000000
+      internalID: -1568594225049539873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_34
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 58
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d97804499e3c140800000000000000
+      internalID: 4738888055870954793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_35
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 41
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bffda45f3c78a890800000000000000
+      internalID: -7446565372411641928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_36
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 44
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fa82469170e7e7b0800000000000000
+      internalID: -5194936866691708167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_37
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 43
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52cc9cae5e65810f0800000000000000
+      internalID: -1146070559679198171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordWeave_38
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 44
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbbf85b09ddae05a0800000000000000
+      internalID: -6553109260067603525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      swordWeave_27: 525123831319160501
+      swordWeave_25: -7715369045488251746
+      swordWeave_26: 5559752194415852438
+      swordWeave_20: -561485677187986884
+      swordWeave_13: 4001655438883677294
+      swordWeave_32: 3036552362475539145
+      swordWeave_35: -7446565372411641928
+      swordWeave_38: -6553109260067603525
+      swordWeave_33: -1568594225049539873
+      swordWeave_24: -7098009296660799958
+      swordWeave_5: 8818216258195642675
+      swordWeave_12: -6596151809724696579
+      swordWeave_22: -7895377494628781120
+      swordWeave_10: -6852819837456682193
+      swordWeave_34: 4738888055870954793
+      swordWeave_21: -4463177685640138718
+      swordWeave_31: 1697876533488822491
+      swordWeave_11: 2346395755181416888
+      swordWeave_18: 3099135803585635156
+      swordWeave_36: -5194936866691708167
+      swordWeave_30: 8715762035302310346
+      swordWeave_2: -3483455432675321017
+      swordWeave_23: -8252689521702330304
+      swordWeave_6: -5181139280875782274
+      swordWeave_3: 4054982861728348080
+      swordWeave_8: 789451301948200419
+      swordWeave_19: -4654907239665324295
+      swordWeave_9: -8973893471384264457
+      swordWeave_15: -3600370807886113060
+      swordWeave_7: 3071754681727318820
+      swordWeave_1: 78328531846370085
+      swordWeave_4: 7013417055688523735
+      swordWeave_37: -1146070559679198171
+      swordWeave_29: 1994040033234462185
+      swordWeave_16: 6791853482338925056
+      swordWeave_28: 9133544704640821151
+      swordWeave_14: 3096929882468079671
+      swordWeave_17: -161843843197761078
+      swordWeave_0: 5536904336375540136
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

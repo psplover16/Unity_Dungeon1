@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4f90b724bb675e4894c9eb564897fa1, type: 3}
+  m_Name: EquipList_CN
+  m_EditorClassIdentifier: 
+  data:
+  - KeyName: movespeed
+    Lang: "\u79FB\u52D5\u901F\u5EA6"
+  - KeyName: attackspeed
+    Lang: "\u653B\u64CA\u901F\u5EA6"
+  - KeyName: attackDamage
+    Lang: "\u653B\u64CA\u50B7\u5BB3"
+  - KeyName: castSpeed
+    Lang: "\u65BD\u6CD5\u901F\u5EA6"
+  - KeyName: weaveSpeed
+    Lang: "\u885D\u64CA\u6CE2\u901F\u5EA6"
+  - KeyName: weaveCD
+    Lang: "\u885D\u64CA\u6CE2CD"
+  - KeyName: weave_reduce
+    Lang: "\u885D\u64CA\u6CE2\u50B7\u5BB3\u6E1B\u514D\u500D\u7387"
+  - KeyName: flashCD
+    Lang: "\u6ED1\u6B65CD"
+  - KeyName: flashSpeed
+    Lang: "\u6ED1\u6B65\u8DDD\u96E2"
+  - KeyName: lightPowerCD
+    Lang: "\u9583\u5149CD"
+  - KeyName: lightPowerDuration
+    Lang: "\u9583\u5149\u6301\u7E8C\u6642\u9593"
+  - KeyName: lightPower_MaxIntensity
+    Lang: "\u9583\u5149\u4EAE\u5EA6"
+  - KeyName: lightPower_MaxRadius
+    Lang: "\u9583\u5149\u8DDD\u96E2"
+  - KeyName: flashAttackCD
+    Lang: "\u9583\u6253CD"
+  - KeyName: flashAttackSpeed
+    Lang: "\u9583\u6253\u901F\u5EA6"
+  - KeyName: flyAttackCD
+    Lang: "\u98DB\u7FD4\u65ACCD"
+  - KeyName: flyAttackSpeed
+    Lang: "\u98DB\u7FD4\u65AC\u901F\u5EA6"
+  - KeyName: SneakCD
+    Lang: "\u96B1\u5F62CD"
+  - KeyName: SneakDuration
+    Lang: "\u96B1\u5F62\u6301\u7E8C\u6642\u9593"
+  - KeyName: Sneak_PrepareTime
+    Lang: "\u96B1\u5F62\u6E96\u5099\u6642\u9593"
+  - KeyName: basicHP
+    Lang: "\u8840\u91CF"
+  - KeyName: criticalChance
+    Lang: "\u66B4\u64CA\u6A5F\u7387"
+  - KeyName: criticalDamage
+    Lang: "\u66B4\u64CA\u50B7\u5BB3"
+  - KeyName: attackDamage_float
+    Lang: "\u50B7\u5BB3\u6D6E\u52D5\u6578"
+  - KeyName: isLucky
+    Lang: "\u5E78\u904B\u57FA\u6578"

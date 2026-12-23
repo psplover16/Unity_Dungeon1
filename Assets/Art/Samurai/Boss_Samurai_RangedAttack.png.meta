@@ -1,0 +1,5084 @@
+fileFormatVersion: 2
+guid: befc71c279babe741b29069691aa4fa2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3974338051816890081
+    second: Boss_Samurai_RangedAttack_0
+  - first:
+      213: 1089644941920366486
+    second: Boss_Samurai_RangedAttack_1
+  - first:
+      213: -2020963683903072644
+    second: Boss_Samurai_RangedAttack_2
+  - first:
+      213: 6578760161617296844
+    second: Boss_Samurai_RangedAttack_3
+  - first:
+      213: -4889228518524565138
+    second: Boss_Samurai_RangedAttack_4
+  - first:
+      213: 3157065494916662719
+    second: Boss_Samurai_RangedAttack_5
+  - first:
+      213: -142039096183010890
+    second: Boss_Samurai_RangedAttack_6
+  - first:
+      213: -3379186058116059957
+    second: Boss_Samurai_RangedAttack_7
+  - first:
+      213: 2010483206089822713
+    second: Boss_Samurai_RangedAttack_8
+  - first:
+      213: 656682936301458970
+    second: Boss_Samurai_RangedAttack_9
+  - first:
+      213: 806753988028986005
+    second: Boss_Samurai_RangedAttack_10
+  - first:
+      213: 967044272842276677
+    second: Boss_Samurai_RangedAttack_11
+  - first:
+      213: -5891971491620324919
+    second: Boss_Samurai_RangedAttack_12
+  - first:
+      213: 1912225845565356721
+    second: Boss_Samurai_RangedAttack_13
+  - first:
+      213: -1889964372510745786
+    second: Boss_Samurai_RangedAttack_14
+  - first:
+      213: -2938248543727718606
+    second: Boss_Samurai_RangedAttack_15
+  - first:
+      213: -6116241768314682916
+    second: Boss_Samurai_RangedAttack_16
+  - first:
+      213: -5294911000634541667
+    second: Boss_Samurai_RangedAttack_17
+  - first:
+      213: 4063959356686037441
+    second: Boss_Samurai_RangedAttack_18
+  - first:
+      213: -1960937762134709728
+    second: Boss_Samurai_RangedAttack_19
+  - first:
+      213: 8203606831665270009
+    second: Boss_Samurai_RangedAttack_20
+  - first:
+      213: -6708933312374135886
+    second: Boss_Samurai_RangedAttack_21
+  - first:
+      213: -5378153294006410241
+    second: Boss_Samurai_RangedAttack_22
+  - first:
+      213: -6659616391726475016
+    second: Boss_Samurai_RangedAttack_23
+  - first:
+      213: 6508290111700237453
+    second: Boss_Samurai_RangedAttack_24
+  - first:
+      213: 818912916926940455
+    second: Boss_Samurai_RangedAttack_25
+  - first:
+      213: -2519869571667147611
+    second: Boss_Samurai_RangedAttack_26
+  - first:
+      213: 1950531794268832426
+    second: Boss_Samurai_RangedAttack_27
+  - first:
+      213: -851610148924984322
+    second: Boss_Samurai_RangedAttack_28
+  - first:
+      213: 1051788248494269199
+    second: Boss_Samurai_RangedAttack_29
+  - first:
+      213: 4575597133781592233
+    second: Boss_Samurai_RangedAttack_30
+  - first:
+      213: 2057938155083920833
+    second: Boss_Samurai_RangedAttack_31
+  - first:
+      213: -7813864038374613034
+    second: Boss_Samurai_RangedAttack_32
+  - first:
+      213: -7026217103647018830
+    second: Boss_Samurai_RangedAttack_33
+  - first:
+      213: 6201206915746192801
+    second: Boss_Samurai_RangedAttack_34
+  - first:
+      213: -1062821677679800118
+    second: Boss_Samurai_RangedAttack_35
+  - first:
+      213: 8599510574318176388
+    second: Boss_Samurai_RangedAttack_36
+  - first:
+      213: 1125508914675144760
+    second: Boss_Samurai_RangedAttack_37
+  - first:
+      213: -2839211578461292679
+    second: Boss_Samurai_RangedAttack_38
+  - first:
+      213: -9150602267843472460
+    second: Boss_Samurai_RangedAttack_39
+  - first:
+      213: -1245229762289839294
+    second: Boss_Samurai_RangedAttack_40
+  - first:
+      213: 7734638200995149558
+    second: Boss_Samurai_RangedAttack_41
+  - first:
+      213: 4305982044517303810
+    second: Boss_Samurai_RangedAttack_42
+  - first:
+      213: 3255245736933641711
+    second: Boss_Samurai_RangedAttack_43
+  - first:
+      213: -4210605053316581451
+    second: Boss_Samurai_RangedAttack_44
+  - first:
+      213: 1710248008855508031
+    second: Boss_Samurai_RangedAttack_45
+  - first:
+      213: -7399406964840422993
+    second: Boss_Samurai_RangedAttack_46
+  - first:
+      213: -5562380271830526036
+    second: Boss_Samurai_RangedAttack_47
+  - first:
+      213: 1808872520216165122
+    second: Boss_Samurai_RangedAttack_48
+  - first:
+      213: -1013776011975551168
+    second: Boss_Samurai_RangedAttack_49
+  - first:
+      213: -8624984370064104318
+    second: Boss_Samurai_RangedAttack_50
+  - first:
+      213: -1688874394148906689
+    second: Boss_Samurai_RangedAttack_51
+  - first:
+      213: -4919845284319161341
+    second: Boss_Samurai_RangedAttack_52
+  - first:
+      213: -7171705921213022304
+    second: Boss_Samurai_RangedAttack_53
+  - first:
+      213: -6567055325902694102
+    second: Boss_Samurai_RangedAttack_54
+  - first:
+      213: -1510654488276228628
+    second: Boss_Samurai_RangedAttack_55
+  - first:
+      213: -4537459937795366128
+    second: Boss_Samurai_RangedAttack_56
+  - first:
+      213: -6590140344004128718
+    second: Boss_Samurai_RangedAttack_57
+  - first:
+      213: 3058770189005442205
+    second: Boss_Samurai_RangedAttack_58
+  - first:
+      213: -4652015357106360977
+    second: Boss_Samurai_RangedAttack_59
+  - first:
+      213: 1679516936812444176
+    second: Boss_Samurai_RangedAttack_60
+  - first:
+      213: -6737282702767046479
+    second: Boss_Samurai_RangedAttack_61
+  - first:
+      213: -2416933204047275549
+    second: Boss_Samurai_RangedAttack_62
+  - first:
+      213: -600447827004930712
+    second: Boss_Samurai_RangedAttack_63
+  - first:
+      213: 393640996028769216
+    second: Boss_Samurai_RangedAttack_64
+  - first:
+      213: 1613796964098813152
+    second: Boss_Samurai_RangedAttack_65
+  - first:
+      213: 6055714090341536687
+    second: Boss_Samurai_RangedAttack_66
+  - first:
+      213: -8448583267258218647
+    second: Boss_Samurai_RangedAttack_67
+  - first:
+      213: 5039992241729164147
+    second: Boss_Samurai_RangedAttack_68
+  - first:
+      213: 6064699091436902271
+    second: Boss_Samurai_RangedAttack_69
+  - first:
+      213: -5272561836826731378
+    second: Boss_Samurai_RangedAttack_70
+  - first:
+      213: -7870886103713889984
+    second: Boss_Samurai_RangedAttack_71
+  - first:
+      213: 7588379400363192304
+    second: Boss_Samurai_RangedAttack_72
+  - first:
+      213: 2330094134884499358
+    second: Boss_Samurai_RangedAttack_73
+  - first:
+      213: 4453175616423172931
+    second: Boss_Samurai_RangedAttack_74
+  - first:
+      213: -2181132711327556601
+    second: Boss_Samurai_RangedAttack_75
+  - first:
+      213: 7187222827055599090
+    second: Boss_Samurai_RangedAttack_76
+  - first:
+      213: -4318070394399091902
+    second: Boss_Samurai_RangedAttack_77
+  - first:
+      213: -626113757925988862
+    second: Boss_Samurai_RangedAttack_78
+  - first:
+      213: -5922579755285069339
+    second: Boss_Samurai_RangedAttack_79
+  - first:
+      213: 8946994688751048313
+    second: Boss_Samurai_RangedAttack_80
+  - first:
+      213: 8891108153709922507
+    second: Boss_Samurai_RangedAttack_81
+  - first:
+      213: 819219039807467567
+    second: Boss_Samurai_RangedAttack_82
+  - first:
+      213: 5613461463803547247
+    second: Boss_Samurai_RangedAttack_83
+  - first:
+      213: -6538756789817358598
+    second: Boss_Samurai_RangedAttack_84
+  - first:
+      213: 3988864117187622488
+    second: Boss_Samurai_RangedAttack_85
+  - first:
+      213: -8764064815540774478
+    second: Boss_Samurai_RangedAttack_86
+  - first:
+      213: -824230608725695295
+    second: Boss_Samurai_RangedAttack_87
+  - first:
+      213: 8189394315027181497
+    second: Boss_Samurai_RangedAttack_88
+  - first:
+      213: -258511640202500638
+    second: Boss_Samurai_RangedAttack_89
+  - first:
+      213: 3962482677345578880
+    second: Boss_Samurai_RangedAttack_90
+  - first:
+      213: 4895279060573049548
+    second: Boss_Samurai_RangedAttack_91
+  - first:
+      213: -5147294873253376218
+    second: Boss_Samurai_RangedAttack_92
+  - first:
+      213: -7098166593168252238
+    second: Boss_Samurai_RangedAttack_93
+  - first:
+      213: 5184193282295021087
+    second: Boss_Samurai_RangedAttack_94
+  - first:
+      213: -6322217186281135190
+    second: Boss_Samurai_RangedAttack_95
+  - first:
+      213: -6414257591857186568
+    second: Boss_Samurai_RangedAttack_96
+  - first:
+      213: -8939703893202611892
+    second: Boss_Samurai_RangedAttack_97
+  - first:
+      213: 8924777073350524306
+    second: Boss_Samurai_RangedAttack_98
+  - first:
+      213: -2097977682133340572
+    second: Boss_Samurai_RangedAttack_99
+  - first:
+      213: -7448532493292025273
+    second: Boss_Samurai_RangedAttack_100
+  - first:
+      213: -4343403509977956571
+    second: Boss_Samurai_RangedAttack_101
+  - first:
+      213: 46665117221846865
+    second: Boss_Samurai_RangedAttack_102
+  - first:
+      213: -4476910556799888902
+    second: Boss_Samurai_RangedAttack_103
+  - first:
+      213: 6118723299605211569
+    second: Boss_Samurai_RangedAttack_104
+  - first:
+      213: 181048279450254277
+    second: Boss_Samurai_RangedAttack_105
+  - first:
+      213: 5123335864066529303
+    second: Boss_Samurai_RangedAttack_106
+  - first:
+      213: -2166529751811020355
+    second: Boss_Samurai_RangedAttack_107
+  - first:
+      213: 6631537979716078360
+    second: Boss_Samurai_RangedAttack_108
+  - first:
+      213: -6397539008053112632
+    second: Boss_Samurai_RangedAttack_109
+  - first:
+      213: 8611172406467643611
+    second: Boss_Samurai_RangedAttack_110
+  - first:
+      213: -5103498930066783728
+    second: Boss_Samurai_RangedAttack_111
+  - first:
+      213: 4583655646695701005
+    second: Boss_Samurai_RangedAttack_112
+  - first:
+      213: -925467870856962924
+    second: Boss_Samurai_RangedAttack_113
+  - first:
+      213: -7125064296347183823
+    second: Boss_Samurai_RangedAttack_114
+  - first:
+      213: -3674180834570915415
+    second: Boss_Samurai_RangedAttack_115
+  - first:
+      213: -5238243019894548330
+    second: Boss_Samurai_RangedAttack_116
+  - first:
+      213: 3596911312380837603
+    second: Boss_Samurai_RangedAttack_117
+  - first:
+      213: 265983559743570665
+    second: Boss_Samurai_RangedAttack_118
+  - first:
+      213: -7763982591641942791
+    second: Boss_Samurai_RangedAttack_119
+  - first:
+      213: 2655925427921863595
+    second: Boss_Samurai_RangedAttack_120
+  - first:
+      213: 301324893231222944
+    second: Boss_Samurai_RangedAttack_121
+  - first:
+      213: -7522253676897965157
+    second: Boss_Samurai_RangedAttack_122
+  - first:
+      213: 549575658043922173
+    second: Boss_Samurai_RangedAttack_123
+  - first:
+      213: -1005791090058652887
+    second: Boss_Samurai_RangedAttack_124
+  - first:
+      213: 4524292653135764505
+    second: Boss_Samurai_RangedAttack_125
+  - first:
+      213: -5338118490883946963
+    second: Boss_Samurai_RangedAttack_126
+  - first:
+      213: 210870036019218946
+    second: Boss_Samurai_RangedAttack_127
+  - first:
+      213: -8403170727316171754
+    second: Boss_Samurai_RangedAttack_128
+  - first:
+      213: 2735862586715851025
+    second: Boss_Samurai_RangedAttack_129
+  - first:
+      213: -8670824603203590434
+    second: Boss_Samurai_RangedAttack_130
+  - first:
+      213: 6458448158822004538
+    second: Boss_Samurai_RangedAttack_131
+  - first:
+      213: 2296876351233728844
+    second: Boss_Samurai_RangedAttack_132
+  - first:
+      213: 3112770401116415967
+    second: Boss_Samurai_RangedAttack_133
+  - first:
+      213: 7748615175839807100
+    second: Boss_Samurai_RangedAttack_134
+  - first:
+      213: 7174467929882742100
+    second: Boss_Samurai_RangedAttack_135
+  - first:
+      213: -2789776207780915966
+    second: Boss_Samurai_RangedAttack_136
+  - first:
+      213: -7254965286843362330
+    second: Boss_Samurai_RangedAttack_137
+  - first:
+      213: -6260822054862004403
+    second: Boss_Samurai_RangedAttack_138
+  - first:
+      213: 6689077432392525476
+    second: Boss_Samurai_RangedAttack_139
+  - first:
+      213: 4469023857735256458
+    second: Boss_Samurai_RangedAttack_140
+  - first:
+      213: -666669788521035760
+    second: Boss_Samurai_RangedAttack_141
+  - first:
+      213: -5782704282771605212
+    second: Boss_Samurai_RangedAttack_142
+  - first:
+      213: 2800284782312437171
+    second: Boss_Samurai_RangedAttack_143
+  - first:
+      213: 7345378542688045565
+    second: Boss_Samurai_RangedAttack_144
+  - first:
+      213: -2253804265283372990
+    second: Boss_Samurai_RangedAttack_145
+  - first:
+      213: 8340651601009555732
+    second: Boss_Samurai_RangedAttack_146
+  - first:
+      213: 2254048397352628317
+    second: Boss_Samurai_RangedAttack_147
+  - first:
+      213: 7918083524570303589
+    second: Boss_Samurai_RangedAttack_148
+  - first:
+      213: -1472591899133009444
+    second: Boss_Samurai_RangedAttack_149
+  - first:
+      213: 7191315754818187355
+    second: Boss_Samurai_RangedAttack_150
+  - first:
+      213: 8620513265698896026
+    second: Boss_Samurai_RangedAttack_151
+  - first:
+      213: -6768684760422617021
+    second: Boss_Samurai_RangedAttack_152
+  - first:
+      213: 2183712535162670573
+    second: Boss_Samurai_RangedAttack_153
+  - first:
+      213: 7089174936768446368
+    second: Boss_Samurai_RangedAttack_154
+  - first:
+      213: -899113105368578311
+    second: Boss_Samurai_RangedAttack_155
+  - first:
+      213: 7912944400933867025
+    second: Boss_Samurai_RangedAttack_156
+  - first:
+      213: 1250041631932954283
+    second: Boss_Samurai_RangedAttack_157
+  - first:
+      213: 6205881489607530731
+    second: Boss_Samurai_RangedAttack_158
+  - first:
+      213: 5006424009321830624
+    second: Boss_Samurai_RangedAttack_159
+  - first:
+      213: 8666524017935440907
+    second: Boss_Samurai_RangedAttack_160
+  - first:
+      213: 9111198324664259806
+    second: Boss_Samurai_RangedAttack_161
+  - first:
+      213: -2890458923108212258
+    second: Boss_Samurai_RangedAttack_162
+  - first:
+      213: 818666003363455698
+    second: Boss_Samurai_RangedAttack_163
+  - first:
+      213: 1684535043359009462
+    second: Boss_Samurai_RangedAttack_164
+  - first:
+      213: 8507417688567921745
+    second: Boss_Samurai_RangedAttack_165
+  - first:
+      213: 6273831926315669013
+    second: Boss_Samurai_RangedAttack_166
+  - first:
+      213: -5143655333999015812
+    second: Boss_Samurai_RangedAttack_167
+  - first:
+      213: 8245186291965508621
+    second: Boss_Samurai_RangedAttack_168
+  - first:
+      213: -2009034526239266884
+    second: Boss_Samurai_RangedAttack_169
+  - first:
+      213: -97773197058795876
+    second: Boss_Samurai_RangedAttack_170
+  - first:
+      213: -7925885667679094280
+    second: Boss_Samurai_RangedAttack_171
+  - first:
+      213: 937782806853221257
+    second: Boss_Samurai_RangedAttack_172
+  - first:
+      213: 8652248373810462093
+    second: Boss_Samurai_RangedAttack_173
+  - first:
+      213: -1154373817951708011
+    second: Boss_Samurai_RangedAttack_174
+  - first:
+      213: -8574431227280079724
+    second: Boss_Samurai_RangedAttack_175
+  - first:
+      213: 5338724875173386084
+    second: Boss_Samurai_RangedAttack_176
+  - first:
+      213: 1659805469110502212
+    second: Boss_Samurai_RangedAttack_177
+  - first:
+      213: 1648568523569679052
+    second: Boss_Samurai_RangedAttack_178
+  - first:
+      213: -2929619743170164332
+    second: Boss_Samurai_RangedAttack_179
+  - first:
+      213: 6062677848923187914
+    second: Boss_Samurai_RangedAttack_180
+  - first:
+      213: -5629369570556669429
+    second: Boss_Samurai_RangedAttack_181
+  - first:
+      213: -6184128665469180111
+    second: Boss_Samurai_RangedAttack_182
+  - first:
+      213: -314415015964054592
+    second: Boss_Samurai_RangedAttack_183
+  - first:
+      213: 2185092202086591075
+    second: Boss_Samurai_RangedAttack_184
+  - first:
+      213: 7997465933595744185
+    second: Boss_Samurai_RangedAttack_185
+  - first:
+      213: 90989371274281520
+    second: Boss_Samurai_RangedAttack_186
+  - first:
+      213: 2771787122059560772
+    second: Boss_Samurai_RangedAttack_187
+  - first:
+      213: 835413113608701638
+    second: Boss_Samurai_RangedAttack_188
+  - first:
+      213: -7487979114362378358
+    second: Boss_Samurai_RangedAttack_189
+  - first:
+      213: 1737562434570981681
+    second: Boss_Samurai_RangedAttack_190
+  - first:
+      213: -2259035405091853330
+    second: Boss_Samurai_RangedAttack_191
+  - first:
+      213: 6613623931227920676
+    second: Boss_Samurai_RangedAttack_192
+  - first:
+      213: -4499754236862040254
+    second: Boss_Samurai_RangedAttack_193
+  - first:
+      213: -7273941778889704619
+    second: Boss_Samurai_RangedAttack_194
+  - first:
+      213: -6671576474357541038
+    second: Boss_Samurai_RangedAttack_195
+  - first:
+      213: -6134934705135080318
+    second: Boss_Samurai_RangedAttack_196
+  - first:
+      213: 2809228635617832580
+    second: Boss_Samurai_RangedAttack_197
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1853
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7822517, y: 0.4773237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee1dd3b66fa72730800000000000000
+      internalID: 3974338051816890081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1850
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.78225183, y: 0.4944671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69fe67e2d423f1f00800000000000000
+      internalID: 1089644941920366486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_2
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1850
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7822524, y: 0.5055358}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c761efcac3814f3e0800000000000000
+      internalID: -2020963683903072644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_3
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1850
+        width: 174
+        height: 132
+      alignment: 9
+      pivot: {x: 0.73983693, y: 0.4762416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccdb0bfd2837c4b50800000000000000
+      internalID: 6578760161617296844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_4
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1850
+        width: 177
+        height: 138
+      alignment: 9
+      pivot: {x: 0.72378385, y: 0.46738422}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6942af0198f52cb0800000000000000
+      internalID: -4889228518524565138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_5
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1847
+        width: 177
+        height: 150
+      alignment: 9
+      pivot: {x: 0.7048767, y: 0.447618}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5862d375620db20800000000000000
+      internalID: 3157065494916662719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_6
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1847
+        width: 168
+        height: 153
+      alignment: 9
+      pivot: {x: 0.7070451, y: 0.4284277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b94bcfc130670ef0800000000000000
+      internalID: -142039096183010890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_7
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1844
+        width: 159
+        height: 162
+      alignment: 9
+      pivot: {x: 0.71814275, y: 0.4213498}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc2a001f28ba11d0800000000000000
+      internalID: -3379186058116059957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_8
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 1844
+        width: 147
+        height: 165
+      alignment: 9
+      pivot: {x: 0.70705783, y: 0.4099099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f15fdde2dba6eb10800000000000000
+      internalID: 2010483206089822713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_9
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 1844
+        width: 141
+        height: 168
+      alignment: 9
+      pivot: {x: 0.7125322, y: 0.4020204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a161f4cb6a10d1900800000000000000
+      internalID: 656682936301458970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_10
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 1844
+        width: 135
+        height: 171
+      alignment: 9
+      pivot: {x: 0.6782082, y: 0.38646176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592f89d4a7a223b00800000000000000
+      internalID: 806753988028986005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_11
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 1844
+        width: 132
+        height: 171
+      alignment: 9
+      pivot: {x: 0.68545437, y: 0.38646176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ff6dc74a1ab6d00800000000000000
+      internalID: 967044272842276677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_12
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 1844
+        width: 126
+        height: 171
+      alignment: 9
+      pivot: {x: 0.6775387, y: 0.39386594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c9fd3735238b3ea0800000000000000
+      internalID: -5891971491620324919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_13
+      rect:
+        serializedVersion: 2
+        x: 3375
+        y: 1841
+        width: 135
+        height: 174
+      alignment: 9
+      pivot: {x: 0.6375633, y: 0.40054777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba7e3f6647998a10800000000000000
+      internalID: 1912225845565356721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_14
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 1844
+        width: 138
+        height: 171
+      alignment: 9
+      pivot: {x: 0.64069045, y: 0.38892958}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b5a5aaa6f75c5e0800000000000000
+      internalID: -1889964372510745786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_15
+      rect:
+        serializedVersion: 2
+        x: 3888
+        y: 1841
+        width: 135
+        height: 174
+      alignment: 9
+      pivot: {x: 0.6281847, y: 0.39569584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23fec49548e3937d0800000000000000
+      internalID: -2938248543727718606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_16
+      rect:
+        serializedVersion: 2
+        x: 4143
+        y: 1844
+        width: 135
+        height: 171
+      alignment: 9
+      pivot: {x: 0.6344365, y: 0.38646176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd14237548ebe1ba0800000000000000
+      internalID: -6116241768314682916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_17
+      rect:
+        serializedVersion: 2
+        x: 4398
+        y: 1844
+        width: 129
+        height: 171
+      alignment: 9
+      pivot: {x: 0.673408, y: 0.37905687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99bed1af72b486b0800000000000000
+      internalID: -5294911000634541667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_18
+      rect:
+        serializedVersion: 2
+        x: 4644
+        y: 1844
+        width: 138
+        height: 171
+      alignment: 9
+      pivot: {x: 0.7049189, y: 0.398803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c175ecc085166830800000000000000
+      internalID: 4063959356686037441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_19
+      rect:
+        serializedVersion: 2
+        x: 4878
+        y: 1847
+        width: 162
+        height: 168
+      alignment: 9
+      pivot: {x: 0.72406083, y: 0.3919714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02aaf4dae7959c4e0800000000000000
+      internalID: -1960937762134709728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_20
+      rect:
+        serializedVersion: 2
+        x: 5121
+        y: 1850
+        width: 174
+        height: 156
+      alignment: 9
+      pivot: {x: 0.75712216, y: 0.39718863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc4066e2f019d170800000000000000
+      internalID: 8203606831665270009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_21
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 1850
+        width: 171
+        height: 138
+      alignment: 9
+      pivot: {x: 0.76903725, y: 0.46941608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3a726a2b415e2a0800000000000000
+      internalID: -6708933312374135886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_22
+      rect:
+        serializedVersion: 2
+        x: 5631
+        y: 1853
+        width: 168
+        height: 120
+      alignment: 9
+      pivot: {x: 0.7939424, y: 0.5035177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3a623e216fc55b0800000000000000
+      internalID: -5378153294006410241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_23
+      rect:
+        serializedVersion: 2
+        x: 5886
+        y: 1853
+        width: 168
+        height: 120
+      alignment: 9
+      pivot: {x: 0.79896474, y: 0.510552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f856c60d2a4493a0800000000000000
+      internalID: -6659616391726475016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_24
+      rect:
+        serializedVersion: 2
+        x: 6054
+        y: 1859
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c741bcf57125a50800000000000000
+      internalID: 6508290111700237453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1589
+        width: 57
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5974188, y: 0.55700415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 725c86b85fc5d5b00800000000000000
+      internalID: 818912916926940455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_26
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1589
+        width: 69
+        height: 138
+      alignment: 9
+      pivot: {x: 0.63412875, y: 0.5536517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4c674b9ff970dd0800000000000000
+      internalID: -2519869571667147611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_27
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1592
+        width: 72
+        height: 135
+      alignment: 9
+      pivot: {x: 0.66710067, y: 0.56169885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2cf70255ea11b10800000000000000
+      internalID: 1950531794268832426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_28
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1592
+        width: 75
+        height: 132
+      alignment: 9
+      pivot: {x: 0.62339765, y: 0.57011276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef37532e4197e24f0800000000000000
+      internalID: -851610148924984322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_29
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1595
+        width: 84
+        height: 135
+      alignment: 9
+      pivot: {x: 0.65424746, y: 0.5479881}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f036e62e6d3b89e00800000000000000
+      internalID: 1051788248494269199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_30
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1598
+        width: 90
+        height: 132
+      alignment: 9
+      pivot: {x: 0.6799547, y: 0.521034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8e852c959cf7f30800000000000000
+      internalID: 4575597133781592233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_31
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1601
+        width: 99
+        height: 129
+      alignment: 9
+      pivot: {x: 0.72435784, y: 0.5215232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c5ff7f39d34f8c10800000000000000
+      internalID: 2057938155083920833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_32
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 1604
+        width: 108
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7399394, y: 0.5263354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df5b758e049f8390800000000000000
+      internalID: -7813864038374613034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_33
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 1601
+        width: 114
+        height: 120
+      alignment: 9
+      pivot: {x: 0.7232516, y: 0.5424184}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0785e45ccdd7e90800000000000000
+      internalID: -7026217103647018830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_34
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 1601
+        width: 120
+        height: 120
+      alignment: 9
+      pivot: {x: 0.72365725, y: 0.5424184}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad5fbf95dc1f0650800000000000000
+      internalID: 6201206915746192801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_35
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 1598
+        width: 123
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7332516, y: 0.57148063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac09f42b0591041f0800000000000000
+      internalID: -1062821677679800118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_36
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 1598
+        width: 123
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7106795, y: 0.56019455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48843702e49975770800000000000000
+      internalID: 8599510574318176388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_37
+      rect:
+        serializedVersion: 2
+        x: 3111
+        y: 1598
+        width: 123
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7332516, y: 0.56771827}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8385fba056c9e9f00800000000000000
+      internalID: 1125508914675144760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_38
+      rect:
+        serializedVersion: 2
+        x: 3366
+        y: 1598
+        width: 123
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7294902, y: 0.5286979}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97773a7bc181998d0800000000000000
+      internalID: -2839211578461292679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_39
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 1598
+        width: 123
+        height: 129
+      alignment: 9
+      pivot: {x: 0.73677075, y: 0.51963156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b35e4828b7820180800000000000000
+      internalID: -9150602267843472460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_40
+      rect:
+        serializedVersion: 2
+        x: 3879
+        y: 1598
+        width: 123
+        height: 129
+      alignment: 9
+      pivot: {x: 0.71961343, y: 0.47709715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24358f2f02e08bee0800000000000000
+      internalID: -1245229762289839294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_41
+      rect:
+        serializedVersion: 2
+        x: 4134
+        y: 1598
+        width: 123
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7230453, y: 0.47709715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f67b74c674f65b60800000000000000
+      internalID: 7734638200995149558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_42
+      rect:
+        serializedVersion: 2
+        x: 4389
+        y: 1598
+        width: 123
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7333389, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2060aacfadbe1cb30800000000000000
+      internalID: 4305982044517303810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_43
+      rect:
+        serializedVersion: 2
+        x: 4647
+        y: 1595
+        width: 120
+        height: 129
+      alignment: 9
+      pivot: {x: 0.73917234, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fedc88e20c4fc2d20800000000000000
+      internalID: 3255245736933641711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_44
+      rect:
+        serializedVersion: 2
+        x: 4902
+        y: 1592
+        width: 120
+        height: 132
+      alignment: 9
+      pivot: {x: 0.753243, y: 0.5223823}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7b993430de095c0800000000000000
+      internalID: -4210605053316581451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_45
+      rect:
+        serializedVersion: 2
+        x: 5169
+        y: 1589
+        width: 108
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7344835, y: 0.54676884}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34d6a5b0850cb710800000000000000
+      internalID: 1710248008855508031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_46
+      rect:
+        serializedVersion: 2
+        x: 5451
+        y: 1589
+        width: 78
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7076573, y: 0.54817003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1a228b196005990800000000000000
+      internalID: -7399406964840422993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_47
+      rect:
+        serializedVersion: 2
+        x: 5730
+        y: 1589
+        width: 54
+        height: 138
+      alignment: 9
+      pivot: {x: 0.53126806, y: 0.53364366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca796ef0d947ec2b0800000000000000
+      internalID: -5562380271830526036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_48
+      rect:
+        serializedVersion: 2
+        x: 5973
+        y: 1604
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b337b29f76a1910800000000000000
+      internalID: 1808872520216165122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_49
+      rect:
+        serializedVersion: 2
+        x: 5985
+        y: 1589
+        width: 54
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5547146, y: 0.5397604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047926c96185ee1f0800000000000000
+      internalID: -1013776011975551168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_50
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1340
+        width: 141
+        height: 126
+      alignment: 9
+      pivot: {x: 0.75977015, y: 0.56502473}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284680d9966ed4880800000000000000
+      internalID: -8624984370064104318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_51
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1340
+        width: 144
+        height: 126
+      alignment: 9
+      pivot: {x: 0.764399, y: 0.57649934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f395082cfa9ef88e0800000000000000
+      internalID: -1688874394148906689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_52
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1340
+        width: 153
+        height: 126
+      alignment: 9
+      pivot: {x: 0.78349674, y: 0.5497243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3049646c7c239bbb0800000000000000
+      internalID: -4919845284319161341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_53
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1343
+        width: 165
+        height: 120
+      alignment: 9
+      pivot: {x: 0.7307488, y: 0.5642598}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af3884467bf87c90800000000000000
+      internalID: -7171705921213022304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_54
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1337
+        width: 171
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7113787, y: 0.5688496}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a299b3f89f12dd4a0800000000000000
+      internalID: -6567055325902694102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_55
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1334
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.70856035, y: 0.57098436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce522f72fb3190be0800000000000000
+      internalID: -1510654488276228628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_56
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 1334
+        width: 171
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7029237, y: 0.5314313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01324212a34b701c0800000000000000
+      internalID: -4537459937795366128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_57
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 1331
+        width: 168
+        height: 144
+      alignment: 9
+      pivot: {x: 0.7065473, y: 0.5334685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230d9afe54e1b84a0800000000000000
+      internalID: -6590140344004128718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_58
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 1331
+        width: 174
+        height: 144
+      alignment: 9
+      pivot: {x: 0.6883461, y: 0.5234282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c4935e74fe27a20800000000000000
+      internalID: 3058770189005442205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_59
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1331
+        width: 174
+        height: 132
+      alignment: 9
+      pivot: {x: 0.6966553, y: 0.5766731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d630e1ea8b07fb0800000000000000
+      internalID: -4652015357106360977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_60
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 1331
+        width: 171
+        height: 132
+      alignment: 9
+      pivot: {x: 0.6916504, y: 0.57302207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a35fc61c7de4710800000000000000
+      internalID: 1679516936812444176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_61
+      rect:
+        serializedVersion: 2
+        x: 2826
+        y: 1331
+        width: 168
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7180219, y: 0.5713994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0cf26d31d5082a0800000000000000
+      internalID: -6737282702767046479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_62
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1331
+        width: 168
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7208906, y: 0.56068975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e95aee6e04557ed0800000000000000
+      internalID: -2416933204047275549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_63
+      rect:
+        serializedVersion: 2
+        x: 3336
+        y: 1334
+        width: 171
+        height: 132
+      alignment: 9
+      pivot: {x: 0.714197, y: 0.5657201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8654735f1e7caa7f0800000000000000
+      internalID: -600447827004930712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_64
+      rect:
+        serializedVersion: 2
+        x: 3591
+        y: 1334
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.72265196, y: 0.56724846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c36359766e767500800000000000000
+      internalID: 393640996028769216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_65
+      rect:
+        serializedVersion: 2
+        x: 3849
+        y: 1334
+        width: 165
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7336692, y: 0.589664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eca6b0e9cb556610800000000000000
+      internalID: 1613796964098813152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_66
+      rect:
+        serializedVersion: 2
+        x: 4104
+        y: 1337
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7237607, y: 0.58032423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3922071e73a0450800000000000000
+      internalID: 6055714090341536687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_67
+      rect:
+        serializedVersion: 2
+        x: 4359
+        y: 1337
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.73523533, y: 0.54109603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967c3cbe74a90ca80800000000000000
+      internalID: -8448583267258218647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_68
+      rect:
+        serializedVersion: 2
+        x: 4617
+        y: 1340
+        width: 162
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7469226, y: 0.55603975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 373ddf6ad36a1f540800000000000000
+      internalID: 5039992241729164147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_69
+      rect:
+        serializedVersion: 2
+        x: 4875
+        y: 1343
+        width: 153
+        height: 129
+      alignment: 9
+      pivot: {x: 0.77089715, y: 0.53736013}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f771bb601b32a2450800000000000000
+      internalID: 6064699091436902271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_70
+      rect:
+        serializedVersion: 2
+        x: 5133
+        y: 1343
+        width: 150
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7666764, y: 0.5298883}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c59a3d1f814d6b0800000000000000
+      internalID: -5272561836826731378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_71
+      rect:
+        serializedVersion: 2
+        x: 5394
+        y: 1343
+        width: 144
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7777879, y: 0.5431008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04143985acef4c290800000000000000
+      internalID: -7870886103713889984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_72
+      rect:
+        serializedVersion: 2
+        x: 5652
+        y: 1340
+        width: 144
+        height: 126
+      alignment: 9
+      pivot: {x: 0.76774764, y: 0.5497243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff2a831cd65f4960800000000000000
+      internalID: 7588379400363192304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_73
+      rect:
+        serializedVersion: 2
+        x: 5910
+        y: 1340
+        width: 141
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7529366, y: 0.5382497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ff2033548265020800000000000000
+      internalID: 2330094134884499358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_74
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1073
+        width: 120
+        height: 138
+      alignment: 9
+      pivot: {x: 0.29103884, y: 0.5211288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b955311abdccd30800000000000000
+      internalID: 4453175616423172931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_75
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1076
+        width: 126
+        height: 135
+      alignment: 9
+      pivot: {x: 0.33338758, y: 0.53023726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c165dea5f0bb1e0800000000000000
+      internalID: -2181132711327556601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_76
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1076
+        width: 135
+        height: 135
+      alignment: 9
+      pivot: {x: 0.3963302, y: 0.52591777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd4a38e4152eb360800000000000000
+      internalID: 7187222827055599090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_77
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1076
+        width: 132
+        height: 135
+      alignment: 9
+      pivot: {x: 0.41083318, y: 0.5277407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24316babad12314c0800000000000000
+      internalID: -4318070394399091902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_78
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1079
+        width: 126
+        height: 132
+      alignment: 9
+      pivot: {x: 0.44480097, y: 0.5162132}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20626ddbad89f47f0800000000000000
+      internalID: -626113757925988862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_79
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 1079
+        width: 114
+        height: 132
+      alignment: 9
+      pivot: {x: 0.4530704, y: 0.5081066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e1405c7715cecda0800000000000000
+      internalID: -5922579755285069339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_80
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1082
+        width: 93
+        height: 129
+      alignment: 9
+      pivot: {x: 0.47123602, y: 0.5124417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9761056244c1a2c70800000000000000
+      internalID: 8946994688751048313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_81
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1082
+        width: 69
+        height: 129
+      alignment: 9
+      pivot: {x: 0.48449177, y: 0.5248834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8857932cf836b70800000000000000
+      internalID: 8891108153709922507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_82
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 1085
+        width: 60
+        height: 126
+      alignment: 9
+      pivot: {x: 0.55349934, y: 0.5339685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20f5f450637e5b00800000000000000
+      internalID: 819219039807467567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_83
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 1085
+        width: 63
+        height: 123
+      alignment: 9
+      pivot: {x: 0.52547586, y: 0.55654436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6eca5eb57507ed40800000000000000
+      internalID: 5613461463803547247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_84
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 1088
+        width: 63
+        height: 120
+      alignment: 9
+      pivot: {x: 0.57642764, y: 0.55350035}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6434ee75ba145a0800000000000000
+      internalID: -6538756789817358598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_85
+      rect:
+        serializedVersion: 2
+        x: 2907
+        y: 1088
+        width: 66
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5486358, y: 0.5356669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856354ad7ca4b5730800000000000000
+      internalID: 3988864117187622488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_86
+      rect:
+        serializedVersion: 2
+        x: 3162
+        y: 1088
+        width: 66
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5324226, y: 0.54458314}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b95139fb79cf5680800000000000000
+      internalID: -8764064815540774478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_87
+      rect:
+        serializedVersion: 2
+        x: 3417
+        y: 1088
+        width: 69
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5387653, y: 0.5339685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4a6e9d0aebf84f0800000000000000
+      internalID: -824230608725695295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_88
+      rect:
+        serializedVersion: 2
+        x: 3675
+        y: 1085
+        width: 66
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5567405, y: 0.5248834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf6cc08db296a170800000000000000
+      internalID: 8189394315027181497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_89
+      rect:
+        serializedVersion: 2
+        x: 3903
+        y: 1085
+        width: 93
+        height: 129
+      alignment: 9
+      pivot: {x: 0.6783303, y: 0.5248834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e52d6b6805996cf0800000000000000
+      internalID: -258511640202500638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_90
+      rect:
+        serializedVersion: 2
+        x: 4158
+        y: 1082
+        width: 96
+        height: 123
+      alignment: 9
+      pivot: {x: 0.6616109, y: 0.5652441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f62db30019df630800000000000000
+      internalID: 3962482677345578880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_91
+      rect:
+        serializedVersion: 2
+        x: 4419
+        y: 1079
+        width: 90
+        height: 129
+      alignment: 9
+      pivot: {x: 0.6426649, y: 0.5497678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc25dd98e568fe340800000000000000
+      internalID: 4895279060573049548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_92
+      rect:
+        serializedVersion: 2
+        x: 4704
+        y: 1076
+        width: 60
+        height: 132
+      alignment: 9
+      pivot: {x: 0.46433106, y: 0.5202655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62f0b8595922198b0800000000000000
+      internalID: -5147294873253376218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_93
+      rect:
+        serializedVersion: 2
+        x: 4962
+        y: 1076
+        width: 75
+        height: 132
+      alignment: 9
+      pivot: {x: 0.35019532, y: 0.5283721}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b269a9571f3e7d90800000000000000
+      internalID: -7098166593168252238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_94
+      rect:
+        serializedVersion: 2
+        x: 5214
+        y: 1076
+        width: 108
+        height: 135
+      alignment: 9
+      pivot: {x: 0.27708605, y: 0.5237775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e392eb254f1f740800000000000000
+      internalID: 5184193282295021087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_95
+      rect:
+        serializedVersion: 2
+        x: 5466
+        y: 1073
+        width: 120
+        height: 138
+      alignment: 9
+      pivot: {x: 0.2860026, y: 0.53876793}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3e7d237f8f248a0800000000000000
+      internalID: -6322217186281135190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_96
+      rect:
+        serializedVersion: 2
+        x: 5721
+        y: 1073
+        width: 123
+        height: 138
+      alignment: 9
+      pivot: {x: 0.2868712, y: 0.55039823}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8ff7354bafbf6a0800000000000000
+      internalID: -6414257591857186568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_97
+      rect:
+        serializedVersion: 2
+        x: 5979
+        y: 1073
+        width: 120
+        height: 138
+      alignment: 9
+      pivot: {x: 0.28154296, y: 0.55039823}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c415b787caacfe380800000000000000
+      internalID: -8939703893202611892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_98
+      rect:
+        serializedVersion: 2
+        x: 5955
+        y: 1061
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29dbb94767d2bdb70800000000000000
+      internalID: 8924777073350524306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_99
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 819
+        width: 57
+        height: 201
+      alignment: 9
+      pivot: {x: 0.48122633, y: 0.3482848}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46eaeb5e96c72e2e0800000000000000
+      internalID: -2097977682133340572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_100
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 819
+        width: 69
+        height: 201
+      alignment: 9
+      pivot: {x: 0.43021646, y: 0.35893166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74acf5f492f71a890800000000000000
+      internalID: -7448532493292025273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_101
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 822
+        width: 75
+        height: 198
+      alignment: 9
+      pivot: {x: 0.40013427, y: 0.3459861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f349f158129b3c0800000000000000
+      internalID: -4343403509977956571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_102
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 822
+        width: 75
+        height: 195
+      alignment: 9
+      pivot: {x: 0.41440022, y: 0.35184732}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15ff8674da9c5a000800000000000000
+      internalID: 46665117221846865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_103
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 825
+        width: 84
+        height: 192
+      alignment: 9
+      pivot: {x: 0.37261817, y: 0.3244543}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af11fba7191ded1c0800000000000000
+      internalID: -4476910556799888902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_104
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 825
+        width: 90
+        height: 189
+      alignment: 9
+      pivot: {x: 0.33355576, y: 0.34714407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9efdf2c621ae450800000000000000
+      internalID: 6118723299605211569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_105
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 828
+        width: 99
+        height: 183
+      alignment: 9
+      pivot: {x: 0.28924376, y: 0.3421324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cbf3df6376338200800000000000000
+      internalID: 181048279450254277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_106
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 825
+        width: 108
+        height: 180
+      alignment: 9
+      pivot: {x: 0.27708378, y: 0.3603068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71854b2e2deb91740800000000000000
+      internalID: 5123335864066529303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_107
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 822
+        width: 117
+        height: 177
+      alignment: 9
+      pivot: {x: 0.2850853, y: 0.3760745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db92df36ba0fee1e0800000000000000
+      internalID: -2166529751811020355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_108
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 822
+        width: 120
+        height: 174
+      alignment: 9
+      pivot: {x: 0.2949178, y: 0.38623643}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81b0d7b38a4f70c50800000000000000
+      internalID: 6631537979716078360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_109
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 819
+        width: 123
+        height: 171
+      alignment: 9
+      pivot: {x: 0.27817145, y: 0.40301263}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c01a44fa206737a0800000000000000
+      internalID: -6397539008053112632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_110
+      rect:
+        serializedVersion: 2
+        x: 2910
+        y: 819
+        width: 123
+        height: 168
+      alignment: 9
+      pivot: {x: 0.2694717, y: 0.41083416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd846230ea7018770800000000000000
+      internalID: 8611172406467643611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_111
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 819
+        width: 126
+        height: 168
+      alignment: 9
+      pivot: {x: 0.27496046, y: 0.40446508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01288c933cabc29b0800000000000000
+      internalID: -5103498930066783728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_112
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 819
+        width: 123
+        height: 168
+      alignment: 9
+      pivot: {x: 0.2346767, y: 0.40128073}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ab202868a6c9f30800000000000000
+      internalID: 4583655646695701005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_113
+      rect:
+        serializedVersion: 2
+        x: 3678
+        y: 822
+        width: 123
+        height: 165
+      alignment: 9
+      pivot: {x: 0.24772334, y: 0.38975868}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49c9882ffd31823f0800000000000000
+      internalID: -925467870856962924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_114
+      rect:
+        serializedVersion: 2
+        x: 3936
+        y: 822
+        width: 123
+        height: 165
+      alignment: 9
+      pivot: {x: 0.24772532, y: 0.39300093}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135586ec5cfae1d90800000000000000
+      internalID: -7125064296347183823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_115
+      rect:
+        serializedVersion: 2
+        x: 4191
+        y: 825
+        width: 123
+        height: 162
+      alignment: 9
+      pivot: {x: 0.27817342, y: 0.3811122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a13ad26fffa20dc0800000000000000
+      internalID: -3674180834570915415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_116
+      rect:
+        serializedVersion: 2
+        x: 4446
+        y: 828
+        width: 123
+        height: 159
+      alignment: 9
+      pivot: {x: 0.2868712, y: 0.37886903}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69814001ab50e47b0800000000000000
+      internalID: -5238243019894548330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_117
+      rect:
+        serializedVersion: 2
+        x: 4704
+        y: 828
+        width: 123
+        height: 165
+      alignment: 9
+      pivot: {x: 0.26512083, y: 0.36381948}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee3b0708cbcae130800000000000000
+      internalID: 3596911312380837603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_118
+      rect:
+        serializedVersion: 2
+        x: 4962
+        y: 825
+        width: 120
+        height: 183
+      alignment: 9
+      pivot: {x: 0.25924885, y: 0.33920905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e20c9a63a6f0b300800000000000000
+      internalID: 265983559743570665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_119
+      rect:
+        serializedVersion: 2
+        x: 5220
+        y: 822
+        width: 105
+        height: 195
+      alignment: 9
+      pivot: {x: 0.27580914, y: 0.3408732}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f48dded7fac04490800000000000000
+      internalID: -7763982591641942791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_120
+      rect:
+        serializedVersion: 2
+        x: 5478
+        y: 819
+        width: 78
+        height: 201
+      alignment: 9
+      pivot: {x: 0.34910232, y: 0.35094637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3c531ea1ebbd420800000000000000
+      internalID: 2655925427921863595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_121
+      rect:
+        serializedVersion: 2
+        x: 5736
+        y: 819
+        width: 54
+        height: 201
+      alignment: 9
+      pivot: {x: 0.45046657, y: 0.35360825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a09707d4658e2400800000000000000
+      internalID: 301324893231222944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_122
+      rect:
+        serializedVersion: 2
+        x: 5991
+        y: 819
+        width: 54
+        height: 201
+      alignment: 9
+      pivot: {x: 0.49999097, y: 0.35893166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bee1ea2269b9790800000000000000
+      internalID: -7522253676897965157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_123
+      rect:
+        serializedVersion: 2
+        x: 6051
+        y: 777
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6d8e2362c70a700800000000000000
+      internalID: 549575658043922173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_124
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 564
+        width: 120
+        height: 183
+      alignment: 9
+      pivot: {x: 0.7093469, y: 0.39088282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9231dce1556ba02f0800000000000000
+      internalID: -1005791090058652887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_125
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 564
+        width: 126
+        height: 183
+      alignment: 9
+      pivot: {x: 0.66359144, y: 0.3838431}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c1112823489ce30800000000000000
+      internalID: 4524292653135764505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_126
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 564
+        width: 135
+        height: 186
+      alignment: 9
+      pivot: {x: 0.6001998, y: 0.37879008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d260bedd3813be5b0800000000000000
+      internalID: -5338118490883946963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_127
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 564
+        width: 132
+        height: 189
+      alignment: 9
+      pivot: {x: 0.587837, y: 0.37389782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a03b63e292de200800000000000000
+      internalID: 210870036019218946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_128
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 564
+        width: 126
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5613462, y: 0.39775515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614db53deb0f16b80800000000000000
+      internalID: -8403170727316171754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_129
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 564
+        width: 114
+        height: 192
+      alignment: 9
+      pivot: {x: 0.53955185, y: 0.39264265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119ca73078cb7f520800000000000000
+      internalID: 2735862586715851025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_130
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 567
+        width: 93
+        height: 189
+      alignment: 9
+      pivot: {x: 0.55540943, y: 0.37048987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed62550a6fa0ba780800000000000000
+      internalID: -8670824603203590434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_131
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 567
+        width: 69
+        height: 189
+      alignment: 9
+      pivot: {x: 0.59335196, y: 0.37048987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a377cd2d16401a950800000000000000
+      internalID: 6458448158822004538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_132
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 567
+        width: 60
+        height: 189
+      alignment: 9
+      pivot: {x: 0.4677897, y: 0.35685706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4128404fd420ef10800000000000000
+      internalID: 2296876351233728844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_133
+      rect:
+        serializedVersion: 2
+        x: 2406
+        y: 567
+        width: 63
+        height: 189
+      alignment: 9
+      pivot: {x: 0.45909676, y: 0.35004082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7e4e90038c23b20800000000000000
+      internalID: 3112770401116415967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_134
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 567
+        width: 66
+        height: 189
+      alignment: 9
+      pivot: {x: 0.48047984, y: 0.35685706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c76f121d27c988b60800000000000000
+      internalID: 7748615175839807100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_135
+      rect:
+        serializedVersion: 2
+        x: 2916
+        y: 567
+        width: 66
+        height: 189
+      alignment: 9
+      pivot: {x: 0.4707179, y: 0.35004082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45dc71df194d09360800000000000000
+      internalID: 7174467929882742100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_136
+      rect:
+        serializedVersion: 2
+        x: 3171
+        y: 567
+        width: 66
+        height: 189
+      alignment: 9
+      pivot: {x: 0.48047614, y: 0.33300006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 205d164e159b849d0800000000000000
+      internalID: -2789776207780915966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_137
+      rect:
+        serializedVersion: 2
+        x: 3426
+        y: 567
+        width: 69
+        height: 189
+      alignment: 9
+      pivot: {x: 0.49999645, y: 0.33300006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e359e3928f215b90800000000000000
+      internalID: -7254965286843362330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_138
+      rect:
+        serializedVersion: 2
+        x: 3681
+        y: 567
+        width: 69
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5373394, y: 0.35004082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fd40a23871d19a0800000000000000
+      internalID: -6260822054862004403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_139
+      rect:
+        serializedVersion: 2
+        x: 3939
+        y: 567
+        width: 96
+        height: 189
+      alignment: 9
+      pivot: {x: 0.3590927, y: 0.35004082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6a6d80c7064dc50800000000000000
+      internalID: 6689077432392525476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_140
+      rect:
+        serializedVersion: 2
+        x: 4194
+        y: 567
+        width: 96
+        height: 189
+      alignment: 9
+      pivot: {x: 0.3792216, y: 0.34322459}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a894e0d4589250e30800000000000000
+      internalID: 4469023857735256458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_141
+      rect:
+        serializedVersion: 2
+        x: 4452
+        y: 567
+        width: 87
+        height: 189
+      alignment: 9
+      pivot: {x: 0.39634407, y: 0.33640802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01808b80c538fb6f0800000000000000
+      internalID: -666669788521035760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_142
+      rect:
+        serializedVersion: 2
+        x: 4710
+        y: 567
+        width: 57
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5452046, y: 0.3534491}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429b448c715bfbfa0800000000000000
+      internalID: -5782704282771605212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_143
+      rect:
+        serializedVersion: 2
+        x: 4947
+        y: 564
+        width: 75
+        height: 192
+      alignment: 9
+      pivot: {x: 0.6889453, y: 0.36244836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b53aa74c2c9cd620800000000000000
+      internalID: 2800284782312437171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_144
+      rect:
+        serializedVersion: 2
+        x: 5175
+        y: 564
+        width: 108
+        height: 192
+      alignment: 9
+      pivot: {x: 0.720676, y: 0.3658034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df982b9fdd600f560800000000000000
+      internalID: 7345378542688045565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_145
+      rect:
+        serializedVersion: 2
+        x: 5421
+        y: 564
+        width: 120
+        height: 189
+      alignment: 9
+      pivot: {x: 0.6986084, y: 0.37048987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248368e36f0e8b0e0800000000000000
+      internalID: -2253804265283372990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_146
+      rect:
+        serializedVersion: 2
+        x: 5676
+        y: 564
+        width: 123
+        height: 183
+      alignment: 9
+      pivot: {x: 0.7199489, y: 0.4049626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419b771c072ffb370800000000000000
+      internalID: 8340651601009555732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_147
+      rect:
+        serializedVersion: 2
+        x: 5934
+        y: 564
+        width: 120
+        height: 180
+      alignment: 9
+      pivot: {x: 0.72008055, y: 0.4033783}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50fdbe231df74f10800000000000000
+      internalID: 2254048397352628317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_148
+      rect:
+        serializedVersion: 2
+        x: 6069
+        y: 549
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56cc2e7830fa2ed60800000000000000
+      internalID: 7918083524570303589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_149
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 312
+        width: 141
+        height: 162
+      alignment: 9
+      pivot: {x: 0.20762229, y: 0.38469028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd12f09487d409be0800000000000000
+      internalID: -1472591899133009444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_150
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 312
+        width: 144
+        height: 159
+      alignment: 9
+      pivot: {x: 0.21818691, y: 0.41897583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50bb99e39facc360800000000000000
+      internalID: 7191315754818187355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_151
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 315
+        width: 144
+        height: 156
+      alignment: 9
+      pivot: {x: 0.20029408, y: 0.40090102}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a987687442732a770800000000000000
+      internalID: 8620513265698896026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_152
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 315
+        width: 150
+        height: 153
+      alignment: 9
+      pivot: {x: 0.18651652, y: 0.40737835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 340f86a821dc012a0800000000000000
+      internalID: -6768684760422617021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_153
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 315
+        width: 153
+        height: 147
+      alignment: 9
+      pivot: {x: 0.18003297, y: 0.4167437}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded40fd1bfa1e4e10800000000000000
+      internalID: 2183712535162670573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_154
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 312
+        width: 162
+        height: 144
+      alignment: 9
+      pivot: {x: 0.2176898, y: 0.45079464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af7fa08b0fc16260800000000000000
+      internalID: 7089174936768446368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_155
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 309
+        width: 168
+        height: 138
+      alignment: 9
+      pivot: {x: 0.2292139, y: 0.46265754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f68b95f465b583f0800000000000000
+      internalID: -899113105368578311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_156
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 306
+        width: 168
+        height: 135
+      alignment: 9
+      pivot: {x: 0.24325562, y: 0.47757795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e4411120d60dd60800000000000000
+      internalID: 7912944400933867025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_157
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 306
+        width: 165
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2356756, y: 0.49639383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba630d1cd3a095110800000000000000
+      internalID: 1250041631932954283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_158
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 303
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.24760714, y: 0.5035211}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be89a3aa558bf1650800000000000000
+      internalID: 6205881489607530731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_159
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 303
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.25823367, y: 0.50704294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e85d9e7c146a7540800000000000000
+      internalID: 5006424009321830624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_160
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 303
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.2566194, y: 0.51408637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0cde665dada54870800000000000000
+      internalID: 8666524017935440907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_161
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 303
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.24850754, y: 0.50704294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed45fb36a9a717e70800000000000000
+      internalID: 9111198324664259806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_162
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 303
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.2715158, y: 0.51056474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1e64a7ce603e7d0800000000000000
+      internalID: -2890458923108212258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_163
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 303
+        width: 174
+        height: 129
+      alignment: 9
+      pivot: {x: 0.2702328, y: 0.50704294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2ea20846c7c5b00800000000000000
+      internalID: 818666003363455698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_164
+      rect:
+        serializedVersion: 2
+        x: 3912
+        y: 306
+        width: 174
+        height: 126
+      alignment: 9
+      pivot: {x: 0.272844, y: 0.5036052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba6c1762bba06710800000000000000
+      internalID: 1684535043359009462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_165
+      rect:
+        serializedVersion: 2
+        x: 4173
+        y: 306
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.25391498, y: 0.5108163}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c37f2405b601670800000000000000
+      internalID: 8507417688567921745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_166
+      rect:
+        serializedVersion: 2
+        x: 4428
+        y: 312
+        width: 171
+        height: 120
+      alignment: 9
+      pivot: {x: 0.2662018, y: 0.48485592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516dc8495e0211750800000000000000
+      internalID: 6273831926315669013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_167
+      rect:
+        serializedVersion: 2
+        x: 4686
+        y: 315
+        width: 171
+        height: 117
+      alignment: 9
+      pivot: {x: 0.26088497, y: 0.48834985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7802f9d9b01e98b0800000000000000
+      internalID: -5143655333999015812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_168
+      rect:
+        serializedVersion: 2
+        x: 4941
+        y: 318
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.26885736, y: 0.4366079}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c36876f39cc6270800000000000000
+      internalID: 8245186291965508621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_169
+      rect:
+        serializedVersion: 2
+        x: 5202
+        y: 315
+        width: 165
+        height: 153
+      alignment: 9
+      pivot: {x: 0.24668561, y: 0.38419637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb763022eb97e14e0800000000000000
+      internalID: -2009034526239266884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_170
+      rect:
+        serializedVersion: 2
+        x: 5469
+        y: 312
+        width: 153
+        height: 162
+      alignment: 9
+      pivot: {x: 0.19415721, y: 0.39904296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9691c89bc3a4aef0800000000000000
+      internalID: -97773197058795876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_171
+      rect:
+        serializedVersion: 2
+        x: 5724
+        y: 312
+        width: 144
+        height: 162
+      alignment: 9
+      pivot: {x: 0.22551812, y: 0.39343432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9b0a77af8910290800000000000000
+      internalID: -7925885667679094280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_172
+      rect:
+        serializedVersion: 2
+        x: 5979
+        y: 312
+        width: 141
+        height: 162
+      alignment: 9
+      pivot: {x: 0.2357879, y: 0.38221684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b74f68e7ca30d00800000000000000
+      internalID: 937782806853221257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_173
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 57
+        width: 171
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2061802, y: 0.540898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d7c6ded06f21870800000000000000
+      internalID: 8652248373810462093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_174
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 57
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2025379, y: 0.5252383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c1af2f027daffe0800000000000000
+      internalID: -1154373817951708011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_175
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 57
+        width: 171
+        height: 126
+      alignment: 9
+      pivot: {x: 0.21041389, y: 0.53966063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49444f26a30810980800000000000000
+      internalID: -8574431227280079724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_176
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 57
+        width: 177
+        height: 126
+      alignment: 9
+      pivot: {x: 0.23306292, y: 0.5288439}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467504afcf5f61a40800000000000000
+      internalID: 5338724875173386084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_177
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 57
+        width: 177
+        height: 126
+      alignment: 9
+      pivot: {x: 0.26642984, y: 0.5360551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4430596b740d80710800000000000000
+      internalID: 1659805469110502212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_178
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 54
+        width: 174
+        height: 129
+      alignment: 9
+      pivot: {x: 0.27806845, y: 0.5352165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccac2437654e0e610800000000000000
+      internalID: 1648568523569679052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_179
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 54
+        width: 171
+        height: 129
+      alignment: 9
+      pivot: {x: 0.29011545, y: 0.54578173}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4990f598d56e757d0800000000000000
+      internalID: -2929619743170164332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_180
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 54
+        width: 159
+        height: 129
+      alignment: 9
+      pivot: {x: 0.27998707, y: 0.53873825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca22b4d165f22450800000000000000
+      internalID: 6062677848923187914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_181
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 54
+        width: 147
+        height: 126
+      alignment: 9
+      pivot: {x: 0.27439082, y: 0.5649006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b029395833670e1b0800000000000000
+      internalID: -5629369570556669429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_182
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 54
+        width: 141
+        height: 126
+      alignment: 9
+      pivot: {x: 0.28734487, y: 0.5468726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13726616ebf8d2aa0800000000000000
+      internalID: -6184128665469180111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_183
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 54
+        width: 138
+        height: 126
+      alignment: 9
+      pivot: {x: 0.29918194, y: 0.5576894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cbe9657539f2abf0800000000000000
+      internalID: -314415015964054592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_184
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 54
+        width: 129
+        height: 126
+      alignment: 9
+      pivot: {x: 0.30982202, y: 0.5432671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ae8dad7c1035e10800000000000000
+      internalID: 2185092202086591075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_185
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 54
+        width: 129
+        height: 126
+      alignment: 9
+      pivot: {x: 0.30982202, y: 0.5540838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7134be4e4bcfe60800000000000000
+      internalID: 7997465933595744185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_186
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 54
+        width: 135
+        height: 126
+      alignment: 9
+      pivot: {x: 0.35529152, y: 0.5540838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 032c321e952434100800000000000000
+      internalID: 90989371274281520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_187
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 54
+        width: 135
+        height: 126
+      alignment: 9
+      pivot: {x: 0.35865703, y: 0.5468726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447cc53b3bd577620800000000000000
+      internalID: 2771787122059560772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_188
+      rect:
+        serializedVersion: 2
+        x: 3912
+        y: 54
+        width: 138
+        height: 126
+      alignment: 9
+      pivot: {x: 0.3288079, y: 0.5360559}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c68955fccbf79b00800000000000000
+      internalID: 835413113608701638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_189
+      rect:
+        serializedVersion: 2
+        x: 4170
+        y: 54
+        width: 135
+        height: 126
+      alignment: 9
+      pivot: {x: 0.3216399, y: 0.5360559}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87e2e22baa551890800000000000000
+      internalID: -7487979114362378358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_190
+      rect:
+        serializedVersion: 2
+        x: 4434
+        y: 54
+        width: 126
+        height: 126
+      alignment: 9
+      pivot: {x: 0.30168805, y: 0.5108168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1319aa704df0d1810800000000000000
+      internalID: 1737562434570981681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_191
+      rect:
+        serializedVersion: 2
+        x: 4689
+        y: 57
+        width: 138
+        height: 123
+      alignment: 9
+      pivot: {x: 0.2893031, y: 0.5184668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb2878944b46a0e0800000000000000
+      internalID: -2259035405091853330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_192
+      rect:
+        serializedVersion: 2
+        x: 4944
+        y: 57
+        width: 162
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2448007, y: 0.5108159}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429dcdaccef48cb50800000000000000
+      internalID: 6613623931227920676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_193
+      rect:
+        serializedVersion: 2
+        x: 5202
+        y: 57
+        width: 171
+        height: 126
+      alignment: 9
+      pivot: {x: 0.22634834, y: 0.5180271}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247774fbc59ad81c0800000000000000
+      internalID: -4499754236862040254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_194
+      rect:
+        serializedVersion: 2
+        x: 5460
+        y: 57
+        width: 174
+        height: 126
+      alignment: 9
+      pivot: {x: 0.21801478, y: 0.50360477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55bf768bd74cd0b90800000000000000
+      internalID: -7273941778889704619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_195
+      rect:
+        serializedVersion: 2
+        x: 5721
+        y: 57
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20523798, y: 0.5072103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257d01a4b8cc963a0800000000000000
+      internalID: -6671576474357541038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_196
+      rect:
+        serializedVersion: 2
+        x: 5976
+        y: 57
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20253499, y: 0.50360477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c2534d3655cdaa0800000000000000
+      internalID: -6134934705135080318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_RangedAttack_197
+      rect:
+        serializedVersion: 2
+        x: 5970
+        y: 9
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48e2bd66f826cf620800000000000000
+      internalID: 2809228635617832580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boss_Samurai_RangedAttack_162: -2890458923108212258
+      Boss_Samurai_RangedAttack_40: -1245229762289839294
+      Boss_Samurai_RangedAttack_86: -8764064815540774478
+      Boss_Samurai_RangedAttack_195: -6671576474357541038
+      Boss_Samurai_RangedAttack_14: -1889964372510745786
+      Boss_Samurai_RangedAttack_116: -5238243019894548330
+      Boss_Samurai_RangedAttack_50: -8624984370064104318
+      Boss_Samurai_RangedAttack_45: 1710248008855508031
+      Boss_Samurai_RangedAttack_186: 90989371274281520
+      Boss_Samurai_RangedAttack_189: -7487979114362378358
+      Boss_Samurai_RangedAttack_24: 6508290111700237453
+      Boss_Samurai_RangedAttack_47: -5562380271830526036
+      Boss_Samurai_RangedAttack_123: 549575658043922173
+      Boss_Samurai_RangedAttack_32: -7813864038374613034
+      Boss_Samurai_RangedAttack_101: -4343403509977956571
+      Boss_Samurai_RangedAttack_44: -4210605053316581451
+      Boss_Samurai_RangedAttack_67: -8448583267258218647
+      Boss_Samurai_RangedAttack_193: -4499754236862040254
+      Boss_Samurai_RangedAttack_152: -6768684760422617021
+      Boss_Samurai_RangedAttack_165: 8507417688567921745
+      Boss_Samurai_RangedAttack_66: 6055714090341536687
+      Boss_Samurai_RangedAttack_82: 819219039807467567
+      Boss_Samurai_RangedAttack_89: -258511640202500638
+      Boss_Samurai_RangedAttack_167: -5143655333999015812
+      Boss_Samurai_RangedAttack_139: 6689077432392525476
+      Boss_Samurai_RangedAttack_85: 3988864117187622488
+      Boss_Samurai_RangedAttack_160: 8666524017935440907
+      Boss_Samurai_RangedAttack_161: 9111198324664259806
+      Boss_Samurai_RangedAttack_117: 3596911312380837603
+      Boss_Samurai_RangedAttack_5: 3157065494916662719
+      Boss_Samurai_RangedAttack_114: -7125064296347183823
+      Boss_Samurai_RangedAttack_53: -7171705921213022304
+      Boss_Samurai_RangedAttack_134: 7748615175839807100
+      Boss_Samurai_RangedAttack_79: -5922579755285069339
+      Boss_Samurai_RangedAttack_154: 7089174936768446368
+      Boss_Samurai_RangedAttack_7: -3379186058116059957
+      Boss_Samurai_RangedAttack_48: 1808872520216165122
+      Boss_Samurai_RangedAttack_147: 2254048397352628317
+      Boss_Samurai_RangedAttack_64: 393640996028769216
+      Boss_Samurai_RangedAttack_118: 265983559743570665
+      Boss_Samurai_RangedAttack_100: -7448532493292025273
+      Boss_Samurai_RangedAttack_112: 4583655646695701005
+      Boss_Samurai_RangedAttack_83: 5613461463803547247
+      Boss_Samurai_RangedAttack_196: -6134934705135080318
+      Boss_Samurai_RangedAttack_159: 5006424009321830624
+      Boss_Samurai_RangedAttack_151: 8620513265698896026
+      Boss_Samurai_RangedAttack_57: -6590140344004128718
+      Boss_Samurai_RangedAttack_173: 8652248373810462093
+      Boss_Samurai_RangedAttack_13: 1912225845565356721
+      Boss_Samurai_RangedAttack_4: -4889228518524565138
+      Boss_Samurai_RangedAttack_28: -851610148924984322
+      Boss_Samurai_RangedAttack_111: -5103498930066783728
+      Boss_Samurai_RangedAttack_56: -4537459937795366128
+      Boss_Samurai_RangedAttack_49: -1013776011975551168
+      Boss_Samurai_RangedAttack_42: 4305982044517303810
+      Boss_Samurai_RangedAttack_18: 4063959356686037441
+      Boss_Samurai_RangedAttack_110: 8611172406467643611
+      Boss_Samurai_RangedAttack_29: 1051788248494269199
+      Boss_Samurai_RangedAttack_182: -6184128665469180111
+      Boss_Samurai_RangedAttack_76: 7187222827055599090
+      Boss_Samurai_RangedAttack_17: -5294911000634541667
+      Boss_Samurai_RangedAttack_2: -2020963683903072644
+      Boss_Samurai_RangedAttack_77: -4318070394399091902
+      Boss_Samurai_RangedAttack_190: 1737562434570981681
+      Boss_Samurai_RangedAttack_92: -5147294873253376218
+      Boss_Samurai_RangedAttack_122: -7522253676897965157
+      Boss_Samurai_RangedAttack_170: -97773197058795876
+      Boss_Samurai_RangedAttack_192: 6613623931227920676
+      Boss_Samurai_RangedAttack_156: 7912944400933867025
+      Boss_Samurai_RangedAttack_125: 4524292653135764505
+      Boss_Samurai_RangedAttack_55: -1510654488276228628
+      Boss_Samurai_RangedAttack_149: -1472591899133009444
+      Boss_Samurai_RangedAttack_133: 3112770401116415967
+      Boss_Samurai_RangedAttack_115: -3674180834570915415
+      Boss_Samurai_RangedAttack_180: 6062677848923187914
+      Boss_Samurai_RangedAttack_98: 8924777073350524306
+      Boss_Samurai_RangedAttack_88: 8189394315027181497
+      Boss_Samurai_RangedAttack_71: -7870886103713889984
+      Boss_Samurai_RangedAttack_126: -5338118490883946963
+      Boss_Samurai_RangedAttack_184: 2185092202086591075
+      Boss_Samurai_RangedAttack_106: 5123335864066529303
+      Boss_Samurai_RangedAttack_146: 8340651601009555732
+      Boss_Samurai_RangedAttack_21: -6708933312374135886
+      Boss_Samurai_RangedAttack_70: -5272561836826731378
+      Boss_Samurai_RangedAttack_69: 6064699091436902271
+      Boss_Samurai_RangedAttack_25: 818912916926940455
+      Boss_Samurai_RangedAttack_0: 3974338051816890081
+      Boss_Samurai_RangedAttack_68: 5039992241729164147
+      Boss_Samurai_RangedAttack_15: -2938248543727718606
+      Boss_Samurai_RangedAttack_194: -7273941778889704619
+      Boss_Samurai_RangedAttack_188: 835413113608701638
+      Boss_Samurai_RangedAttack_58: 3058770189005442205
+      Boss_Samurai_RangedAttack_175: -8574431227280079724
+      Boss_Samurai_RangedAttack_11: 967044272842276677
+      Boss_Samurai_RangedAttack_137: -7254965286843362330
+      Boss_Samurai_RangedAttack_103: -4476910556799888902
+      Boss_Samurai_RangedAttack_157: 1250041631932954283
+      Boss_Samurai_RangedAttack_177: 1659805469110502212
+      Boss_Samurai_RangedAttack_3: 6578760161617296844
+      Boss_Samurai_RangedAttack_33: -7026217103647018830
+      Boss_Samurai_RangedAttack_178: 1648568523569679052
+      Boss_Samurai_RangedAttack_46: -7399406964840422993
+      Boss_Samurai_RangedAttack_36: 8599510574318176388
+      Boss_Samurai_RangedAttack_6: -142039096183010890
+      Boss_Samurai_RangedAttack_52: -4919845284319161341
+      Boss_Samurai_RangedAttack_8: 2010483206089822713
+      Boss_Samurai_RangedAttack_163: 818666003363455698
+      Boss_Samurai_RangedAttack_142: -5782704282771605212
+      Boss_Samurai_RangedAttack_153: 2183712535162670573
+      Boss_Samurai_RangedAttack_34: 6201206915746192801
+      Boss_Samurai_RangedAttack_140: 4469023857735256458
+      Boss_Samurai_RangedAttack_10: 806753988028986005
+      Boss_Samurai_RangedAttack_150: 7191315754818187355
+      Boss_Samurai_RangedAttack_138: -6260822054862004403
+      Boss_Samurai_RangedAttack_12: -5891971491620324919
+      Boss_Samurai_RangedAttack_96: -6414257591857186568
+      Boss_Samurai_RangedAttack_51: -1688874394148906689
+      Boss_Samurai_RangedAttack_63: -600447827004930712
+      Boss_Samurai_RangedAttack_105: 181048279450254277
+      Boss_Samurai_RangedAttack_87: -824230608725695295
+      Boss_Samurai_RangedAttack_80: 8946994688751048313
+      Boss_Samurai_RangedAttack_37: 1125508914675144760
+      Boss_Samurai_RangedAttack_127: 210870036019218946
+      Boss_Samurai_RangedAttack_168: 8245186291965508621
+      Boss_Samurai_RangedAttack_107: -2166529751811020355
+      Boss_Samurai_RangedAttack_62: -2416933204047275549
+      Boss_Samurai_RangedAttack_38: -2839211578461292679
+      Boss_Samurai_RangedAttack_145: -2253804265283372990
+      Boss_Samurai_RangedAttack_131: 6458448158822004538
+      Boss_Samurai_RangedAttack_95: -6322217186281135190
+      Boss_Samurai_RangedAttack_20: 8203606831665270009
+      Boss_Samurai_RangedAttack_39: -9150602267843472460
+      Boss_Samurai_RangedAttack_61: -6737282702767046479
+      Boss_Samurai_RangedAttack_75: -2181132711327556601
+      Boss_Samurai_RangedAttack_35: -1062821677679800118
+      Boss_Samurai_RangedAttack_26: -2519869571667147611
+      Boss_Samurai_RangedAttack_27: 1950531794268832426
+      Boss_Samurai_RangedAttack_54: -6567055325902694102
+      Boss_Samurai_RangedAttack_104: 6118723299605211569
+      Boss_Samurai_RangedAttack_187: 2771787122059560772
+      Boss_Samurai_RangedAttack_81: 8891108153709922507
+      Boss_Samurai_RangedAttack_171: -7925885667679094280
+      Boss_Samurai_RangedAttack_135: 7174467929882742100
+      Boss_Samurai_RangedAttack_197: 2809228635617832580
+      Boss_Samurai_RangedAttack_129: 2735862586715851025
+      Boss_Samurai_RangedAttack_109: -6397539008053112632
+      Boss_Samurai_RangedAttack_78: -626113757925988862
+      Boss_Samurai_RangedAttack_19: -1960937762134709728
+      Boss_Samurai_RangedAttack_99: -2097977682133340572
+      Boss_Samurai_RangedAttack_9: 656682936301458970
+      Boss_Samurai_RangedAttack_65: 1613796964098813152
+      Boss_Samurai_RangedAttack_191: -2259035405091853330
+      Boss_Samurai_RangedAttack_73: 2330094134884499358
+      Boss_Samurai_RangedAttack_128: -8403170727316171754
+      Boss_Samurai_RangedAttack_124: -1005791090058652887
+      Boss_Samurai_RangedAttack_1: 1089644941920366486
+      Boss_Samurai_RangedAttack_23: -6659616391726475016
+      Boss_Samurai_RangedAttack_43: 3255245736933641711
+      Boss_Samurai_RangedAttack_120: 2655925427921863595
+      Boss_Samurai_RangedAttack_141: -666669788521035760
+      Boss_Samurai_RangedAttack_41: 7734638200995149558
+      Boss_Samurai_RangedAttack_102: 46665117221846865
+      Boss_Samurai_RangedAttack_155: -899113105368578311
+      Boss_Samurai_RangedAttack_169: -2009034526239266884
+      Boss_Samurai_RangedAttack_91: 4895279060573049548
+      Boss_Samurai_RangedAttack_16: -6116241768314682916
+      Boss_Samurai_RangedAttack_84: -6538756789817358598
+      Boss_Samurai_RangedAttack_121: 301324893231222944
+      Boss_Samurai_RangedAttack_31: 2057938155083920833
+      Boss_Samurai_RangedAttack_30: 4575597133781592233
+      Boss_Samurai_RangedAttack_108: 6631537979716078360
+      Boss_Samurai_RangedAttack_90: 3962482677345578880
+      Boss_Samurai_RangedAttack_158: 6205881489607530731
+      Boss_Samurai_RangedAttack_176: 5338724875173386084
+      Boss_Samurai_RangedAttack_119: -7763982591641942791
+      Boss_Samurai_RangedAttack_148: 7918083524570303589
+      Boss_Samurai_RangedAttack_174: -1154373817951708011
+      Boss_Samurai_RangedAttack_183: -314415015964054592
+      Boss_Samurai_RangedAttack_164: 1684535043359009462
+      Boss_Samurai_RangedAttack_93: -7098166593168252238
+      Boss_Samurai_RangedAttack_172: 937782806853221257
+      Boss_Samurai_RangedAttack_181: -5629369570556669429
+      Boss_Samurai_RangedAttack_136: -2789776207780915966
+      Boss_Samurai_RangedAttack_59: -4652015357106360977
+      Boss_Samurai_RangedAttack_179: -2929619743170164332
+      Boss_Samurai_RangedAttack_97: -8939703893202611892
+      Boss_Samurai_RangedAttack_72: 7588379400363192304
+      Boss_Samurai_RangedAttack_94: 5184193282295021087
+      Boss_Samurai_RangedAttack_144: 7345378542688045565
+      Boss_Samurai_RangedAttack_185: 7997465933595744185
+      Boss_Samurai_RangedAttack_60: 1679516936812444176
+      Boss_Samurai_RangedAttack_74: 4453175616423172931
+      Boss_Samurai_RangedAttack_130: -8670824603203590434
+      Boss_Samurai_RangedAttack_166: 6273831926315669013
+      Boss_Samurai_RangedAttack_22: -5378153294006410241
+      Boss_Samurai_RangedAttack_143: 2800284782312437171
+      Boss_Samurai_RangedAttack_113: -925467870856962924
+      Boss_Samurai_RangedAttack_132: 2296876351233728844
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd709a2d43d457142851b0092f115e00, type: 3}
+  m_Name: playerBasicStatus
+  m_EditorClassIdentifier: 
+  MapLV_Last: 20
+  MapLV_History: 20
+  money: 10000
+  status_Value:
+  - KeyName: movespeed
+    val: 2
+  - KeyName: attackspeed
+    val: 1.5
+  - KeyName: attackDamage
+    val: 8
+  - KeyName: castSpeed
+    val: 1
+  - KeyName: weaveSpeed
+    val: 3
+  - KeyName: weaveCD
+    val: 5
+  - KeyName: weave_reduce
+    val: 2
+  - KeyName: flashCD
+    val: 10
+  - KeyName: flashSpeed
+    val: 20
+  - KeyName: lightPowerCD
+    val: 15
+  - KeyName: lightPowerDuration
+    val: 5
+  - KeyName: lightPower_MaxIntensity
+    val: 1
+  - KeyName: lightPower_MaxRadius
+    val: 1.7
+  - KeyName: flashAttackCD
+    val: 20
+  - KeyName: flashAttackSpeed
+    val: 4
+  - KeyName: flyAttackCD
+    val: 30
+  - KeyName: flyAttackSpeed
+    val: 4
+  - KeyName: SneakCD
+    val: 10
+  - KeyName: SneakDuration
+    val: 5
+  - KeyName: Sneak_PrepareTime
+    val: 1.5
+  - KeyName: basicHP
+    val: 20
+  - KeyName: criticalChance
+    val: 0
+  - KeyName: criticalDamage
+    val: 50
+  - KeyName: attackDamage_float
+    val: 0
+  - KeyName: isLucky
+    val: 0

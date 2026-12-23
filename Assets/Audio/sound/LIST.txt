@@ -1,0 +1,83 @@
+---------------------BGM只有一組 
+零.title-- 01 Overworld (clean intro)  / 03 Heroes theme - Piano version 隨機挑
+一.城鎮中心:BGM /人少 02 Town 2 (clean intro) /人多 05 Bustling Town (clean intro)
+
+二.地下城BGM--房間沒怪
+層數高 03 Cave Dungeon (clean intro)
+層數低 07 The Dark Lord's Palace
+
+房間有怪 04 Battle Theme (clean intro)
+
+
+三.BOSS房BGM--12 Boss Theme (clean intro)
+殺死BOSS 07 Happy Theme (clean intro)
+--------------
+被殺死 10 Sad Theme (clean intro)
+
+
+-------------------------
+一.player音效, 
+擊殺 BOSS iSR-Perfect / iSR-Too_Easy
+flyAttack 範圍內沒有敵人 iSR-Impossible_1 /iSR-Impossible_2 / iSR-No_Way
+idle iSR-Go_Go_Go/
+Attack iSR-Attack / iSR-No_Problemo / iSR-Hooah
+weaveAttack
+cast Light
+sneakPrepare
+
+房間內沒有敵人 iSR-All_Clear
+房間內初始 遇到敵人  iSR-Enemy_Spotted_1/ iSR-Enemy_Spotted_2
+擊殺敵人 iSR-Good_Job/iSR-Easy
+
+二.寶相生成音效 
+
+三.傳送門靠近音效
+
+四.沉淪魔 
+發現音效-----------
+爆炸音效
+沉淪摩行走音效
+
+五.RCCAR
+準備跑的音效  Vehicle_Car_Button_Movement_02
+跑的音效
+發射音效  electronic_01
+打到 electronic_02
+收納音效  Vehicle_Car_Stop_Engine_Exterior
+
+六ROBOT
+登場音效  SpaceEngine_Start_00
+
+引擎音效
+idle音效  SpaceEngine_ControlRoom_Loop_00  / SpaceEngine_ControlRoom_Loop_01
+Attack音效  SpaceEngine_Running_Loop_00
+
+
+
+撞牆音效   Grenade5Short
+
+發射音效-槍 machine_gun
+發射音效-weave   laser_01
+衝擊波音效  shockWave
+
+爆炸前  音效  Robo_Low_alert
+爆炸音效
+
+死亡音效  SpaceEngine_Stop_00
+
+
+----------------------
+cannon_01.wav 大砲發射
+cannon_02.wav 大砲發射
+card.wav 卡片發射
+crossbow.wav 十字弓
+electronic_01.wav 閃電發射
+electronic_02.wav 閃電打擊
+heal.wav 治癒
+laser_01.wav 雷射
+laser_02.wav 雷射
+machine_gun.wav 機關槍
+magic_01.wav
+magic_02.wav
+magic_03.wav 火焰
+

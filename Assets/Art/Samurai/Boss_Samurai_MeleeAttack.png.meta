@@ -1,0 +1,4934 @@
+fileFormatVersion: 2
+guid: 9aef3d1868043a34b990c20e30093665
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1450449012028094908
+    second: Boss_Samurai_MeleeAttack_0
+  - first:
+      213: -5369852743285074625
+    second: Boss_Samurai_MeleeAttack_1
+  - first:
+      213: -3063505203373855348
+    second: Boss_Samurai_MeleeAttack_2
+  - first:
+      213: 3917030850569966288
+    second: Boss_Samurai_MeleeAttack_3
+  - first:
+      213: 4523819009380815730
+    second: Boss_Samurai_MeleeAttack_4
+  - first:
+      213: 3054649598721176013
+    second: Boss_Samurai_MeleeAttack_5
+  - first:
+      213: 194436924595637397
+    second: Boss_Samurai_MeleeAttack_6
+  - first:
+      213: -2542576907997747450
+    second: Boss_Samurai_MeleeAttack_7
+  - first:
+      213: -907995929216714214
+    second: Boss_Samurai_MeleeAttack_8
+  - first:
+      213: -1246252468140923545
+    second: Boss_Samurai_MeleeAttack_9
+  - first:
+      213: -7726560764402344681
+    second: Boss_Samurai_MeleeAttack_10
+  - first:
+      213: 3837687870833444163
+    second: Boss_Samurai_MeleeAttack_11
+  - first:
+      213: -3784057842701822782
+    second: Boss_Samurai_MeleeAttack_12
+  - first:
+      213: 17851365328359552
+    second: Boss_Samurai_MeleeAttack_13
+  - first:
+      213: -4613958253946391765
+    second: Boss_Samurai_MeleeAttack_14
+  - first:
+      213: -3368320863368539311
+    second: Boss_Samurai_MeleeAttack_15
+  - first:
+      213: 4667548567928774049
+    second: Boss_Samurai_MeleeAttack_16
+  - first:
+      213: 6021845829512544055
+    second: Boss_Samurai_MeleeAttack_17
+  - first:
+      213: -7478764980883952690
+    second: Boss_Samurai_MeleeAttack_18
+  - first:
+      213: -1445348748111954616
+    second: Boss_Samurai_MeleeAttack_19
+  - first:
+      213: -1499954658631260840
+    second: Boss_Samurai_MeleeAttack_20
+  - first:
+      213: 2892070529270949656
+    second: Boss_Samurai_MeleeAttack_21
+  - first:
+      213: 1465452480329644196
+    second: Boss_Samurai_MeleeAttack_22
+  - first:
+      213: 2956159815819543405
+    second: Boss_Samurai_MeleeAttack_23
+  - first:
+      213: -3675706624126594380
+    second: Boss_Samurai_MeleeAttack_24
+  - first:
+      213: 7584577139843905772
+    second: Boss_Samurai_MeleeAttack_25
+  - first:
+      213: 3663822454690070414
+    second: Boss_Samurai_MeleeAttack_26
+  - first:
+      213: 2567885718458379163
+    second: Boss_Samurai_MeleeAttack_27
+  - first:
+      213: -1546574615692275727
+    second: Boss_Samurai_MeleeAttack_28
+  - first:
+      213: -6222509510352917369
+    second: Boss_Samurai_MeleeAttack_29
+  - first:
+      213: -425879303879204558
+    second: Boss_Samurai_MeleeAttack_30
+  - first:
+      213: -7530797225710806253
+    second: Boss_Samurai_MeleeAttack_31
+  - first:
+      213: -5665065682584722546
+    second: Boss_Samurai_MeleeAttack_32
+  - first:
+      213: -8415818802561743318
+    second: Boss_Samurai_MeleeAttack_33
+  - first:
+      213: -6800295017385212097
+    second: Boss_Samurai_MeleeAttack_34
+  - first:
+      213: 7492134066804751468
+    second: Boss_Samurai_MeleeAttack_35
+  - first:
+      213: 2228327345207891813
+    second: Boss_Samurai_MeleeAttack_36
+  - first:
+      213: 1594192589954825215
+    second: Boss_Samurai_MeleeAttack_37
+  - first:
+      213: -8041788206207177291
+    second: Boss_Samurai_MeleeAttack_38
+  - first:
+      213: -5195526121690160284
+    second: Boss_Samurai_MeleeAttack_39
+  - first:
+      213: 8457722429251396667
+    second: Boss_Samurai_MeleeAttack_40
+  - first:
+      213: 3008888490687878207
+    second: Boss_Samurai_MeleeAttack_41
+  - first:
+      213: -4767107044693412965
+    second: Boss_Samurai_MeleeAttack_42
+  - first:
+      213: 6156384807926890542
+    second: Boss_Samurai_MeleeAttack_43
+  - first:
+      213: 8551514286624816676
+    second: Boss_Samurai_MeleeAttack_44
+  - first:
+      213: 1762031220088265888
+    second: Boss_Samurai_MeleeAttack_45
+  - first:
+      213: 5813741208123838074
+    second: Boss_Samurai_MeleeAttack_46
+  - first:
+      213: 5414077193437599640
+    second: Boss_Samurai_MeleeAttack_47
+  - first:
+      213: -5497405894762103642
+    second: Boss_Samurai_MeleeAttack_48
+  - first:
+      213: 3748347488802838079
+    second: Boss_Samurai_MeleeAttack_49
+  - first:
+      213: -3377209530800173141
+    second: Boss_Samurai_MeleeAttack_50
+  - first:
+      213: -1269195631653288990
+    second: Boss_Samurai_MeleeAttack_51
+  - first:
+      213: 5357638843153242719
+    second: Boss_Samurai_MeleeAttack_52
+  - first:
+      213: -7098377033807456112
+    second: Boss_Samurai_MeleeAttack_53
+  - first:
+      213: 7287982599412556625
+    second: Boss_Samurai_MeleeAttack_54
+  - first:
+      213: 6443336741048338919
+    second: Boss_Samurai_MeleeAttack_55
+  - first:
+      213: 7850877412275858426
+    second: Boss_Samurai_MeleeAttack_56
+  - first:
+      213: 4270291774831938452
+    second: Boss_Samurai_MeleeAttack_57
+  - first:
+      213: -9115698934483261339
+    second: Boss_Samurai_MeleeAttack_58
+  - first:
+      213: 667480049328774354
+    second: Boss_Samurai_MeleeAttack_59
+  - first:
+      213: -2952148421946242888
+    second: Boss_Samurai_MeleeAttack_60
+  - first:
+      213: -4922036725366544163
+    second: Boss_Samurai_MeleeAttack_61
+  - first:
+      213: -7442369883364765977
+    second: Boss_Samurai_MeleeAttack_62
+  - first:
+      213: 9160612866259516482
+    second: Boss_Samurai_MeleeAttack_63
+  - first:
+      213: -6029163118045688802
+    second: Boss_Samurai_MeleeAttack_64
+  - first:
+      213: 9011475519621907022
+    second: Boss_Samurai_MeleeAttack_65
+  - first:
+      213: 6781107928593660210
+    second: Boss_Samurai_MeleeAttack_66
+  - first:
+      213: 2345758287123932066
+    second: Boss_Samurai_MeleeAttack_67
+  - first:
+      213: 4036144215940054962
+    second: Boss_Samurai_MeleeAttack_68
+  - first:
+      213: -7120837598905069042
+    second: Boss_Samurai_MeleeAttack_69
+  - first:
+      213: 7354331662634960570
+    second: Boss_Samurai_MeleeAttack_70
+  - first:
+      213: -6168734947884448711
+    second: Boss_Samurai_MeleeAttack_71
+  - first:
+      213: -8324369606106394670
+    second: Boss_Samurai_MeleeAttack_72
+  - first:
+      213: -2478370572726597296
+    second: Boss_Samurai_MeleeAttack_73
+  - first:
+      213: 1916148014444664686
+    second: Boss_Samurai_MeleeAttack_74
+  - first:
+      213: 721941977115071774
+    second: Boss_Samurai_MeleeAttack_75
+  - first:
+      213: -8871246090177102981
+    second: Boss_Samurai_MeleeAttack_76
+  - first:
+      213: 1963384677943453796
+    second: Boss_Samurai_MeleeAttack_77
+  - first:
+      213: -8735517407003473469
+    second: Boss_Samurai_MeleeAttack_78
+  - first:
+      213: 3140352480657806304
+    second: Boss_Samurai_MeleeAttack_79
+  - first:
+      213: -5020949208339354754
+    second: Boss_Samurai_MeleeAttack_80
+  - first:
+      213: -7139993361869454345
+    second: Boss_Samurai_MeleeAttack_81
+  - first:
+      213: 2438964058199312460
+    second: Boss_Samurai_MeleeAttack_82
+  - first:
+      213: 1591498076728135713
+    second: Boss_Samurai_MeleeAttack_83
+  - first:
+      213: -2725575165644201302
+    second: Boss_Samurai_MeleeAttack_84
+  - first:
+      213: 7271358726314235994
+    second: Boss_Samurai_MeleeAttack_85
+  - first:
+      213: 6515245325383966841
+    second: Boss_Samurai_MeleeAttack_86
+  - first:
+      213: -4484132168594947289
+    second: Boss_Samurai_MeleeAttack_87
+  - first:
+      213: 744307719670745141
+    second: Boss_Samurai_MeleeAttack_88
+  - first:
+      213: 1875427087732132865
+    second: Boss_Samurai_MeleeAttack_89
+  - first:
+      213: -2559632733825248652
+    second: Boss_Samurai_MeleeAttack_90
+  - first:
+      213: 3627283391771347988
+    second: Boss_Samurai_MeleeAttack_91
+  - first:
+      213: 4655576748119690737
+    second: Boss_Samurai_MeleeAttack_92
+  - first:
+      213: -4131236994942673773
+    second: Boss_Samurai_MeleeAttack_93
+  - first:
+      213: 3028116019124122111
+    second: Boss_Samurai_MeleeAttack_94
+  - first:
+      213: 5887255772602467566
+    second: Boss_Samurai_MeleeAttack_95
+  - first:
+      213: -6106804180395143221
+    second: Boss_Samurai_MeleeAttack_96
+  - first:
+      213: 1748839689195959278
+    second: Boss_Samurai_MeleeAttack_97
+  - first:
+      213: -7098967413787949857
+    second: Boss_Samurai_MeleeAttack_98
+  - first:
+      213: -3099181407054546017
+    second: Boss_Samurai_MeleeAttack_99
+  - first:
+      213: 2348728397081751073
+    second: Boss_Samurai_MeleeAttack_100
+  - first:
+      213: -7379879391273999529
+    second: Boss_Samurai_MeleeAttack_101
+  - first:
+      213: -2246280849910776005
+    second: Boss_Samurai_MeleeAttack_102
+  - first:
+      213: 7944819113644873124
+    second: Boss_Samurai_MeleeAttack_103
+  - first:
+      213: 3887939862256318098
+    second: Boss_Samurai_MeleeAttack_104
+  - first:
+      213: 7934331997388074230
+    second: Boss_Samurai_MeleeAttack_105
+  - first:
+      213: 957466361008737582
+    second: Boss_Samurai_MeleeAttack_106
+  - first:
+      213: -1646165783819805870
+    second: Boss_Samurai_MeleeAttack_107
+  - first:
+      213: 2257465384999480238
+    second: Boss_Samurai_MeleeAttack_108
+  - first:
+      213: -1129564923421565835
+    second: Boss_Samurai_MeleeAttack_109
+  - first:
+      213: 2337867912416323931
+    second: Boss_Samurai_MeleeAttack_110
+  - first:
+      213: 2582730886780535187
+    second: Boss_Samurai_MeleeAttack_111
+  - first:
+      213: 1317775804417791819
+    second: Boss_Samurai_MeleeAttack_112
+  - first:
+      213: 5128781773922745509
+    second: Boss_Samurai_MeleeAttack_113
+  - first:
+      213: 2362069111902570836
+    second: Boss_Samurai_MeleeAttack_114
+  - first:
+      213: -3955544603383570966
+    second: Boss_Samurai_MeleeAttack_115
+  - first:
+      213: -8927842976268629483
+    second: Boss_Samurai_MeleeAttack_116
+  - first:
+      213: -7607523592072428808
+    second: Boss_Samurai_MeleeAttack_117
+  - first:
+      213: 4642471842088977279
+    second: Boss_Samurai_MeleeAttack_118
+  - first:
+      213: 2115504931337811373
+    second: Boss_Samurai_MeleeAttack_119
+  - first:
+      213: -3784598847583361657
+    second: Boss_Samurai_MeleeAttack_120
+  - first:
+      213: -2514554578785444644
+    second: Boss_Samurai_MeleeAttack_121
+  - first:
+      213: -4990811339092407057
+    second: Boss_Samurai_MeleeAttack_122
+  - first:
+      213: -1749137035293008898
+    second: Boss_Samurai_MeleeAttack_123
+  - first:
+      213: 8742526551652044039
+    second: Boss_Samurai_MeleeAttack_124
+  - first:
+      213: -8630030565030308053
+    second: Boss_Samurai_MeleeAttack_125
+  - first:
+      213: 4576868903448499760
+    second: Boss_Samurai_MeleeAttack_126
+  - first:
+      213: -2388174979154672747
+    second: Boss_Samurai_MeleeAttack_127
+  - first:
+      213: 6503180274150902902
+    second: Boss_Samurai_MeleeAttack_128
+  - first:
+      213: 9168368588727323407
+    second: Boss_Samurai_MeleeAttack_129
+  - first:
+      213: -921322826907280392
+    second: Boss_Samurai_MeleeAttack_130
+  - first:
+      213: -5278199643764597162
+    second: Boss_Samurai_MeleeAttack_131
+  - first:
+      213: 6738594115746338198
+    second: Boss_Samurai_MeleeAttack_132
+  - first:
+      213: -8308490772272605952
+    second: Boss_Samurai_MeleeAttack_133
+  - first:
+      213: 8233569863655758566
+    second: Boss_Samurai_MeleeAttack_134
+  - first:
+      213: -7770496284841766515
+    second: Boss_Samurai_MeleeAttack_135
+  - first:
+      213: 8598468193081553904
+    second: Boss_Samurai_MeleeAttack_136
+  - first:
+      213: -3413492479757915139
+    second: Boss_Samurai_MeleeAttack_137
+  - first:
+      213: -5845442755134599975
+    second: Boss_Samurai_MeleeAttack_138
+  - first:
+      213: -5793533764889965299
+    second: Boss_Samurai_MeleeAttack_139
+  - first:
+      213: 681727688384830262
+    second: Boss_Samurai_MeleeAttack_140
+  - first:
+      213: -113903135596171216
+    second: Boss_Samurai_MeleeAttack_141
+  - first:
+      213: 1255327268915981081
+    second: Boss_Samurai_MeleeAttack_142
+  - first:
+      213: 6816597196177820450
+    second: Boss_Samurai_MeleeAttack_143
+  - first:
+      213: -4108562349825192723
+    second: Boss_Samurai_MeleeAttack_144
+  - first:
+      213: 4338630008314158699
+    second: Boss_Samurai_MeleeAttack_145
+  - first:
+      213: 6977747276945929514
+    second: Boss_Samurai_MeleeAttack_146
+  - first:
+      213: -5957808506094886726
+    second: Boss_Samurai_MeleeAttack_147
+  - first:
+      213: 6508403535336465044
+    second: Boss_Samurai_MeleeAttack_148
+  - first:
+      213: 1200672332038331413
+    second: Boss_Samurai_MeleeAttack_149
+  - first:
+      213: -3205445107065883880
+    second: Boss_Samurai_MeleeAttack_150
+  - first:
+      213: -5789733246450471119
+    second: Boss_Samurai_MeleeAttack_151
+  - first:
+      213: 3110351061079780654
+    second: Boss_Samurai_MeleeAttack_152
+  - first:
+      213: 1491691814532318227
+    second: Boss_Samurai_MeleeAttack_153
+  - first:
+      213: -8242874049459699193
+    second: Boss_Samurai_MeleeAttack_154
+  - first:
+      213: -8587880843558426449
+    second: Boss_Samurai_MeleeAttack_155
+  - first:
+      213: 7734550363767759209
+    second: Boss_Samurai_MeleeAttack_156
+  - first:
+      213: 2564742267242747797
+    second: Boss_Samurai_MeleeAttack_157
+  - first:
+      213: 5456023155379089185
+    second: Boss_Samurai_MeleeAttack_158
+  - first:
+      213: -5401803027170634786
+    second: Boss_Samurai_MeleeAttack_159
+  - first:
+      213: -1766695023684557307
+    second: Boss_Samurai_MeleeAttack_160
+  - first:
+      213: 3002788885306971958
+    second: Boss_Samurai_MeleeAttack_161
+  - first:
+      213: -2036071723921704041
+    second: Boss_Samurai_MeleeAttack_162
+  - first:
+      213: -7131980609134334488
+    second: Boss_Samurai_MeleeAttack_163
+  - first:
+      213: 4866007732708446038
+    second: Boss_Samurai_MeleeAttack_164
+  - first:
+      213: 5473434067413854794
+    second: Boss_Samurai_MeleeAttack_165
+  - first:
+      213: 2216161513836766808
+    second: Boss_Samurai_MeleeAttack_166
+  - first:
+      213: 1908714657526107250
+    second: Boss_Samurai_MeleeAttack_167
+  - first:
+      213: -2677390385813840635
+    second: Boss_Samurai_MeleeAttack_168
+  - first:
+      213: -6426384616328962558
+    second: Boss_Samurai_MeleeAttack_169
+  - first:
+      213: -2192195391975018479
+    second: Boss_Samurai_MeleeAttack_170
+  - first:
+      213: 7222342106300375348
+    second: Boss_Samurai_MeleeAttack_171
+  - first:
+      213: -6207254393103050031
+    second: Boss_Samurai_MeleeAttack_172
+  - first:
+      213: 5758928733288851062
+    second: Boss_Samurai_MeleeAttack_173
+  - first:
+      213: -1327356116257941024
+    second: Boss_Samurai_MeleeAttack_174
+  - first:
+      213: 7865236331949824181
+    second: Boss_Samurai_MeleeAttack_175
+  - first:
+      213: -8082378777498585333
+    second: Boss_Samurai_MeleeAttack_176
+  - first:
+      213: 2856158262547801835
+    second: Boss_Samurai_MeleeAttack_177
+  - first:
+      213: 3619888035437138427
+    second: Boss_Samurai_MeleeAttack_178
+  - first:
+      213: -2144205783294342266
+    second: Boss_Samurai_MeleeAttack_179
+  - first:
+      213: 7499301042271083994
+    second: Boss_Samurai_MeleeAttack_180
+  - first:
+      213: -7769679347141878757
+    second: Boss_Samurai_MeleeAttack_181
+  - first:
+      213: 5822848156390331257
+    second: Boss_Samurai_MeleeAttack_182
+  - first:
+      213: -7381220362532533728
+    second: Boss_Samurai_MeleeAttack_183
+  - first:
+      213: -7232346496130804489
+    second: Boss_Samurai_MeleeAttack_184
+  - first:
+      213: 2302055591634005331
+    second: Boss_Samurai_MeleeAttack_185
+  - first:
+      213: -4282149896653918810
+    second: Boss_Samurai_MeleeAttack_186
+  - first:
+      213: -7489399155776877448
+    second: Boss_Samurai_MeleeAttack_187
+  - first:
+      213: -482012338826537822
+    second: Boss_Samurai_MeleeAttack_188
+  - first:
+      213: -5387053348593439460
+    second: Boss_Samurai_MeleeAttack_189
+  - first:
+      213: 2296862497337280340
+    second: Boss_Samurai_MeleeAttack_190
+  - first:
+      213: 4870878636481617508
+    second: Boss_Samurai_MeleeAttack_191
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1850
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.7764029, y: 0.5483458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446cf31fe48fedbe0800000000000000
+      internalID: -1450449012028094908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1850
+        width: 165
+        height: 126
+      alignment: 9
+      pivot: {x: 0.8, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35165471637a75b0800000000000000
+      internalID: -5369852743285074625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_2
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1850
+        width: 165
+        height: 138
+      alignment: 9
+      pivot: {x: 0.7819802, y: 0.4425447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d2759af3e3c75d0800000000000000
+      internalID: -3063505203373855348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1850
+        width: 165
+        height: 144
+      alignment: 9
+      pivot: {x: 0.75795346, y: 0.40364328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d218762ec61c5630800000000000000
+      internalID: 3917030850569966288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_4
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1847
+        width: 156
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7555284, y: 0.4559507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2739d4abb65d7ce30800000000000000
+      internalID: 4523819009380815730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_5
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1842
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7292081, y: 0.5384143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1b01530ab446a20800000000000000
+      internalID: 3054649598721176013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_6
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1840
+        width: 171
+        height: 126
+      alignment: 9
+      pivot: {x: 0.29351127, y: 0.5550605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c0ebd4a57c2b200800000000000000
+      internalID: 194436924595637397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_7
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1799
+        width: 168
+        height: 165
+      alignment: 9
+      pivot: {x: 0.32611302, y: 0.6801987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607eea8f5c3f6bcd0800000000000000
+      internalID: -2542576907997747450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_8
+      rect:
+        serializedVersion: 2
+        x: 2133
+        y: 1796
+        width: 165
+        height: 168
+      alignment: 9
+      pivot: {x: 0.34188122, y: 0.67108154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a798d53862663f0800000000000000
+      internalID: -907995929216714214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_9
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 1796
+        width: 159
+        height: 168
+      alignment: 9
+      pivot: {x: 0.33170113, y: 0.67108154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765a100bbfb64bee0800000000000000
+      internalID: -1246252468140923545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_10
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 1796
+        width: 159
+        height: 168
+      alignment: 9
+      pivot: {x: 0.36286667, y: 0.65928286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71dd35efbedb5c490800000000000000
+      internalID: -7726560764402344681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_11
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 1796
+        width: 159
+        height: 165
+      alignment: 9
+      pivot: {x: 0.35663417, y: 0.6982185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3454adb19c4324530800000000000000
+      internalID: 3837687870833444163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_12
+      rect:
+        serializedVersion: 2
+        x: 3159
+        y: 1793
+        width: 156
+        height: 171
+      alignment: 9
+      pivot: {x: 0.35387713, y: 0.6680801}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c41a3cd0735c7bc0800000000000000
+      internalID: -3784057842701822782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_13
+      rect:
+        serializedVersion: 2
+        x: 3414
+        y: 1841
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.3379124, y: 0.53073144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0801721e8bb6f3000800000000000000
+      internalID: 17851365328359552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_14
+      rect:
+        serializedVersion: 2
+        x: 3669
+        y: 1841
+        width: 138
+        height: 153
+      alignment: 9
+      pivot: {x: 0.4132717, y: 0.44169986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b233b01f96de7ffb0800000000000000
+      internalID: -4613958253946391765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_15
+      rect:
+        serializedVersion: 2
+        x: 3882
+        y: 1841
+        width: 165
+        height: 129
+      alignment: 9
+      pivot: {x: 0.6137932, y: 0.54609716}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153916955025141d0800000000000000
+      internalID: -3368320863368539311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_16
+      rect:
+        serializedVersion: 2
+        x: 4110
+        y: 1841
+        width: 171
+        height: 132
+      alignment: 9
+      pivot: {x: 0.75908315, y: 0.5150156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad174b51b676c040800000000000000
+      internalID: 4667548567928774049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_17
+      rect:
+        serializedVersion: 2
+        x: 4359
+        y: 1841
+        width: 180
+        height: 132
+      alignment: 9
+      pivot: {x: 0.7253825, y: 0.56757426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f334870e4e19350800000000000000
+      internalID: 6021845829512544055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_18
+      rect:
+        serializedVersion: 2
+        x: 4614
+        y: 1841
+        width: 180
+        height: 132
+      alignment: 9
+      pivot: {x: 0.689879, y: 0.56757426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecbe7c3cfd6163890800000000000000
+      internalID: -7478764980883952690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_19
+      rect:
+        serializedVersion: 2
+        x: 4866
+        y: 1844
+        width: 168
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7822992, y: 0.58451146}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d3b3ca8f611fbe0800000000000000
+      internalID: -1445348748111954616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_20
+      rect:
+        serializedVersion: 2
+        x: 5121
+        y: 1850
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.770502, y: 0.5241719}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85567116f271f2be0800000000000000
+      internalID: -1499954658631260840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_21
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 1850
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.8, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8172292d2d2b22820800000000000000
+      internalID: 2892070529270949656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_22
+      rect:
+        serializedVersion: 2
+        x: 5631
+        y: 1850
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.8, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8734d3445565410800000000000000
+      internalID: 1465452480329644196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_23
+      rect:
+        serializedVersion: 2
+        x: 5886
+        y: 1850
+        width: 168
+        height: 123
+      alignment: 9
+      pivot: {x: 0.8, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d634539a0b3660920800000000000000
+      internalID: 2956159815819543405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1589
+        width: 48
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b25262dc444dfcc0800000000000000
+      internalID: -3675706624126594380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_25
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1589
+        width: 48
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce8b1ff49b4d14960800000000000000
+      internalID: 7584577139843905772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_26
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1586
+        width: 48
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8fb6eb5c1388d230800000000000000
+      internalID: 3663822454690070414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_27
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1586
+        width: 51
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ba288a476f2a320800000000000000
+      internalID: 2567885718458379163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_28
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1598
+        width: 57
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff8605c496798ae0800000000000000
+      internalID: -1546574615692275727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_29
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1586
+        width: 102
+        height: 141
+      alignment: 9
+      pivot: {x: 0.66812915, y: 0.58615047}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78cacef819435a9a0800000000000000
+      internalID: -6222509510352917369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_30
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1583
+        width: 72
+        height: 210
+      alignment: 9
+      pivot: {x: 0.45037672, y: 0.3945173}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231e61f8709f61af0800000000000000
+      internalID: -425879303879204558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_31
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1583
+        width: 156
+        height: 147
+      alignment: 9
+      pivot: {x: 0.23433197, y: 0.5631909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b9206b2db3d7790800000000000000
+      internalID: -7530797225710806253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_32
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 1583
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.23934379, y: 0.5843548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e832848c6c4a161b0800000000000000
+      internalID: -5665065682584722546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_33
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1583
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.24833247, y: 0.5992423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2601435361053b80800000000000000
+      internalID: -8415818802561743318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_34
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1583
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.23035666, y: 0.58435565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3745e016bf70a1a0800000000000000
+      internalID: -6800295017385212097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_35
+      rect:
+        serializedVersion: 2
+        x: 2913
+        y: 1583
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.22136799, y: 0.57939404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6cff7d1d3869f760800000000000000
+      internalID: 7492134066804751468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_36
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 1583
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.24383813, y: 0.57939404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567d76e0aeb9cee10800000000000000
+      internalID: 2228327345207891813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_37
+      rect:
+        serializedVersion: 2
+        x: 3348
+        y: 1583
+        width: 159
+        height: 147
+      alignment: 9
+      pivot: {x: 0.7112185, y: 0.5437468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb31d3d6b5bf1610800000000000000
+      internalID: 1594192589954825215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_38
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 1583
+        width: 120
+        height: 153
+      alignment: 9
+      pivot: {x: 0.6964966, y: 0.55137086}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd6812db34d56090800000000000000
+      internalID: -8041788206207177291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_39
+      rect:
+        serializedVersion: 2
+        x: 3936
+        y: 1583
+        width: 69
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4632567f488c5e7b0800000000000000
+      internalID: -5195526121690160284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_40
+      rect:
+        serializedVersion: 2
+        x: 4194
+        y: 1583
+        width: 66
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b34226c0dbddf5570800000000000000
+      internalID: 8457722429251396667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_41
+      rect:
+        serializedVersion: 2
+        x: 4449
+        y: 1583
+        width: 69
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f345638f328b1c920800000000000000
+      internalID: 3008888490687878207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_42
+      rect:
+        serializedVersion: 2
+        x: 4707
+        y: 1580
+        width: 66
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9379ca6665d7ddb0800000000000000
+      internalID: -4767107044693412965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_43
+      rect:
+        serializedVersion: 2
+        x: 4962
+        y: 1583
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2008196d5fdf6550800000000000000
+      internalID: 6156384807926890542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_44
+      rect:
+        serializedVersion: 2
+        x: 5220
+        y: 1592
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42e33f19fe41da670800000000000000
+      internalID: 8551514286624816676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_45
+      rect:
+        serializedVersion: 2
+        x: 5478
+        y: 1589
+        width: 48
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac528c1f0ef37810800000000000000
+      internalID: 1762031220088265888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_46
+      rect:
+        serializedVersion: 2
+        x: 5733
+        y: 1589
+        width: 48
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e854683de8ea050800000000000000
+      internalID: 5813741208123838074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_47
+      rect:
+        serializedVersion: 2
+        x: 5988
+        y: 1589
+        width: 48
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897546db58aa22b40800000000000000
+      internalID: 5414077193437599640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_48
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1331
+        width: 138
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7666644, y: 0.5302897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acf098177a45b3b0800000000000000
+      internalID: -5497405894762103642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_49
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1331
+        width: 138
+        height: 132
+      alignment: 9
+      pivot: {x: 0.77259165, y: 0.5495652}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3612d47e2ec40430800000000000000
+      internalID: 3748347488802838079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_50
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1328
+        width: 129
+        height: 132
+      alignment: 9
+      pivot: {x: 0.78196305, y: 0.5371741}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf879033ddb121d0800000000000000
+      internalID: -3377209530800173141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_51
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1328
+        width: 126
+        height: 129
+      alignment: 9
+      pivot: {x: 0.761586, y: 0.55705696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e304d82c49e26ee0800000000000000
+      internalID: -1269195631653288990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_52
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1334
+        width: 123
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7334054, y: 0.50000095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5adbf054282a5a40800000000000000
+      internalID: 5357638843153242719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_53
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1346
+        width: 165
+        height: 120
+      alignment: 9
+      pivot: {x: 0.72052336, y: 0.43866476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0989d1252bf7d7d90800000000000000
+      internalID: -7098377033807456112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_54
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1340
+        width: 177
+        height: 168
+      alignment: 9
+      pivot: {x: 0.30449027, y: 0.38803828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153a63f8f8d142560800000000000000
+      internalID: 7287982599412556625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_55
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.32304803, y: 0.49335164}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9c862b0a45b6950800000000000000
+      internalID: 6443336741048338919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_56
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.34696096, y: 0.5132987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb27d5296be3fc60800000000000000
+      internalID: 7850877412275858426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_57
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 1339
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.33261234, y: 0.5132987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b41268ebf134b30800000000000000
+      internalID: 4270291774831938452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_58
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.33261377, y: 0.5265964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568e7babd188e7180800000000000000
+      internalID: -9115698934483261339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_59
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.35174382, y: 0.5066494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcd6e2819d534900800000000000000
+      internalID: 667480049328774354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_60
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.34696096, y: 0.5199471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b80aa1c6acd707d0800000000000000
+      internalID: -2952148421946242888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_61
+      rect:
+        serializedVersion: 2
+        x: 3411
+        y: 1340
+        width: 126
+        height: 138
+      alignment: 9
+      pivot: {x: 0.4480775, y: 0.446665}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8a9152da961bbb0800000000000000
+      internalID: -4922036725366544163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_62
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 1340
+        width: 171
+        height: 123
+      alignment: 9
+      pivot: {x: 0.54304445, y: 0.5265964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee4afeb50467b890800000000000000
+      internalID: -7442369883364765977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_63
+      rect:
+        serializedVersion: 2
+        x: 3888
+        y: 1340
+        width: 141
+        height: 123
+      alignment: 9
+      pivot: {x: 0.6334047, y: 0.5265964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c754aedd8012f70800000000000000
+      internalID: 9160612866259516482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_64
+      rect:
+        serializedVersion: 2
+        x: 4128
+        y: 1340
+        width: 156
+        height: 126
+      alignment: 9
+      pivot: {x: 0.68348736, y: 0.5129821}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c0008861c145ca0800000000000000
+      internalID: -6029163118045688802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_65
+      rect:
+        serializedVersion: 2
+        x: 4380
+        y: 1340
+        width: 162
+        height: 126
+      alignment: 9
+      pivot: {x: 0.67669153, y: 0.5259632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4241318d313f0d70800000000000000
+      internalID: 9011475519621907022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_66
+      rect:
+        serializedVersion: 2
+        x: 4635
+        y: 1340
+        width: 162
+        height: 123
+      alignment: 9
+      pivot: {x: 0.6564972, y: 0.5066494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 239f863bbb55b1e50800000000000000
+      internalID: 6781107928593660210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_67
+      rect:
+        serializedVersion: 2
+        x: 4890
+        y: 1340
+        width: 150
+        height: 126
+      alignment: 9
+      pivot: {x: 0.7126335, y: 0.50000095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a363f8dbbecd8020800000000000000
+      internalID: 2345758287123932066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_68
+      rect:
+        serializedVersion: 2
+        x: 5145
+        y: 1337
+        width: 141
+        height: 129
+      alignment: 9
+      pivot: {x: 0.7552083, y: 0.5126802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bfba5da7c3430830800000000000000
+      internalID: 4036144215940054962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_69
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 1331
+        width: 138
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7607563, y: 0.55452114}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02940e7ee3bd2d90800000000000000
+      internalID: -7120837598905069042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_70
+      rect:
+        serializedVersion: 2
+        x: 5655
+        y: 1331
+        width: 141
+        height: 135
+      alignment: 9
+      pivot: {x: 0.77840686, y: 0.57269514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6c3c7aea5df0660800000000000000
+      internalID: 7354331662634960570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_71
+      rect:
+        serializedVersion: 2
+        x: 5913
+        y: 1331
+        width: 138
+        height: 135
+      alignment: 9
+      pivot: {x: 0.7785326, y: 0.5424054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9344fcd8f30446aa0800000000000000
+      internalID: -6168734947884448711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_72
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1085
+        width: 120
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2819168, y: 0.4805288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df48f892f5e97c80800000000000000
+      internalID: -8324369606106394670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_73
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1085
+        width: 120
+        height: 123
+      alignment: 9
+      pivot: {x: 0.26828715, y: 0.46010783}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05989d6581f0b9dd0800000000000000
+      internalID: -2478370572726597296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_74
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1082
+        width: 120
+        height: 120
+      alignment: 9
+      pivot: {x: 0.26828766, y: 0.49318543}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e675b0a8776879a10800000000000000
+      internalID: 1916148014444664686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_75
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1082
+        width: 120
+        height: 120
+      alignment: 9
+      pivot: {x: 0.26315054, y: 0.49039918}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e151366376ad40a00800000000000000
+      internalID: 721941977115071774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_76
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1088
+        width: 120
+        height: 111
+      alignment: 9
+      pivot: {x: 0.24102682, y: 0.46316227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7bbbefcea003e480800000000000000
+      internalID: -8871246090177102981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_77
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1061
+        width: 93
+        height: 144
+      alignment: 9
+      pivot: {x: 0.33292118, y: 0.5397551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468a34e46f75f3b10800000000000000
+      internalID: 1963384677943453796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_78
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1064
+        width: 144
+        height: 195
+      alignment: 9
+      pivot: {x: 0.77828383, y: 0.43709186}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c9015a733535c680800000000000000
+      internalID: -8735517407003473469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_79
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1064
+        width: 57
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3102f51f5c49b20800000000000000
+      internalID: 3140352480657806304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_80
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 1064
+        width: 57
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b67a11c41025ab0800000000000000
+      internalID: -5020949208339354754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_81
+      rect:
+        serializedVersion: 2
+        x: 2394
+        y: 1064
+        width: 57
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3cf1fddd5a9ec90800000000000000
+      internalID: -7139993361869454345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_82
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 1064
+        width: 54
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c484ae483e0f8d120800000000000000
+      internalID: 2438964058199312460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_83
+      rect:
+        serializedVersion: 2
+        x: 2907
+        y: 1064
+        width: 57
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12019149113261610800000000000000
+      internalID: 1591498076728135713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_84
+      rect:
+        serializedVersion: 2
+        x: 3162
+        y: 1064
+        width: 57
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2a62bd3dfcc2ad0800000000000000
+      internalID: -2725575165644201302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_85
+      rect:
+        serializedVersion: 2
+        x: 3330
+        y: 1064
+        width: 147
+        height: 150
+      alignment: 9
+      pivot: {x: 0.77816916, y: 0.5599731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58956c7c3e09e460800000000000000
+      internalID: 7271358726314235994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_86
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 1064
+        width: 72
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5000034, y: 0.54810685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970290caa1dca6a50800000000000000
+      internalID: 6515245325383966841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_87
+      rect:
+        serializedVersion: 2
+        x: 3912
+        y: 1064
+        width: 102
+        height: 147
+      alignment: 9
+      pivot: {x: 0.42784446, y: 0.56676084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7230ff4fc8925c1c0800000000000000
+      internalID: -4484132168594947289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_88
+      rect:
+        serializedVersion: 2
+        x: 4182
+        y: 1064
+        width: 111
+        height: 147
+      alignment: 9
+      pivot: {x: 0.26423934, y: 0.5278171}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5384e827def445a00800000000000000
+      internalID: 744307719670745141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_89
+      rect:
+        serializedVersion: 2
+        x: 4443
+        y: 1064
+        width: 114
+        height: 147
+      alignment: 9
+      pivot: {x: 0.24892063, y: 0.56676084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10c4b66fffad60a10800000000000000
+      internalID: 1875427087732132865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_90
+      rect:
+        serializedVersion: 2
+        x: 4701
+        y: 1064
+        width: 111
+        height: 147
+      alignment: 9
+      pivot: {x: 0.28633955, y: 0.53894377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47252e0179b5a7cd0800000000000000
+      internalID: -2559632733825248652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_91
+      rect:
+        serializedVersion: 2
+        x: 4955
+        y: 1067
+        width: 114
+        height: 144
+      alignment: 9
+      pivot: {x: 0.27044785, y: 0.5454356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c8432d603b65230800000000000000
+      internalID: 3627283391771347988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_92
+      rect:
+        serializedVersion: 2
+        x: 5211
+        y: 1073
+        width: 117
+        height: 138
+      alignment: 9
+      pivot: {x: 0.27632964, y: 0.5533359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd0e38d26eeb9040800000000000000
+      internalID: 4655576748119690737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_93
+      rect:
+        serializedVersion: 2
+        x: 5466
+        y: 1082
+        width: 120
+        height: 129
+      alignment: 9
+      pivot: {x: 0.28873697, y: 0.55071783}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c5d7167d5eaa6c0800000000000000
+      internalID: -4131236994942673773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_94
+      rect:
+        serializedVersion: 2
+        x: 5721
+        y: 1085
+        width: 123
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2872404, y: 0.5908688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff1309ac977060a20800000000000000
+      internalID: 3028116019124122111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_95
+      rect:
+        serializedVersion: 2
+        x: 5979
+        y: 1085
+        width: 120
+        height: 126
+      alignment: 9
+      pivot: {x: 0.25466308, y: 0.5843777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee486d3eeebb3b150800000000000000
+      internalID: 5887255772602467566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_96
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 819
+        width: 48
+        height: 201
+      alignment: 9
+      pivot: {x: 0.39352942, y: 0.33897257}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf4da204f5404ba0800000000000000
+      internalID: -6106804180395143221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_97
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 819
+        width: 45
+        height: 206
+      alignment: 9
+      pivot: {x: 0.46214396, y: 0.32653186}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee331ab7e60254810800000000000000
+      internalID: 1748839689195959278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_98
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 816
+        width: 48
+        height: 209
+      alignment: 9
+      pivot: {x: 0.52610904, y: 0.3348301}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd48815cfb66b7d90800000000000000
+      internalID: -7098967413787949857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_99
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 816
+        width: 48
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5391617, y: 0.33052057}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9bb4023eee7df4d0800000000000000
+      internalID: -3099181407054546017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_100
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 825
+        width: 57
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5369295, y: 0.27962098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e2ee5780c589020800000000000000
+      internalID: 2348728397081751073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_101
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 810
+        width: 99
+        height: 174
+      alignment: 9
+      pivot: {x: 0.36234537, y: 0.36574966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75323ed3bc6659990800000000000000
+      internalID: -7379879391273999529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_102
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 768
+        width: 75
+        height: 153
+      alignment: 9
+      pivot: {x: 0.6015576, y: 0.64237505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3f3e43e77b93d0e0800000000000000
+      internalID: -2246280849910776005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_103
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 777
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.81780773, y: 0.6163953}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a55981f3eaa14e60800000000000000
+      internalID: 7944819113644873124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_104
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 774
+        width: 159
+        height: 147
+      alignment: 9
+      pivot: {x: 0.80140465, y: 0.6381292}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2967edd94bcb4f530800000000000000
+      internalID: 3887939862256318098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_105
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 774
+        width: 159
+        height: 147
+      alignment: 9
+      pivot: {x: 0.80984056, y: 0.63872874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fce45ae9e86c1e60800000000000000
+      internalID: 7934331997388074230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_106
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 774
+        width: 159
+        height: 147
+      alignment: 9
+      pivot: {x: 0.82424945, y: 0.6338667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2dcf4c159a994d00800000000000000
+      internalID: 957466361008737582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_107
+      rect:
+        serializedVersion: 2
+        x: 2817
+        y: 771
+        width: 159
+        height: 150
+      alignment: 9
+      pivot: {x: 0.81070197, y: 0.65331584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b940ef0f4a729e0800000000000000
+      internalID: -1646165783819805870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_108
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 771
+        width: 159
+        height: 150
+      alignment: 9
+      pivot: {x: 0.8200008, y: 0.64613605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab62ad9ec0245f10800000000000000
+      internalID: 2257465384999480238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_109
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 767
+        width: 159
+        height: 153
+      alignment: 9
+      pivot: {x: 0.3201436, y: 0.6512056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c57b4dfaaf250f0800000000000000
+      internalID: -1129564923421565835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_110
+      rect:
+        serializedVersion: 2
+        x: 3675
+        y: 801
+        width: 120
+        height: 141
+      alignment: 9
+      pivot: {x: 0.33340454, y: 0.4663246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59eb53da76c17020800000000000000
+      internalID: 2337867912416323931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_111
+      rect:
+        serializedVersion: 2
+        x: 3930
+        y: 801
+        width: 69
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5987567, y: 0.36262068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391cbf0ce04b7d320800000000000000
+      internalID: 2582730886780535187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_112
+      rect:
+        serializedVersion: 2
+        x: 4188
+        y: 801
+        width: 66
+        height: 210
+      alignment: 9
+      pivot: {x: 0.57135564, y: 0.32617566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b475debbc1ea94210800000000000000
+      internalID: 1317775804417791819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_113
+      rect:
+        serializedVersion: 2
+        x: 4443
+        y: 801
+        width: 66
+        height: 219
+      alignment: 9
+      pivot: {x: 0.5825713, y: 0.34499133}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5acb92599d71d2740800000000000000
+      internalID: 5128781773922745509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_114
+      rect:
+        serializedVersion: 2
+        x: 4698
+        y: 801
+        width: 69
+        height: 219
+      alignment: 9
+      pivot: {x: 0.5760586, y: 0.36512038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45900eda751c7c020800000000000000
+      internalID: 2362069111902570836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_115
+      rect:
+        serializedVersion: 2
+        x: 4959
+        y: 813
+        width: 63
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5373729, y: 0.3598191}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeddb1ef3251b19c0800000000000000
+      internalID: -3955544603383570966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_116
+      rect:
+        serializedVersion: 2
+        x: 5223
+        y: 834
+        width: 54
+        height: 189
+      alignment: 9
+      pivot: {x: 0.49999097, y: 0.30686152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51aca056d1ee91480800000000000000
+      internalID: -8927842976268629483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_117
+      rect:
+        serializedVersion: 2
+        x: 5484
+        y: 831
+        width: 45
+        height: 192
+      alignment: 9
+      pivot: {x: 0.44765624, y: 0.32214513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f28e127995ac6690800000000000000
+      internalID: -7607523592072428808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_118
+      rect:
+        serializedVersion: 2
+        x: 5739
+        y: 822
+        width: 48
+        height: 198
+      alignment: 9
+      pivot: {x: 0.45091757, y: 0.36916435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7387732b8f5d6040800000000000000
+      internalID: 4642471842088977279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_119
+      rect:
+        serializedVersion: 2
+        x: 5994
+        y: 819
+        width: 48
+        height: 201
+      alignment: 9
+      pivot: {x: 0.49579874, y: 0.36022434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da53af0d688cb5d10800000000000000
+      internalID: 2115504931337811373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_120
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 573
+        width: 120
+        height: 171
+      alignment: 9
+      pivot: {x: 0.735481, y: 0.36057073}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785e07856676a7bc0800000000000000
+      internalID: -3784598847583361657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_121
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 570
+        width: 120
+        height: 183
+      alignment: 9
+      pivot: {x: 0.74284005, y: 0.36971396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc592beee18a1dd0800000000000000
+      internalID: -2514554578785444644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_122
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 567
+        width: 117
+        height: 201
+      alignment: 9
+      pivot: {x: 0.7264243, y: 0.32866156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fecc76097831dbab0800000000000000
+      internalID: -4990811339092407057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_123
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 567
+        width: 117
+        height: 204
+      alignment: 9
+      pivot: {x: 0.71887624, y: 0.32252383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb51eb3221d9b7e0800000000000000
+      internalID: -1749137035293008898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_124
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 573
+        width: 120
+        height: 183
+      alignment: 9
+      pivot: {x: 0.764916, y: 0.32628495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d04ae2491b35970800000000000000
+      internalID: 8742526551652044039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_125
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 549
+        width: 93
+        height: 177
+      alignment: 9
+      pivot: {x: 0.66141766, y: 0.42516503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27da9acce8fb3880800000000000000
+      internalID: -8630030565030308053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_126
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 543
+        width: 147
+        height: 132
+      alignment: 9
+      pivot: {x: 0.21766382, y: 0.6404858}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0365495b40e448f30800000000000000
+      internalID: 4576868903448499760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_127
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 519
+        width: 54
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5490587, y: 0.7193205}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5938202728f7bded0800000000000000
+      internalID: -2388174979154672747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_128
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 516
+        width: 57
+        height: 156
+      alignment: 9
+      pivot: {x: 0.56196886, y: 0.6981209}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c87170100ff3a50800000000000000
+      internalID: 6503180274150902902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_129
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 516
+        width: 57
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6811394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b01f4c7a69c3f70800000000000000
+      internalID: 9168368588727323407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_130
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 516
+        width: 54
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5327058, y: 0.6924603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb9bb235cdc633f0800000000000000
+      internalID: -921322826907280392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_131
+      rect:
+        serializedVersion: 2
+        x: 2925
+        y: 516
+        width: 54
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5817645, y: 0.70378155}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e51db936110c6b0800000000000000
+      internalID: -5278199643764597162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_132
+      rect:
+        serializedVersion: 2
+        x: 3180
+        y: 513
+        width: 57
+        height: 159
+      alignment: 9
+      pivot: {x: 0.54647666, y: 0.6721675}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 695199a45ab448d50800000000000000
+      internalID: 6738594115746338198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_133
+      rect:
+        serializedVersion: 2
+        x: 3438
+        y: 543
+        width: 144
+        height: 129
+      alignment: 9
+      pivot: {x: 0.19338481, y: 0.6095264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0059413b9af42bc80800000000000000
+      internalID: -8308490772272605952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_134
+      rect:
+        serializedVersion: 2
+        x: 3693
+        y: 543
+        width: 72
+        height: 171
+      alignment: 9
+      pivot: {x: 0.38961792, y: 0.47934407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea109cea24834270800000000000000
+      internalID: 8233569863655758566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_135
+      rect:
+        serializedVersion: 2
+        x: 3921
+        y: 543
+        width: 102
+        height: 183
+      alignment: 9
+      pivot: {x: 0.52597225, y: 0.40831718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81938d7cc6a92490800000000000000
+      internalID: -7770496284841766515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_136
+      rect:
+        serializedVersion: 2
+        x: 4155
+        y: 543
+        width: 111
+        height: 198
+      alignment: 9
+      pivot: {x: 0.7068421, y: 0.37512392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3fe15d345e35770800000000000000
+      internalID: 8598468193081553904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_137
+      rect:
+        serializedVersion: 2
+        x: 4404
+        y: 543
+        width: 114
+        height: 204
+      alignment: 9
+      pivot: {x: 0.7323833, y: 0.34849608}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfbef84dca6d0a0d0800000000000000
+      internalID: -3413492479757915139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_138
+      rect:
+        serializedVersion: 2
+        x: 4659
+        y: 543
+        width: 114
+        height: 207
+      alignment: 9
+      pivot: {x: 0.7168911, y: 0.36775568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc4251e8c0d0eea0800000000000000
+      internalID: -5845442755134599975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_139
+      rect:
+        serializedVersion: 2
+        x: 4914
+        y: 552
+        width: 114
+        height: 198
+      alignment: 9
+      pivot: {x: 0.7323833, y: 0.4063431}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d808d7cbb399fa0800000000000000
+      internalID: -5793533764889965299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_140
+      rect:
+        serializedVersion: 2
+        x: 5168
+        y: 570
+        width: 114
+        height: 180
+      alignment: 9
+      pivot: {x: 0.7633678, y: 0.35773045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63bd9bb78bbf57900800000000000000
+      internalID: 681727688384830262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_141
+      rect:
+        serializedVersion: 2
+        x: 5424
+        y: 579
+        width: 117
+        height: 168
+      alignment: 9
+      pivot: {x: 0.73397017, y: 0.35808128}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 030bcff93b55b6ef0800000000000000
+      internalID: -113903135596171216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_142
+      rect:
+        serializedVersion: 2
+        x: 5679
+        y: 573
+        width: 120
+        height: 174
+      alignment: 9
+      pivot: {x: 0.7354818, y: 0.3781998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b29940081db6110800000000000000
+      internalID: 1255327268915981081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_143
+      rect:
+        serializedVersion: 2
+        x: 5934
+        y: 573
+        width: 120
+        height: 171
+      alignment: 9
+      pivot: {x: 0.7354818, y: 0.38122702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b4a17b80b699e50800000000000000
+      internalID: 6816597196177820450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_144
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 306
+        width: 138
+        height: 168
+      alignment: 9
+      pivot: {x: 0.23764409, y: 0.410644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dec00299f447bf6c0800000000000000
+      internalID: -4108562349825192723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_145
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 306
+        width: 138
+        height: 177
+      alignment: 9
+      pivot: {x: 0.2376437, y: 0.37028632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e5a696109e53c30800000000000000
+      internalID: 4338630008314158699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_146
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 303
+        width: 132
+        height: 192
+      alignment: 9
+      pivot: {x: 0.2056487, y: 0.3482256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a25bfcebd20f5d060800000000000000
+      internalID: 6977747276945929514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_147
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 303
+        width: 129
+        height: 198
+      alignment: 9
+      pivot: {x: 0.21249461, y: 0.3260652}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab0e962cabc915da0800000000000000
+      internalID: -5957808506094886726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_148
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 309
+        width: 123
+        height: 189
+      alignment: 9
+      pivot: {x: 0.22718774, y: 0.30843857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49260aa488e725a50800000000000000
+      internalID: 6508403535336465044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_149
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 315
+        width: 165
+        height: 111
+      alignment: 9
+      pivot: {x: 0.2270567, y: 0.4124907}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51cd8c2ef15a9a010800000000000000
+      internalID: 1200672332038331413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_150
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 303
+        width: 177
+        height: 111
+      alignment: 9
+      pivot: {x: 0.669626, y: 0.50795573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 813f25688a8f383d0800000000000000
+      internalID: -3205445107065883880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_151
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.64975744, y: 0.51731485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fec05a94cb6afa0800000000000000
+      internalID: -5789733246450471119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_152
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.67041445, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d6b6a8fcf2a2b20800000000000000
+      internalID: 3110351061079780654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_153
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.64975816, y: 0.4480558}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3148e8f4dcd83b410800000000000000
+      internalID: 1491691814532318227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_154
+      rect:
+        serializedVersion: 2
+        x: 2565
+        y: 309
+        width: 168
+        height: 102
+      alignment: 9
+      pivot: {x: 0.6576887, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7024ba189bd6b9d80800000000000000
+      internalID: -8242874049459699193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_155
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.6445941, y: 0.49134257}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa861529fd7b1d880800000000000000
+      internalID: -8587880843558426449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_156
+      rect:
+        serializedVersion: 2
+        x: 3075
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.6239378, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 961eeb19394a65b60800000000000000
+      internalID: 7734550363767759209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_157
+      rect:
+        serializedVersion: 2
+        x: 3375
+        y: 261
+        width: 126
+        height: 150
+      alignment: 9
+      pivot: {x: 0.52803355, y: 0.62951416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5971f63e08bc79320800000000000000
+      internalID: 2564742267242747797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_158
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 309
+        width: 171
+        height: 102
+      alignment: 9
+      pivot: {x: 0.41221216, y: 0.48268518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f2dae0720b7bb40800000000000000
+      internalID: 5456023155379089185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_159
+      rect:
+        serializedVersion: 2
+        x: 3906
+        y: 309
+        width: 144
+        height: 138
+      alignment: 9
+      pivot: {x: 0.32829624, y: 0.33362812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed35dda44c0f805b0800000000000000
+      internalID: -5401803027170634786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_160
+      rect:
+        serializedVersion: 2
+        x: 4161
+        y: 309
+        width: 159
+        height: 159
+      alignment: 9
+      pivot: {x: 0.305618, y: 0.31117123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506e4de7c307b77e0800000000000000
+      internalID: -1766695023684557307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_161
+      rect:
+        serializedVersion: 2
+        x: 4419
+        y: 309
+        width: 162
+        height: 162
+      alignment: 9
+      pivot: {x: 0.30921766, y: 0.33647212}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637963ce49c0ca920800000000000000
+      internalID: 3002788885306971958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_162
+      rect:
+        serializedVersion: 2
+        x: 4674
+        y: 309
+        width: 165
+        height: 165
+      alignment: 9
+      pivot: {x: 0.33409387, y: 0.34479704}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79bfd6efd8b6eb3e0800000000000000
+      internalID: -2036071723921704041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_163
+      rect:
+        serializedVersion: 2
+        x: 4944
+        y: 315
+        width: 150
+        height: 159
+      alignment: 9
+      pivot: {x: 0.28806967, y: 0.35004812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ede29f3c6d160d90800000000000000
+      internalID: -7131980609134334488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_164
+      rect:
+        serializedVersion: 2
+        x: 5211
+        y: 318
+        width: 141
+        height: 156
+      alignment: 9
+      pivot: {x: 0.24949095, y: 0.3528247}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f046e6048878340800000000000000
+      internalID: 4866007732708446038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_165
+      rect:
+        serializedVersion: 2
+        x: 5469
+        y: 312
+        width: 138
+        height: 162
+      alignment: 9
+      pivot: {x: 0.26324022, y: 0.396432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a69b9e84b85fb40800000000000000
+      internalID: 5473434067413854794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_166
+      rect:
+        serializedVersion: 2
+        x: 5727
+        y: 309
+        width: 138
+        height: 165
+      alignment: 9
+      pivot: {x: 0.21204852, y: 0.39296356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856e125b72361ce10800000000000000
+      internalID: 2216161513836766808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_167
+      rect:
+        serializedVersion: 2
+        x: 5982
+        y: 306
+        width: 138
+        height: 168
+      alignment: 9
+      pivot: {x: 0.2184457, y: 0.3948751}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ccc634edd1d7a10800000000000000
+      internalID: 1908714657526107250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_168
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 57
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.2003925, y: 0.5280335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d158821aff7dad0800000000000000
+      internalID: -2677390385813840635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_169
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 57
+        width: 162
+        height: 126
+      alignment: 9
+      pivot: {x: 0.18384467, y: 0.5420502}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e5da96d35e0d6a0800000000000000
+      internalID: -6426384616328962558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_170
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 57
+        width: 165
+        height: 120
+      alignment: 9
+      pivot: {x: 0.2056489, y: 0.49999982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110b41fd7e1c391e0800000000000000
+      internalID: -2192195391975018479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_171
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 57
+        width: 165
+        height: 123
+      alignment: 9
+      pivot: {x: 0.21635261, y: 0.48564178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431616c41e9ea3460800000000000000
+      internalID: 7222342106300375348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_172
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 57
+        width: 156
+        height: 129
+      alignment: 9
+      pivot: {x: 0.19432811, y: 0.46577293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da1c9454076bd9a0800000000000000
+      internalID: -6207254393103050031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_173
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 54
+        width: 168
+        height: 114
+      alignment: 9
+      pivot: {x: 0.18462408, y: 0.5697149}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676e87abb23dbef40800000000000000
+      internalID: 5758928733288851062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_174
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 54
+        width: 171
+        height: 117
+      alignment: 9
+      pivot: {x: 0.65492153, y: 0.5603796}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9d00815a8449de0800000000000000
+      internalID: -1327356116257941024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_175
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 54
+        width: 168
+        height: 138
+      alignment: 9
+      pivot: {x: 0.63140726, y: 0.46160668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b89d58a5cee62d60800000000000000
+      internalID: 7865236331949824181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_176
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 54
+        width: 162
+        height: 132
+      alignment: 9
+      pivot: {x: 0.61992127, y: 0.5066899}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b077a0bf25f95df80800000000000000
+      internalID: -8082378777498585333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_177
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 54
+        width: 159
+        height: 132
+      alignment: 9
+      pivot: {x: 0.62773776, y: 0.5066899}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be66575aecc13a720800000000000000
+      internalID: 2856158262547801835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_178
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 54
+        width: 159
+        height: 129
+      alignment: 9
+      pivot: {x: 0.62773776, y: 0.50000036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1daee3dfc6c3230800000000000000
+      internalID: 3619888035437138427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_179
+      rect:
+        serializedVersion: 2
+        x: 2829
+        y: 54
+        width: 156
+        height: 129
+      alignment: 9
+      pivot: {x: 0.6132124, y: 0.50000036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b076953304e32e0800000000000000
+      internalID: -2144205783294342266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_180
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 54
+        width: 153
+        height: 123
+      alignment: 9
+      pivot: {x: 0.61543226, y: 0.5502552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: addd840a09ed21860800000000000000
+      internalID: 7499301042271083994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_181
+      rect:
+        serializedVersion: 2
+        x: 3330
+        y: 21
+        width: 168
+        height: 153
+      alignment: 9
+      pivot: {x: 0.63140726, y: 0.63851845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c5bee9ccd8c2490800000000000000
+      internalID: -7769679347141878757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_182
+      rect:
+        serializedVersion: 2
+        x: 3615
+        y: 54
+        width: 138
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5383938, y: 0.5452847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9731fa62c89eec050800000000000000
+      internalID: 5822848156390331257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_183
+      rect:
+        serializedVersion: 2
+        x: 3888
+        y: 54
+        width: 168
+        height: 117
+      alignment: 9
+      pivot: {x: 0.3318002, y: 0.5528321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a4e5a0033a09990800000000000000
+      internalID: -7381220362532533728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_184
+      rect:
+        serializedVersion: 2
+        x: 4164
+        y: 54
+        width: 174
+        height: 117
+      alignment: 9
+      pivot: {x: 0.17520036, y: 0.5528321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4159d2e2b81ab90800000000000000
+      internalID: -7232346496130804489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_185
+      rect:
+        serializedVersion: 2
+        x: 4422
+        y: 54
+        width: 180
+        height: 120
+      alignment: 9
+      pivot: {x: 0.22036675, y: 0.56622946}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35deb802d5b82ff10800000000000000
+      internalID: 2302055591634005331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_186
+      rect:
+        serializedVersion: 2
+        x: 4677
+        y: 54
+        width: 183
+        height: 123
+      alignment: 9
+      pivot: {x: 0.26355448, y: 0.5358966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ada7f65b5fb294c0800000000000000
+      internalID: -4282149896653918810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_187
+      rect:
+        serializedVersion: 2
+        x: 4950
+        y: 54
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20565069, y: 0.5490583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c0fcaf52f401890800000000000000
+      internalID: -7489399155776877448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_188
+      rect:
+        serializedVersion: 2
+        x: 5208
+        y: 54
+        width: 165
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20564927, y: 0.54204994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a493e6e45c8f49f0800000000000000
+      internalID: -482012338826537822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_189
+      rect:
+        serializedVersion: 2
+        x: 5466
+        y: 57
+        width: 165
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20564927, y: 0.50700843}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d620375875d35b0800000000000000
+      internalID: -5387053348593439460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_190
+      rect:
+        serializedVersion: 2
+        x: 5720
+        y: 58
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.20565069, y: 0.52102524}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45784b3a54810ef10800000000000000
+      internalID: 2296862497337280340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_MeleeAttack_191
+      rect:
+        serializedVersion: 2
+        x: 5976
+        y: 57
+        width: 168
+        height: 126
+      alignment: 9
+      pivot: {x: 0.21090552, y: 0.53504187}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e96871056d89340800000000000000
+      internalID: 4870878636481617508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boss_Samurai_MeleeAttack_11: 3837687870833444163
+      Boss_Samurai_MeleeAttack_82: 2438964058199312460
+      Boss_Samurai_MeleeAttack_75: 721941977115071774
+      Boss_Samurai_MeleeAttack_117: -7607523592072428808
+      Boss_Samurai_MeleeAttack_44: 8551514286624816676
+      Boss_Samurai_MeleeAttack_30: -425879303879204558
+      Boss_Samurai_MeleeAttack_64: -6029163118045688802
+      Boss_Samurai_MeleeAttack_141: -113903135596171216
+      Boss_Samurai_MeleeAttack_32: -5665065682584722546
+      Boss_Samurai_MeleeAttack_81: -7139993361869454345
+      Boss_Samurai_MeleeAttack_1: -5369852743285074625
+      Boss_Samurai_MeleeAttack_76: -8871246090177102981
+      Boss_Samurai_MeleeAttack_10: -7726560764402344681
+      Boss_Samurai_MeleeAttack_177: 2856158262547801835
+      Boss_Samurai_MeleeAttack_78: -8735517407003473469
+      Boss_Samurai_MeleeAttack_77: 1963384677943453796
+      Boss_Samurai_MeleeAttack_139: -5793533764889965299
+      Boss_Samurai_MeleeAttack_98: -7098967413787949857
+      Boss_Samurai_MeleeAttack_112: 1317775804417791819
+      Boss_Samurai_MeleeAttack_175: 7865236331949824181
+      Boss_Samurai_MeleeAttack_148: 6508403535336465044
+      Boss_Samurai_MeleeAttack_115: -3955544603383570966
+      Boss_Samurai_MeleeAttack_149: 1200672332038331413
+      Boss_Samurai_MeleeAttack_83: 1591498076728135713
+      Boss_Samurai_MeleeAttack_69: -7120837598905069042
+      Boss_Samurai_MeleeAttack_63: 9160612866259516482
+      Boss_Samurai_MeleeAttack_104: 3887939862256318098
+      Boss_Samurai_MeleeAttack_33: -8415818802561743318
+      Boss_Samurai_MeleeAttack_174: -1327356116257941024
+      Boss_Samurai_MeleeAttack_123: -1749137035293008898
+      Boss_Samurai_MeleeAttack_160: -1766695023684557307
+      Boss_Samurai_MeleeAttack_155: -8587880843558426449
+      Boss_Samurai_MeleeAttack_37: 1594192589954825215
+      Boss_Samurai_MeleeAttack_150: -3205445107065883880
+      Boss_Samurai_MeleeAttack_55: 6443336741048338919
+      Boss_Samurai_MeleeAttack_170: -2192195391975018479
+      Boss_Samurai_MeleeAttack_106: 957466361008737582
+      Boss_Samurai_MeleeAttack_183: -7381220362532533728
+      Boss_Samurai_MeleeAttack_48: -5497405894762103642
+      Boss_Samurai_MeleeAttack_191: 4870878636481617508
+      Boss_Samurai_MeleeAttack_142: 1255327268915981081
+      Boss_Samurai_MeleeAttack_25: 7584577139843905772
+      Boss_Samurai_MeleeAttack_165: 5473434067413854794
+      Boss_Samurai_MeleeAttack_93: -4131236994942673773
+      Boss_Samurai_MeleeAttack_2: -3063505203373855348
+      Boss_Samurai_MeleeAttack_24: -3675706624126594380
+      Boss_Samurai_MeleeAttack_35: 7492134066804751468
+      Boss_Samurai_MeleeAttack_79: 3140352480657806304
+      Boss_Samurai_MeleeAttack_121: -2514554578785444644
+      Boss_Samurai_MeleeAttack_96: -6106804180395143221
+      Boss_Samurai_MeleeAttack_190: 2296862497337280340
+      Boss_Samurai_MeleeAttack_28: -1546574615692275727
+      Boss_Samurai_MeleeAttack_156: 7734550363767759209
+      Boss_Samurai_MeleeAttack_157: 2564742267242747797
+      Boss_Samurai_MeleeAttack_56: 7850877412275858426
+      Boss_Samurai_MeleeAttack_65: 9011475519621907022
+      Boss_Samurai_MeleeAttack_88: 744307719670745141
+      Boss_Samurai_MeleeAttack_47: 5414077193437599640
+      Boss_Samurai_MeleeAttack_7: -2542576907997747450
+      Boss_Samurai_MeleeAttack_181: -7769679347141878757
+      Boss_Samurai_MeleeAttack_153: 1491691814532318227
+      Boss_Samurai_MeleeAttack_57: 4270291774831938452
+      Boss_Samurai_MeleeAttack_118: 4642471842088977279
+      Boss_Samurai_MeleeAttack_154: -8242874049459699193
+      Boss_Samurai_MeleeAttack_49: 3748347488802838079
+      Boss_Samurai_MeleeAttack_100: 2348728397081751073
+      Boss_Samurai_MeleeAttack_41: 3008888490687878207
+      Boss_Samurai_MeleeAttack_52: 5357638843153242719
+      Boss_Samurai_MeleeAttack_132: 6738594115746338198
+      Boss_Samurai_MeleeAttack_176: -8082378777498585333
+      Boss_Samurai_MeleeAttack_147: -5957808506094886726
+      Boss_Samurai_MeleeAttack_21: 2892070529270949656
+      Boss_Samurai_MeleeAttack_6: 194436924595637397
+      Boss_Samurai_MeleeAttack_29: -6222509510352917369
+      Boss_Samurai_MeleeAttack_40: 8457722429251396667
+      Boss_Samurai_MeleeAttack_138: -5845442755134599975
+      Boss_Samurai_MeleeAttack_74: 1916148014444664686
+      Boss_Samurai_MeleeAttack_80: -5020949208339354754
+      Boss_Samurai_MeleeAttack_179: -2144205783294342266
+      Boss_Samurai_MeleeAttack_26: 3663822454690070414
+      Boss_Samurai_MeleeAttack_27: 2567885718458379163
+      Boss_Samurai_MeleeAttack_13: 17851365328359552
+      Boss_Samurai_MeleeAttack_180: 7499301042271083994
+      Boss_Samurai_MeleeAttack_151: -5789733246450471119
+      Boss_Samurai_MeleeAttack_129: 9168368588727323407
+      Boss_Samurai_MeleeAttack_143: 6816597196177820450
+      Boss_Samurai_MeleeAttack_130: -921322826907280392
+      Boss_Samurai_MeleeAttack_73: -2478370572726597296
+      Boss_Samurai_MeleeAttack_84: -2725575165644201302
+      Boss_Samurai_MeleeAttack_159: -5401803027170634786
+      Boss_Samurai_MeleeAttack_103: 7944819113644873124
+      Boss_Samurai_MeleeAttack_128: 6503180274150902902
+      Boss_Samurai_MeleeAttack_95: 5887255772602467566
+      Boss_Samurai_MeleeAttack_172: -6207254393103050031
+      Boss_Samurai_MeleeAttack_185: 2302055591634005331
+      Boss_Samurai_MeleeAttack_188: -482012338826537822
+      Boss_Samurai_MeleeAttack_59: 667480049328774354
+      Boss_Samurai_MeleeAttack_19: -1445348748111954616
+      Boss_Samurai_MeleeAttack_43: 6156384807926890542
+      Boss_Samurai_MeleeAttack_20: -1499954658631260840
+      Boss_Samurai_MeleeAttack_3: 3917030850569966288
+      Boss_Samurai_MeleeAttack_22: 1465452480329644196
+      Boss_Samurai_MeleeAttack_111: 2582730886780535187
+      Boss_Samurai_MeleeAttack_122: -4990811339092407057
+      Boss_Samurai_MeleeAttack_15: -3368320863368539311
+      Boss_Samurai_MeleeAttack_58: -9115698934483261339
+      Boss_Samurai_MeleeAttack_133: -8308490772272605952
+      Boss_Samurai_MeleeAttack_90: -2559632733825248652
+      Boss_Samurai_MeleeAttack_70: 7354331662634960570
+      Boss_Samurai_MeleeAttack_178: 3619888035437138427
+      Boss_Samurai_MeleeAttack_161: 3002788885306971958
+      Boss_Samurai_MeleeAttack_167: 1908714657526107250
+      Boss_Samurai_MeleeAttack_60: -2952148421946242888
+      Boss_Samurai_MeleeAttack_101: -7379879391273999529
+      Boss_Samurai_MeleeAttack_54: 7287982599412556625
+      Boss_Samurai_MeleeAttack_124: 8742526551652044039
+      Boss_Samurai_MeleeAttack_152: 3110351061079780654
+      Boss_Samurai_MeleeAttack_186: -4282149896653918810
+      Boss_Samurai_MeleeAttack_134: 8233569863655758566
+      Boss_Samurai_MeleeAttack_113: 5128781773922745509
+      Boss_Samurai_MeleeAttack_72: -8324369606106394670
+      Boss_Samurai_MeleeAttack_18: -7478764980883952690
+      Boss_Samurai_MeleeAttack_109: -1129564923421565835
+      Boss_Samurai_MeleeAttack_86: 6515245325383966841
+      Boss_Samurai_MeleeAttack_145: 4338630008314158699
+      Boss_Samurai_MeleeAttack_92: 4655576748119690737
+      Boss_Samurai_MeleeAttack_184: -7232346496130804489
+      Boss_Samurai_MeleeAttack_94: 3028116019124122111
+      Boss_Samurai_MeleeAttack_85: 7271358726314235994
+      Boss_Samurai_MeleeAttack_39: -5195526121690160284
+      Boss_Samurai_MeleeAttack_34: -6800295017385212097
+      Boss_Samurai_MeleeAttack_5: 3054649598721176013
+      Boss_Samurai_MeleeAttack_168: -2677390385813840635
+      Boss_Samurai_MeleeAttack_51: -1269195631653288990
+      Boss_Samurai_MeleeAttack_116: -8927842976268629483
+      Boss_Samurai_MeleeAttack_136: 8598468193081553904
+      Boss_Samurai_MeleeAttack_42: -4767107044693412965
+      Boss_Samurai_MeleeAttack_189: -5387053348593439460
+      Boss_Samurai_MeleeAttack_8: -907995929216714214
+      Boss_Samurai_MeleeAttack_166: 2216161513836766808
+      Boss_Samurai_MeleeAttack_102: -2246280849910776005
+      Boss_Samurai_MeleeAttack_46: 5813741208123838074
+      Boss_Samurai_MeleeAttack_17: 6021845829512544055
+      Boss_Samurai_MeleeAttack_50: -3377209530800173141
+      Boss_Samurai_MeleeAttack_127: -2388174979154672747
+      Boss_Samurai_MeleeAttack_187: -7489399155776877448
+      Boss_Samurai_MeleeAttack_137: -3413492479757915139
+      Boss_Samurai_MeleeAttack_173: 5758928733288851062
+      Boss_Samurai_MeleeAttack_146: 6977747276945929514
+      Boss_Samurai_MeleeAttack_182: 5822848156390331257
+      Boss_Samurai_MeleeAttack_126: 4576868903448499760
+      Boss_Samurai_MeleeAttack_12: -3784057842701822782
+      Boss_Samurai_MeleeAttack_4: 4523819009380815730
+      Boss_Samurai_MeleeAttack_36: 2228327345207891813
+      Boss_Samurai_MeleeAttack_171: 7222342106300375348
+      Boss_Samurai_MeleeAttack_14: -4613958253946391765
+      Boss_Samurai_MeleeAttack_99: -3099181407054546017
+      Boss_Samurai_MeleeAttack_97: 1748839689195959278
+      Boss_Samurai_MeleeAttack_38: -8041788206207177291
+      Boss_Samurai_MeleeAttack_120: -3784598847583361657
+      Boss_Samurai_MeleeAttack_110: 2337867912416323931
+      Boss_Samurai_MeleeAttack_67: 2345758287123932066
+      Boss_Samurai_MeleeAttack_158: 5456023155379089185
+      Boss_Samurai_MeleeAttack_105: 7934331997388074230
+      Boss_Samurai_MeleeAttack_119: 2115504931337811373
+      Boss_Samurai_MeleeAttack_87: -4484132168594947289
+      Boss_Samurai_MeleeAttack_131: -5278199643764597162
+      Boss_Samurai_MeleeAttack_107: -1646165783819805870
+      Boss_Samurai_MeleeAttack_23: 2956159815819543405
+      Boss_Samurai_MeleeAttack_62: -7442369883364765977
+      Boss_Samurai_MeleeAttack_91: 3627283391771347988
+      Boss_Samurai_MeleeAttack_169: -6426384616328962558
+      Boss_Samurai_MeleeAttack_0: -1450449012028094908
+      Boss_Samurai_MeleeAttack_61: -4922036725366544163
+      Boss_Samurai_MeleeAttack_135: -7770496284841766515
+      Boss_Samurai_MeleeAttack_164: 4866007732708446038
+      Boss_Samurai_MeleeAttack_89: 1875427087732132865
+      Boss_Samurai_MeleeAttack_144: -4108562349825192723
+      Boss_Samurai_MeleeAttack_140: 681727688384830262
+      Boss_Samurai_MeleeAttack_71: -6168734947884448711
+      Boss_Samurai_MeleeAttack_108: 2257465384999480238
+      Boss_Samurai_MeleeAttack_16: 4667548567928774049
+      Boss_Samurai_MeleeAttack_66: 6781107928593660210
+      Boss_Samurai_MeleeAttack_9: -1246252468140923545
+      Boss_Samurai_MeleeAttack_45: 1762031220088265888
+      Boss_Samurai_MeleeAttack_125: -8630030565030308053
+      Boss_Samurai_MeleeAttack_114: 2362069111902570836
+      Boss_Samurai_MeleeAttack_31: -7530797225710806253
+      Boss_Samurai_MeleeAttack_53: -7098377033807456112
+      Boss_Samurai_MeleeAttack_163: -7131980609134334488
+      Boss_Samurai_MeleeAttack_68: 4036144215940054962
+      Boss_Samurai_MeleeAttack_162: -2036071723921704041
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

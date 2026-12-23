@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: d49debcb69442db49b95322cd162c248
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - TownCitySmall_BGM: {instanceID: 0}
+  - TownCityBig_BGM: {instanceID: 0}
+  - dungeonLowLV_BGM: {instanceID: 0}
+  - dungeonHightLV_BGM: {instanceID: 0}
+  - battleBGM: {instanceID: 0}
+  - bossRoom_BGM: {instanceID: 0}
+  - killBoss_BGM: {instanceID: 0}
+  - death_BGM: {instanceID: 0}
+  - bgmAudioMixer: {fileID: 24100000, guid: ef913a1f277f45f44b47f92eb814baa1, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

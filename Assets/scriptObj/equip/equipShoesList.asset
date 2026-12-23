@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b73c25b858108041a4b2d80512cd6a5, type: 3}
+  m_Name: equipShoesList
+  m_EditorClassIdentifier: 
+  itemType: 5
+  image:
+  - {fileID: 21300000, guid: 14871a43494ff134faab9693e473fa68, type: 3}
+  - {fileID: 21300000, guid: 4224e8ad527d8bb4d8115989a08cf2a1, type: 3}
+  - {fileID: 21300000, guid: 50028ba27d47c574d8879ddcc1f1a73d, type: 3}
+  - {fileID: 21300000, guid: 71d3a2d74d68c274a814b086946e495a, type: 3}
+  - {fileID: 21300000, guid: 16cd49d7cde19174a94fa05c77ebbf2e, type: 3}
+  - {fileID: 21300000, guid: 4c1df997411719b4d85e60a301e5c3ae, type: 3}
+  - {fileID: 21300000, guid: b8d7ead2aa78a684b9c1d922ee5d249c, type: 3}
+  - {fileID: 21300000, guid: f8a94a6f6dcbf07478ceb4ae7f41845e, type: 3}
+  - {fileID: 21300000, guid: f6a20b696e3bf0d4098e08f0ecc810f4, type: 3}
+  - {fileID: 21300000, guid: 8a23c5d62b91183479341dbb7487fa49, type: 3}
+  playerAbility:
+  - KeyName: movespeed
+    min: -1
+    max: 1
+  - KeyName: attackspeed
+    min: -1
+    max: 1
+  - KeyName: attackDamage
+    min: -1
+    max: 1
+  - KeyName: castSpeed
+    min: 0
+    max: 1
+  - KeyName: weaveSpeed
+    min: 0
+    max: 1
+  - KeyName: weaveCD
+    min: 0
+    max: 0
+  - KeyName: weave_reduce
+    min: 0
+    max: 0
+  - KeyName: flashCD
+    min: -1
+    max: 1
+  - KeyName: flashSpeed
+    min: -1
+    max: 1
+  - KeyName: lightPowerCD
+    min: 0
+    max: 0
+  - KeyName: lightPowerDuration
+    min: -1
+    max: 1
+  - KeyName: lightPower_MaxIntensity
+    min: -1
+    max: 1
+  - KeyName: lightPower_MaxRadius
+    min: 0
+    max: 0
+  - KeyName: flashAttackCD
+    min: -1
+    max: 1
+  - KeyName: flashAttackSpeed
+    min: -1
+    max: 1
+  - KeyName: flyAttackCD
+    min: -1
+    max: 1
+  - KeyName: flyAttackSpeed
+    min: -1
+    max: 1
+  - KeyName: SneakCD
+    min: -1
+    max: 1
+  - KeyName: SneakDuration
+    min: -1
+    max: 1
+  - KeyName: Sneak_PrepareTime
+    min: -1
+    max: 1
+  - KeyName: basicHP
+    min: 0
+    max: 10
+  - KeyName: criticalChance
+    min: -1
+    max: 1
+  - KeyName: criticalDamage
+    min: -1
+    max: 1
+  - KeyName: attackDamage_float
+    min: 0
+    max: 1
+  - KeyName: isLucky
+    min: 0
+    max: 1

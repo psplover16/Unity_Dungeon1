@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac5cc6ba7d1519749b4a9b13c8a19a48, type: 3}
+  m_Name: skillGetStatus
+  m_EditorClassIdentifier: 
+  AllSkill:
+  - skillName: swordWeave
+    getStatus: 1
+    hotKey: 0
+  - skillName: flash
+    getStatus: 0
+    hotKey: 0
+  - skillName: lightPower
+    getStatus: 0
+    hotKey: 0
+  - skillName: flashAttack
+    getStatus: 0
+    hotKey: 0
+  - skillName: sneak
+    getStatus: 0
+    hotKey: 0
+  - skillName: flyAttack
+    getStatus: 0
+    hotKey: 0
+  - skillName: recover
+    getStatus: 0
+    hotKey: 0
+  - skillName: heal
+    getStatus: 0
+    hotKey: 0
+  - skillName: hard
+    getStatus: 0
+    hotKey: 0
+  - skillName: damageUp
+    getStatus: 0
+    hotKey: 0
+  - skillName: attackSpeedUp
+    getStatus: 0
+    hotKey: 0
+  - skillName: moveSpeedUp
+    getStatus: 0
+    hotKey: 0
+  - skillName: Kishin
+    getStatus: 0
+    hotKey: 0

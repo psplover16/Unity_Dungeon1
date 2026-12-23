@@ -1,0 +1,1334 @@
+fileFormatVersion: 2
+guid: 0d552e9e5591f5e4a9f01732acc5ad7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3976630813291052212
+    second: Boss_Samurai_Death_0
+  - first:
+      213: 2272372301505946189
+    second: Boss_Samurai_Death_1
+  - first:
+      213: 2083295842076044577
+    second: Boss_Samurai_Death_2
+  - first:
+      213: 7399544767997481653
+    second: Boss_Samurai_Death_3
+  - first:
+      213: -3684632153120315401
+    second: Boss_Samurai_Death_4
+  - first:
+      213: 4753304120980336698
+    second: Boss_Samurai_Death_5
+  - first:
+      213: -4845359691276705379
+    second: Boss_Samurai_Death_6
+  - first:
+      213: -9031866331329403279
+    second: Boss_Samurai_Death_7
+  - first:
+      213: -6681130490447945901
+    second: Boss_Samurai_Death_8
+  - first:
+      213: -2479810747842885504
+    second: Boss_Samurai_Death_9
+  - first:
+      213: 1542467788013088997
+    second: Boss_Samurai_Death_10
+  - first:
+      213: -1047794470299238883
+    second: Boss_Samurai_Death_11
+  - first:
+      213: 5604308374261031603
+    second: Boss_Samurai_Death_12
+  - first:
+      213: -4212869806433905378
+    second: Boss_Samurai_Death_13
+  - first:
+      213: -5122641974864276001
+    second: Boss_Samurai_Death_14
+  - first:
+      213: 2207485779926294074
+    second: Boss_Samurai_Death_15
+  - first:
+      213: 3266582542906383124
+    second: Boss_Samurai_Death_16
+  - first:
+      213: -8070593574478966609
+    second: Boss_Samurai_Death_17
+  - first:
+      213: -3753925934827241644
+    second: Boss_Samurai_Death_18
+  - first:
+      213: 5836524006025093323
+    second: Boss_Samurai_Death_19
+  - first:
+      213: 1794627989257044307
+    second: Boss_Samurai_Death_20
+  - first:
+      213: 5585564743189722525
+    second: Boss_Samurai_Death_21
+  - first:
+      213: 1595382698831944524
+    second: Boss_Samurai_Death_22
+  - first:
+      213: 1659404311265109761
+    second: Boss_Samurai_Death_23
+  - first:
+      213: -6910616483093514303
+    second: Boss_Samurai_Death_24
+  - first:
+      213: -3426458943327820319
+    second: Boss_Samurai_Death_25
+  - first:
+      213: -7770724536592295619
+    second: Boss_Samurai_Death_26
+  - first:
+      213: -7481403606230749777
+    second: Boss_Samurai_Death_27
+  - first:
+      213: -2377304965256877858
+    second: Boss_Samurai_Death_28
+  - first:
+      213: 5100341105591386287
+    second: Boss_Samurai_Death_29
+  - first:
+      213: 8726891941802425475
+    second: Boss_Samurai_Death_30
+  - first:
+      213: -4226145952958584128
+    second: Boss_Samurai_Death_31
+  - first:
+      213: -360677111851336997
+    second: Boss_Samurai_Death_32
+  - first:
+      213: 1434679261151566196
+    second: Boss_Samurai_Death_33
+  - first:
+      213: -6369450255627699355
+    second: Boss_Samurai_Death_34
+  - first:
+      213: 5649568954391687140
+    second: Boss_Samurai_Death_35
+  - first:
+      213: 2566507884377805504
+    second: Boss_Samurai_Death_36
+  - first:
+      213: -1107004139246714611
+    second: Boss_Samurai_Death_37
+  - first:
+      213: -6323121381484891062
+    second: Boss_Samurai_Death_38
+  - first:
+      213: -8323342968870410860
+    second: Boss_Samurai_Death_39
+  - first:
+      213: 2182006758941976070
+    second: Boss_Samurai_Death_40
+  - first:
+      213: 4048931057438510264
+    second: Boss_Samurai_Death_41
+  - first:
+      213: -8748192351068853272
+    second: Boss_Samurai_Death_42
+  - first:
+      213: 3023206182926387335
+    second: Boss_Samurai_Death_43
+  - first:
+      213: 4119935893070546741
+    second: Boss_Samurai_Death_44
+  - first:
+      213: 8159255816082371360
+    second: Boss_Samurai_Death_45
+  - first:
+      213: -3420625627504795000
+    second: Boss_Samurai_Death_46
+  - first:
+      213: -7096128093114259223
+    second: Boss_Samurai_Death_47
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 308
+        width: 54
+        height: 201
+      alignment: 9
+      pivot: {x: 0.46149728, y: 0.3143578}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c430aea285b20d8c0800000000000000
+      internalID: -3976630813291052212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 326
+        width: 105
+        height: 165
+      alignment: 9
+      pivot: {x: 0.34952074, y: 0.29852867}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42e2b49196198f10800000000000000
+      internalID: 2272372301505946189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_2
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 168
+        height: 120
+      alignment: 9
+      pivot: {x: 0.36667886, y: 0.5495781}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12dadf4d78a59ec10800000000000000
+      internalID: 2083295842076044577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_3
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 329
+        width: 156
+        height: 117
+      alignment: 9
+      pivot: {x: 0.4012905, y: 0.54187584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2171413c670b660800000000000000
+      internalID: 7399544767997481653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 290
+        width: 102
+        height: 174
+      alignment: 9
+      pivot: {x: 0.53773886, y: 0.6327455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7e749249e8ddcc0800000000000000
+      internalID: -3684632153120315401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_5
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 278
+        width: 78
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5807573, y: 0.64399624}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30fe68f9e027f140800000000000000
+      internalID: 4753304120980336698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_6
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 275
+        width: 84
+        height: 174
+      alignment: 9
+      pivot: {x: 0.56682914, y: 0.6173196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91a4785803d1ccb0800000000000000
+      internalID: -4845359691276705379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_7
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 272
+        width: 84
+        height: 153
+      alignment: 9
+      pivot: {x: 0.53645104, y: 0.6134089}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176ec4eac6d58a280800000000000000
+      internalID: -9031866331329403279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_8
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 272
+        width: 108
+        height: 141
+      alignment: 9
+      pivot: {x: 0.41494185, y: 0.6158218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f91d2973bd743a0800000000000000
+      internalID: -6681130490447945901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_9
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 272
+        width: 135
+        height: 129
+      alignment: 9
+      pivot: {x: 0.34878653, y: 0.6384644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08801a07341f59dd0800000000000000
+      internalID: -2479810747842885504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_10
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 272
+        width: 147
+        height: 123
+      alignment: 9
+      pivot: {x: 0.2986388, y: 0.6286222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0b006e742f76510800000000000000
+      internalID: 1542467788013088997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_11
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.29319373, y: 0.6403435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ef1301b7c7571f0800000000000000
+      internalID: -1047794470299238883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_12
+      rect:
+        serializedVersion: 2
+        x: 3156
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.28318718, y: 0.6233322}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2639306c086cd40800000000000000
+      internalID: 5604308374261031603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_13
+      rect:
+        serializedVersion: 2
+        x: 3411
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.28985715, y: 0.6233322}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15d9865b31e885c0800000000000000
+      internalID: -4212869806433905378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_14
+      rect:
+        serializedVersion: 2
+        x: 3666
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.28652215, y: 0.6318377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd595b8c348b8e8b0800000000000000
+      internalID: -5122641974864276001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_15
+      rect:
+        serializedVersion: 2
+        x: 3924
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.28985715, y: 0.64459634}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e9b3ffe9092ae10800000000000000
+      internalID: 2207485779926294074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_16
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.3032003, y: 0.6403435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b5d63048b355d20800000000000000
+      internalID: 3266582542906383124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_17
+      rect:
+        serializedVersion: 2
+        x: 4434
+        y: 272
+        width: 153
+        height: 120
+      alignment: 9
+      pivot: {x: 0.29986534, y: 0.64459634}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa091a267ed7fff80800000000000000
+      internalID: -8070593574478966609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_18
+      rect:
+        serializedVersion: 2
+        x: 4692
+        y: 269
+        width: 153
+        height: 123
+      alignment: 9
+      pivot: {x: 0.276514, y: 0.6410696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45ffe7d504067ebc0800000000000000
+      internalID: -3753925934827241644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_19
+      rect:
+        serializedVersion: 2
+        x: 4947
+        y: 269
+        width: 153
+        height: 123
+      alignment: 9
+      pivot: {x: 0.29986215, y: 0.66596425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc06a2609af7ff050800000000000000
+      internalID: 5836524006025093323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_20
+      rect:
+        serializedVersion: 2
+        x: 5202
+        y: 266
+        width: 153
+        height: 129
+      alignment: 9
+      pivot: {x: 0.279849, y: 0.6503327}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 351c3abd5acc7e810800000000000000
+      internalID: 1794627989257044307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_21
+      rect:
+        serializedVersion: 2
+        x: 5460
+        y: 266
+        width: 153
+        height: 129
+      alignment: 9
+      pivot: {x: 0.28318396, y: 0.658245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95f4c35a89e38d40800000000000000
+      internalID: 5585564743189722525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_22
+      rect:
+        serializedVersion: 2
+        x: 5715
+        y: 263
+        width: 153
+        height: 135
+      alignment: 9
+      pivot: {x: 0.28318396, y: 0.6738937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b9ea4ac10f32610800000000000000
+      internalID: 1595382698831944524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_23
+      rect:
+        serializedVersion: 2
+        x: 5970
+        y: 263
+        width: 153
+        height: 135
+      alignment: 9
+      pivot: {x: 0.28652215, y: 0.6398711}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10765bfdd63670710800000000000000
+      internalID: 1659404311265109761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_24
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 9
+        width: 153
+        height: 135
+      alignment: 9
+      pivot: {x: 0.26651046, y: 0.62853026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c770423cee8810a0800000000000000
+      internalID: -6910616483093514303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_25
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 6
+        width: 153
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2731812, y: 0.6302998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e52c75ceb5c270d0800000000000000
+      internalID: -3426458943327820319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_26
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 6
+        width: 153
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2998661, y: 0.6230609}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39110d7437d82490800000000000000
+      internalID: -7770724536592295619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_27
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 3
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.28081533, y: 0.6275852}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fad2a4dee07bc2890800000000000000
+      internalID: -7481403606230749777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_28
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 3
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.28081492, y: 0.64176136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed86717cabd120fd0800000000000000
+      internalID: -2377304965256877858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_29
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.27427164, y: 0.6375387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa00918763d08c640800000000000000
+      internalID: 5100341105591386287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_30
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.29389915, y: 0.6411581}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c3a58ebf52c1970800000000000000
+      internalID: 8726891941802425475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_31
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 3
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.28494972, y: 0.6204971}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cae2f895a6b955c0800000000000000
+      internalID: -4226145952958584128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_32
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 3
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.2775425, y: 0.6453054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdabc75e31e9efaf0800000000000000
+      internalID: -360677111851336997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_33
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 3
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.28735664, y: 0.6382173}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4791f8fcf2109e310800000000000000
+      internalID: 1434679261151566196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_34
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 3
+        width: 156
+        height: 144
+      alignment: 9
+      pivot: {x: 0.26118508, y: 0.64884937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b3ac24dba2b97a0800000000000000
+      internalID: -6369450255627699355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_35
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2775425, y: 0.6339192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef6794080d476e40800000000000000
+      internalID: 5649568954391687140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_36
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.28735352, y: 0.64839697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c21499a2511e9320800000000000000
+      internalID: 2566507884377805504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_37
+      rect:
+        serializedVersion: 2
+        x: 3408
+        y: 3
+        width: 159
+        height: 144
+      alignment: 9
+      pivot: {x: 0.27532, y: 0.66302556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01005bb99123a0f0800000000000000
+      internalID: -1107004139246714611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_38
+      rect:
+        serializedVersion: 2
+        x: 3666
+        y: 6
+        width: 153
+        height: 141
+      alignment: 9
+      pivot: {x: 0.26650903, y: 0.6375387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a447ae8da92cf38a0800000000000000
+      internalID: -6323121381484891062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_39
+      rect:
+        serializedVersion: 2
+        x: 3921
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2873551, y: 0.65925527}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495ebb43bab8d7c80800000000000000
+      internalID: -8323342968870410860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_40
+      rect:
+        serializedVersion: 2
+        x: 4176
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2906275, y: 0.6411581}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606ec34269b084e10800000000000000
+      internalID: 2182006758941976070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_41
+      rect:
+        serializedVersion: 2
+        x: 4434
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.26772836, y: 0.6339192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc4ba63851b03830800000000000000
+      internalID: 4048931057438510264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_42
+      rect:
+        serializedVersion: 2
+        x: 4689
+        y: 6
+        width: 156
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2808118, y: 0.6520164}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb60c7186d289680800000000000000
+      internalID: -8748192351068853272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_43
+      rect:
+        serializedVersion: 2
+        x: 4947
+        y: 6
+        width: 153
+        height: 141
+      alignment: 9
+      pivot: {x: 0.29319215, y: 0.6049637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7888718710694f920800000000000000
+      internalID: 3023206182926387335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_44
+      rect:
+        serializedVersion: 2
+        x: 5202
+        y: 3
+        width: 153
+        height: 144
+      alignment: 9
+      pivot: {x: 0.276514, y: 0.5886009}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5370adbcdd3fc2930800000000000000
+      internalID: 4119935893070546741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_45
+      rect:
+        serializedVersion: 2
+        x: 5460
+        y: 6
+        width: 153
+        height: 141
+      alignment: 9
+      pivot: {x: 0.28651896, y: 0.57962763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02331256fef7b3170800000000000000
+      internalID: 8159255816082371360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_46
+      rect:
+        serializedVersion: 2
+        x: 5718
+        y: 6
+        width: 150
+        height: 141
+      alignment: 9
+      pivot: {x: 0.27544597, y: 0.5615304}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882aaf27d1f7780d0800000000000000
+      internalID: -3420625627504795000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Samurai_Death_47
+      rect:
+        serializedVersion: 2
+        x: 6003
+        y: 114
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e82141a81d758d90800000000000000
+      internalID: -7096128093114259223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Boss_Samurai_Death_12: 5604308374261031603
+      Boss_Samurai_Death_44: 4119935893070546741
+      Boss_Samurai_Death_11: -1047794470299238883
+      Boss_Samurai_Death_23: 1659404311265109761
+      Boss_Samurai_Death_32: -360677111851336997
+      Boss_Samurai_Death_10: 1542467788013088997
+      Boss_Samurai_Death_16: 3266582542906383124
+      Boss_Samurai_Death_34: -6369450255627699355
+      Boss_Samurai_Death_0: -3976630813291052212
+      Boss_Samurai_Death_27: -7481403606230749777
+      Boss_Samurai_Death_42: -8748192351068853272
+      Boss_Samurai_Death_46: -3420625627504795000
+      Boss_Samurai_Death_29: 5100341105591386287
+      Boss_Samurai_Death_2: 2083295842076044577
+      Boss_Samurai_Death_7: -9031866331329403279
+      Boss_Samurai_Death_9: -2479810747842885504
+      Boss_Samurai_Death_14: -5122641974864276001
+      Boss_Samurai_Death_17: -8070593574478966609
+      Boss_Samurai_Death_47: -7096128093114259223
+      Boss_Samurai_Death_15: 2207485779926294074
+      Boss_Samurai_Death_4: -3684632153120315401
+      Boss_Samurai_Death_43: 3023206182926387335
+      Boss_Samurai_Death_38: -6323121381484891062
+      Boss_Samurai_Death_25: -3426458943327820319
+      Boss_Samurai_Death_8: -6681130490447945901
+      Boss_Samurai_Death_18: -3753925934827241644
+      Boss_Samurai_Death_22: 1595382698831944524
+      Boss_Samurai_Death_24: -6910616483093514303
+      Boss_Samurai_Death_13: -4212869806433905378
+      Boss_Samurai_Death_37: -1107004139246714611
+      Boss_Samurai_Death_3: 7399544767997481653
+      Boss_Samurai_Death_5: 4753304120980336698
+      Boss_Samurai_Death_20: 1794627989257044307
+      Boss_Samurai_Death_6: -4845359691276705379
+      Boss_Samurai_Death_36: 2566507884377805504
+      Boss_Samurai_Death_30: 8726891941802425475
+      Boss_Samurai_Death_39: -8323342968870410860
+      Boss_Samurai_Death_28: -2377304965256877858
+      Boss_Samurai_Death_40: 2182006758941976070
+      Boss_Samurai_Death_35: 5649568954391687140
+      Boss_Samurai_Death_31: -4226145952958584128
+      Boss_Samurai_Death_1: 2272372301505946189
+      Boss_Samurai_Death_26: -7770724536592295619
+      Boss_Samurai_Death_41: 4048931057438510264
+      Boss_Samurai_Death_21: 5585564743189722525
+      Boss_Samurai_Death_33: 1434679261151566196
+      Boss_Samurai_Death_19: 5836524006025093323
+      Boss_Samurai_Death_45: 8159255816082371360
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

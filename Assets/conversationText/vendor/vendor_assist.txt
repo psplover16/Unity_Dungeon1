@@ -1,0 +1,6 @@
+vendor
+你好啊,冒險者,有需要甚麼嗎?
+player
+我想想......
+selectOption
+選項群組一

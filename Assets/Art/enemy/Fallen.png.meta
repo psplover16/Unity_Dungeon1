@@ -1,0 +1,1722 @@
+fileFormatVersion: 2
+guid: 18c6e2d572e1fd74db82a6fd4d99f4e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -539630604926541646
+    second: Fallen_0
+  - first:
+      213: 4857814541688158900
+    second: Fallen_1
+  - first:
+      213: -7829226494423883222
+    second: Fallen_2
+  - first:
+      213: -719125278895799852
+    second: Fallen_3
+  - first:
+      213: -1293679039582098885
+    second: Fallen_4
+  - first:
+      213: -9097394461051563225
+    second: Fallen_5
+  - first:
+      213: 8205748796926233699
+    second: Fallen_6
+  - first:
+      213: 7545108109486204149
+    second: Fallen_7
+  - first:
+      213: 8536164136827661678
+    second: Fallen_8
+  - first:
+      213: 5605425047304169766
+    second: Fallen_9
+  - first:
+      213: -776912315354758170
+    second: Fallen_10
+  - first:
+      213: 7205829273862291986
+    second: Fallen_11
+  - first:
+      213: 3998480842598163499
+    second: Fallen_12
+  - first:
+      213: -8830995601530378523
+    second: Fallen_13
+  - first:
+      213: -4286554078963725427
+    second: Fallen_14
+  - first:
+      213: 3162954314326022155
+    second: Fallen_15
+  - first:
+      213: -1245178185477750106
+    second: Fallen_16
+  - first:
+      213: -6529954895153389171
+    second: Fallen_17
+  - first:
+      213: -6348624103215578179
+    second: Fallen_18
+  - first:
+      213: 3973668997048292794
+    second: Fallen_19
+  - first:
+      213: -2260936772165540665
+    second: Fallen_20
+  - first:
+      213: 5473069102343861026
+    second: Fallen_21
+  - first:
+      213: 1228731989343281706
+    second: Fallen_22
+  - first:
+      213: 6409125765917822929
+    second: Fallen_23
+  - first:
+      213: 7072616173646782674
+    second: Fallen_24
+  - first:
+      213: 6569944017280588505
+    second: Fallen_25
+  - first:
+      213: -7730181109403487027
+    second: Fallen_26
+  - first:
+      213: 3707223566413687800
+    second: Fallen_27
+  - first:
+      213: -2848891937856261720
+    second: Fallen_28
+  - first:
+      213: -5348249424068134384
+    second: Fallen_29
+  - first:
+      213: -4447295164975627892
+    second: Fallen_30
+  - first:
+      213: -7681119927253044756
+    second: Fallen_31
+  - first:
+      213: -6861587476743073972
+    second: Fallen_32
+  - first:
+      213: -7374440980606785417
+    second: Fallen_33
+  - first:
+      213: -686588083942150894
+    second: Fallen_34
+  - first:
+      213: 742108034099632408
+    second: Fallen_35
+  - first:
+      213: 2037156881205668281
+    second: Fallen_36
+  - first:
+      213: -833788657666241758
+    second: Fallen_37
+  - first:
+      213: -1748221983765567702
+    second: Fallen_38
+  - first:
+      213: -868271532565102130
+    second: Fallen_39
+  - first:
+      213: 4822831391413012372
+    second: Fallen_40
+  - first:
+      213: -2662328569809462507
+    second: Fallen_41
+  - first:
+      213: -2014797671841461618
+    second: Fallen_42
+  - first:
+      213: 1693884583470174769
+    second: Fallen_43
+  - first:
+      213: 6432090862264733765
+    second: Fallen_44
+  - first:
+      213: 5563027119798041650
+    second: Fallen_45
+  - first:
+      213: 5916542817999705461
+    second: Fallen_46
+  - first:
+      213: -1409134146175791513
+    second: Fallen_47
+  - first:
+      213: 7051186746731100205
+    second: Fallen_48
+  - first:
+      213: 9047605440307280022
+    second: Fallen_49
+  - first:
+      213: -969350660987288807
+    second: Fallen_50
+  - first:
+      213: -3854545642753973185
+    second: Fallen_51
+  - first:
+      213: 6681268536057371003
+    second: Fallen_52
+  - first:
+      213: 3419503548056812553
+    second: Fallen_53
+  - first:
+      213: -784232212168311713
+    second: Fallen_54
+  - first:
+      213: -2933728050672041393
+    second: Fallen_55
+  - first:
+      213: 5235547642639314595
+    second: Fallen_56
+  - first:
+      213: -2326710520535895504
+    second: Fallen_57
+  - first:
+      213: -6597516334705223272
+    second: Fallen_58
+  - first:
+      213: -2927700007115775619
+    second: Fallen_59
+  - first:
+      213: 7800910375126581107
+    second: Fallen_60
+  - first:
+      213: -5821461640193044543
+    second: Fallen_61
+  - first:
+      213: -1363091554480800551
+    second: Fallen_62
+  - first:
+      213: -5311891455264766593
+    second: Fallen_63
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 74
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fallen_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 684
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0ac6be2d8d288f0800000000000000
+      internalID: -539630604926541646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 684
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4babc0e769c6a6340800000000000000
+      internalID: 4857814541688158900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 684
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a22a9cdfbfff85390800000000000000
+      internalID: -7829226494423883222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 684
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d189627e572506f0800000000000000
+      internalID: -719125278895799852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_4
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 685
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a275884cdeb0ee0800000000000000
+      internalID: -1293679039582098885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_5
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 684
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7235a6f00ff8fb180800000000000000
+      internalID: -9097394461051563225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_6
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 683
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c80ec0e0da0e170800000000000000
+      internalID: 8205748796926233699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_7
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 684
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f428d199db95b860800000000000000
+      internalID: 7545108109486204149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 593
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6daa005e0c867670800000000000000
+      internalID: 8536164136827661678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_9
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 593
+        width: 55
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62964a7b1687acd40800000000000000
+      internalID: 5605425047304169766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_10
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 593
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e347ad8d5ad735f0800000000000000
+      internalID: -776912315354758170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_11
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 594
+        width: 52
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2124ca4eb8f300460800000000000000
+      internalID: 7205829273862291986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_12
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 594
+        width: 48
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24a44834257d7730800000000000000
+      internalID: 3998480842598163499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_13
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 593
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e6aebdf940027580800000000000000
+      internalID: -8830995601530378523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_14
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 594
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b8ddcb6c91384c0800000000000000
+      internalID: -4286554078963725427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_15
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 594
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08113ad03215eb20800000000000000
+      internalID: 3162954314326022155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 502
+        width: 66
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2888c990d38bee0800000000000000
+      internalID: -1245178185477750106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_17
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 499
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d812f0bbe90f065a0800000000000000
+      internalID: -6529954895153389171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_18
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 500
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db34a5bb30825e7a0800000000000000
+      internalID: -6348624103215578179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_19
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 495
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5db0046ee452730800000000000000
+      internalID: 3973668997048292794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_20
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 493
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c464731cf98f90e0800000000000000
+      internalID: -2260936772165540665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_21
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 495
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2233f5cd95f34fb40800000000000000
+      internalID: 5473069102343861026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_22
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 500
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2227f4fb355d0110800000000000000
+      internalID: 1228731989343281706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_23
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 499
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dfc5565de9c1f850800000000000000
+      internalID: 6409125765917822929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_24
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 398
+        width: 50
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d026e600faf62260800000000000000
+      internalID: 7072616173646782674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_25
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 400
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da563056412d2b50800000000000000
+      internalID: 6569944017280588505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_26
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 394
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4f19cbc31e8b490800000000000000
+      internalID: -7730181109403487027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_27
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 395
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb6b032134b27330800000000000000
+      internalID: 3707223566413687800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_28
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 397
+        width: 51
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a17a9860e3b678d0800000000000000
+      internalID: -2848891937856261720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_29
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 395
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a3b3c2c7337c5b0800000000000000
+      internalID: -5348249424068134384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_30
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 395
+        width: 48
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81c0583c980842c0800000000000000
+      internalID: -4447295164975627892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_31
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 400
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce178ea5f1e276590800000000000000
+      internalID: -7681119927253044756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_32
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 302
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4fc57d4b8eb6c0a0800000000000000
+      internalID: -6861587476743073972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_33
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 300
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77869d5eff8b8a990800000000000000
+      internalID: -7374440980606785417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_34
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 300
+        width: 37
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21dac9d76cfb876f0800000000000000
+      internalID: -686588083942150894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_35
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 304
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819d87d335f7c4a00800000000000000
+      internalID: 742108034099632408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_36
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 301
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9a100e36f654c10800000000000000
+      internalID: 2037156881205668281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_37
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 302
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22bcd0a22a9cd64f0800000000000000
+      internalID: -833788657666241758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_38
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 299
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27ef154e511db7e0800000000000000
+      internalID: -1748221983765567702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_39
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 301
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec18fd434a743f3f0800000000000000
+      internalID: -868271532565102130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_40
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 206
+        width: 52
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49786c819932ee240800000000000000
+      internalID: 4822831391413012372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_41
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 208
+        width: 53
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b122975428d0bd0800000000000000
+      internalID: -2662328569809462507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_42
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 207
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a0b9b31300a04e0800000000000000
+      internalID: -2014797671841461618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_43
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 208
+        width: 54
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1321048dd03e18710800000000000000
+      internalID: 1693884583470174769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_44
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 211
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54053508f80634950800000000000000
+      internalID: 6432090862264733765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_45
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 208
+        width: 56
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c3d67f0b7d33d40800000000000000
+      internalID: 5563027119798041650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_46
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 207
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575d2458858cb1250800000000000000
+      internalID: 5916542817999705461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_47
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 210
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76e8150c5ffb17ce0800000000000000
+      internalID: -1409134146175791513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_48
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 118
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2879d3ccf8dad160800000000000000
+      internalID: 7051186746731100205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_49
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 115
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6983861363d8f8d70800000000000000
+      internalID: 9047605440307280022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_50
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 116
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 913001da5bc2c82f0800000000000000
+      internalID: -969350660987288807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_51
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 117
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34ae110927e18ac0800000000000000
+      internalID: -3854545642753973185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_52
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 118
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7991bca552a8bc50800000000000000
+      internalID: 6681268536057371003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_53
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 117
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c3d121c54847f20800000000000000
+      internalID: 3419503548056812553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_54
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 116
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5cf94445f8dd15f0800000000000000
+      internalID: -784232212168311713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_55
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 115
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f420818a1ed4947d0800000000000000
+      internalID: -2933728050672041393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_56
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 17
+        width: 46
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ae662487d668a840800000000000000
+      internalID: 5235547642639314595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_57
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 17
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0323b48eb1dd5bfd0800000000000000
+      internalID: -2326710520535895504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_58
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 17
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899de0649d9e074a0800000000000000
+      internalID: -6597516334705223272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_59
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 17
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71a4faea58be57d0800000000000000
+      internalID: -2927700007115775619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_60
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 16
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f341ab7a6624c60800000000000000
+      internalID: 7800910375126581107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_61
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 17
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf0bbe4b73063fa0800000000000000
+      internalID: -5821461640193044543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_62
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 16
+        width: 48
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc36d20473551de0800000000000000
+      internalID: -1363091554480800551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_63
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 16
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f75c2837dde5846b0800000000000000
+      internalID: -5311891455264766593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Fallen_35: 742108034099632408
+      Fallen_20: -2260936772165540665
+      Fallen_39: -868271532565102130
+      Fallen_16: -1245178185477750106
+      Fallen_13: -8830995601530378523
+      Fallen_54: -784232212168311713
+      Fallen_6: 8205748796926233699
+      Fallen_58: -6597516334705223272
+      Fallen_30: -4447295164975627892
+      Fallen_26: -7730181109403487027
+      Fallen_4: -1293679039582098885
+      Fallen_7: 7545108109486204149
+      Fallen_36: 2037156881205668281
+      Fallen_47: -1409134146175791513
+      Fallen_31: -7681119927253044756
+      Fallen_32: -6861587476743073972
+      Fallen_21: 5473069102343861026
+      Fallen_41: -2662328569809462507
+      Fallen_46: 5916542817999705461
+      Fallen_3: -719125278895799852
+      Fallen_48: 7051186746731100205
+      Fallen_57: -2326710520535895504
+      Fallen_33: -7374440980606785417
+      Fallen_59: -2927700007115775619
+      Fallen_9: 5605425047304169766
+      Fallen_37: -833788657666241758
+      Fallen_45: 5563027119798041650
+      Fallen_40: 4822831391413012372
+      Fallen_61: -5821461640193044543
+      Fallen_19: 3973668997048292794
+      Fallen_29: -5348249424068134384
+      Fallen_62: -1363091554480800551
+      Fallen_10: -776912315354758170
+      Fallen_18: -6348624103215578179
+      Fallen_8: 8536164136827661678
+      Fallen_17: -6529954895153389171
+      Fallen_55: -2933728050672041393
+      Fallen_12: 3998480842598163499
+      Fallen_15: 3162954314326022155
+      Fallen_11: 7205829273862291986
+      Fallen_2: -7829226494423883222
+      Fallen_50: -969350660987288807
+      Fallen_23: 6409125765917822929
+      Fallen_27: 3707223566413687800
+      Fallen_51: -3854545642753973185
+      Fallen_56: 5235547642639314595
+      Fallen_44: 6432090862264733765
+      Fallen_0: -539630604926541646
+      Fallen_5: -9097394461051563225
+      Fallen_1: 4857814541688158900
+      Fallen_42: -2014797671841461618
+      Fallen_43: 1693884583470174769
+      Fallen_63: -5311891455264766593
+      Fallen_25: 6569944017280588505
+      Fallen_24: 7072616173646782674
+      Fallen_22: 1228731989343281706
+      Fallen_34: -686588083942150894
+      Fallen_14: -4286554078963725427
+      Fallen_53: 3419503548056812553
+      Fallen_52: 6681268536057371003
+      Fallen_28: -2848891937856261720
+      Fallen_60: 7800910375126581107
+      Fallen_38: -1748221983765567702
+      Fallen_49: 9047605440307280022
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

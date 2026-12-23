@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf7cba662fa9cd54dbfceb6c72699815, type: 3}
+  m_Name: bag
+  m_EditorClassIdentifier: 
+  boxNum: 4
+  itemList:
+  - itemName: 
+    itemType: 2
+    itemSprite: {fileID: 21300000, guid: 158a42284f709a24a901a116cf2a4e6a, type: 3}
+    color: {r: 0.2803586, g: 0.07440567, b: 0.6832143, a: 1}
+    itemLV: 1
+    itemAbility:
+    - KeyName: movespeed
+      val: 0
+    - KeyName: attackspeed
+      val: 0
+    - KeyName: attackDamage
+      val: 0
+    - KeyName: castSpeed
+      val: 0
+    - KeyName: weaveSpeed
+      val: 0
+    - KeyName: weaveCD
+      val: 0
+    - KeyName: weave_reduce
+      val: 0
+    - KeyName: flashCD
+      val: 0
+    - KeyName: flashSpeed
+      val: 0.45
+    - KeyName: lightPowerCD
+      val: -0.51
+    - KeyName: lightPowerDuration
+      val: 0
+    - KeyName: lightPower_MaxIntensity
+      val: 0
+    - KeyName: lightPower_MaxRadius
+      val: 0.52
+    - KeyName: flashAttackCD
+      val: 0
+    - KeyName: flashAttackSpeed
+      val: 0
+    - KeyName: flyAttackCD
+      val: 0
+    - KeyName: flyAttackSpeed
+      val: 0
+    - KeyName: SneakCD
+      val: 0
+    - KeyName: SneakDuration
+      val: 0
+    - KeyName: Sneak_PrepareTime
+      val: 0
+    - KeyName: basicHP
+      val: 0
+    - KeyName: criticalChance
+      val: 0
+    - KeyName: criticalDamage
+      val: 0
+    - KeyName: attackDamage_float
+      val: 0
+    - KeyName: isLucky
+      val: 0
